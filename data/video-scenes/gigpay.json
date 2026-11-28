@@ -1,0 +1,1449 @@
+{
+  "fig_scenes": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "short": [
+    {
+      "is_hook": true,
+      "step": "MỞ ĐẦU · CÂU HỎI ĐẶT RA",
+      "ket": 0,
+      "ket_pct": 0.0,
+      "hud_left": "TRẢ: 100.000 đ (3 GIÂY)",
+      "hud_right": "VÍ TÀI XẾ: 75.500 đ",
+      "step_cards": [
+        [
+          "B1 CHẶNG 1",
+          "Trừ 100k (3s)"
+        ],
+        [
+          "B2 CHIA 3",
+          "20k · 75,5k · 4,5k"
+        ],
+        [
+          "B3 BỂ NGỦ",
+          "Giữ 2,265 tỷ"
+        ],
+        [
+          "B4 RÚT NGAY",
+          "Cắt 2k (2,65%)"
+        ],
+        [
+          "B5 NỘP THUẾ",
+          "4,5k Kho bạc"
+        ]
+      ],
+      "beat_headlines": [
+        [
+          "TRẢ 100 NGHÌN TRONG 3 GIÂY",
+          "100 NGHÌN",
+          "GREEN"
+        ],
+        [
+          "SAO TÀI XẾ PHẢI ĐỢI RÚT?",
+          "ĐỢI RÚT",
+          "AMBER"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 0,
+          "name": "BẠN ĐẶT APP",
+          "sub": "Khách hàng",
+          "tag": "TRẢ −100.000 đ",
+          "beat": 1
+        },
+        {
+          "id": 1,
+          "name": "TÀI XẾ GIG",
+          "sub": "Ví đóng app",
+          "tag": "CHƯA VÀO NGÂN HÀNG",
+          "beat": 2
+        }
+      ],
+      "flow": {
+        "kind": "wire",
+        "label": "CÂU DẪN · HÀNH TRÌNH HAI CHẶNG CỦA 100.000 Đ",
+        "prop": "wire"
+      },
+      "hook_data": {
+        "left_title": "BẠN BẤM TRẢ",
+        "left_amt": "100.000 đ",
+        "left_sub": "Thẻ báo trừ xong sau 3 giây",
+        "left_actor": 0,
+        "left_accent": "NAVY",
+        "right_title": "TÀI XẾ RÚT NGAY",
+        "right_amt": "73.500 đ",
+        "right_sub": "Trừ 20k app + 4,5k thuế + 2k rút",
+        "right_actor": 1,
+        "right_accent": "AMBER",
+        "hook_kicker": "CUỐC XE 100.000 Đ TRÊN NỀN TẢNG GIG",
+        "hook_line1": "THẺ TRỪ TRONG 3 GIÂY LÀ XONG CHẶNG 1",
+        "hook_line2": "NHƯNG TIỀN ĐỨNG Ở VÍ ĐÓNG CHỜ CHẶNG 2",
+        "hook_sub": "Giải mã doanh thu đại lý TK 511, tiền ngủ 2,265 tỷ & phí rút ngay"
+      },
+      "focal": {
+        "type": "HERO_NUM",
+        "fixed_text": "2 CHẶNG",
+        "color": "AMBER",
+        "pill": "BẮT ĐẦU · NÚT TRỪ TIỀN MỚI XONG NỬA ĐẦU HÀNH TRÌNH"
+      }
+    },
+    {
+      "step": "BƯỚC 1/5 · CHIA 3 DÒNG TRÊN SỔ",
+      "ket": 100000,
+      "ket_pct": 1.0,
+      "hud_left": "TK 511: 20.000 đ",
+      "hud_right": "TK 3388: 80.000 đ",
+      "step_cards": [
+        [
+          "B1 CHẶNG 1",
+          "Trừ 100k (3s)"
+        ],
+        [
+          "B2 CHIA 3",
+          "20k · 75,5k · 4,5k"
+        ],
+        [
+          "B3 BỂ NGỦ",
+          "Giữ 2,265 tỷ"
+        ],
+        [
+          "B4 RÚT NGAY",
+          "Cắt 2k (2,65%)"
+        ],
+        [
+          "B5 NỘP THUẾ",
+          "4,5k Kho bạc"
+        ]
+      ],
+      "beat_headlines": [
+        [
+          "APP CHỈ GHI 20K DOANH THU",
+          "20K",
+          "GREEN"
+        ],
+        [
+          "80 NGHÌN TREO Ở TK 3388",
+          "TK 3388",
+          "AMBER"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 3,
+          "name": "NỀN TẢNG SỐ",
+          "sub": "Đại lý kết nối",
+          "tag": "TK 511 CHỈ +20K",
+          "beat": 1
+        },
+        {
+          "id": 2,
+          "name": "NGHĨA VỤ 3388",
+          "sub": "Giữ hộ đối tác",
+          "tag": "75,5K LÁI + 4,5K THUẾ",
+          "beat": 2
+        }
+      ],
+      "flow": {
+        "kind": "pipe",
+        "label": "BƯỚC 1/5 · NGUYÊN TẮC DOANH THU ĐẠI LÝ (TT 99/2025)",
+        "prop": "split"
+      },
+      "focal": {
+        "type": "HERO_NUM",
+        "target_val": 20000,
+        "prefix": "+",
+        "suffix": " đ",
+        "color": "GREEN",
+        "pill": "DOANH THU THẬT CỦA NỀN TẢNG CHỈ LÀ 20% HOA HỒNG"
+      }
+    },
+    {
+      "step": "BƯỚC 2/5 · BỂ TIỀN NGỦ 2,265 TỶ ĐỒNG",
+      "ket": 100000,
+      "ket_pct": 0.755,
+      "hud_left": "10.000 ĐƠN/NGÀY",
+      "hud_right": "TIỀN NGỦ: 2,265 TỶ",
+      "step_cards": [
+        [
+          "B1 CHẶNG 1",
+          "Trừ 100k (3s)"
+        ],
+        [
+          "B2 CHIA 3",
+          "20k · 75,5k · 4,5k"
+        ],
+        [
+          "B3 BỂ NGỦ",
+          "Giữ 2,265 tỷ"
+        ],
+        [
+          "B4 RÚT NGAY",
+          "Cắt 2k (2,65%)"
+        ],
+        [
+          "B5 NỘP THUẾ",
+          "4,5k Kho bạc"
+        ]
+      ],
+      "beat_headlines": [
+        [
+          "CHẬM 3 NGÀY GOM 2,265 TỶ",
+          "2,265 TỶ",
+          "AMBER"
+        ],
+        [
+          "GIỮ TK ĐẢM BẢO TÁCH BẠCH",
+          "TÁCH BẠCH",
+          "GREEN"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 3,
+          "name": "NỀN TẢNG SỐ",
+          "sub": "Chu kỳ 3 ngày",
+          "tag": "10.000 ĐƠN/NGÀY",
+          "beat": 1
+        },
+        {
+          "id": 4,
+          "name": "NH ĐẢM BẢO",
+          "sub": "TK 112 riêng",
+          "tag": "GIỮ 2,265 TỶ Đ",
+          "beat": 2
+        }
+      ],
+      "flow": {
+        "kind": "pipe",
+        "label": "BƯỚC 2/5 · TÀI KHOẢN ĐẢM BẢO THANH TOÁN TÁCH BẠCH",
+        "prop": "coin"
+      },
+      "focal": {
+        "type": "HERO_NUM",
+        "fixed_text": "2,265 TỶ Đ",
+        "color": "AMBER",
+        "pill": "VÍ ĐÓNG NỀN TẢNG KHÔNG CÓ BẢO HIỂM TIỀN GỬI TRỰC TIẾP"
+      }
+    },
+    {
+      "step": "BƯỚC 3/5 · PHÍ RÚT TIỀN NHANH 2,65%",
+      "ket": 73500,
+      "ket_pct": 0.735,
+      "hud_left": "ĐỢI LỊCH: 75.500 đ",
+      "hud_right": "RÚT NGAY: −2.000 đ",
+      "step_cards": [
+        [
+          "B1 CHẶNG 1",
+          "Trừ 100k (3s)"
+        ],
+        [
+          "B2 CHIA 3",
+          "20k · 75,5k · 4,5k"
+        ],
+        [
+          "B3 BỂ NGỦ",
+          "Giữ 2,265 tỷ"
+        ],
+        [
+          "B4 RÚT NGAY",
+          "Cắt 2k (2,65%)"
+        ],
+        [
+          "B5 NỘP THUẾ",
+          "4,5k Kho bạc"
+        ]
+      ],
+      "beat_headlines": [
+        [
+          "BẤM RÚT NGAY MẤT 2.000 ĐỒNG",
+          "2.000 ĐỒNG",
+          "CORAL"
+        ],
+        [
+          "NGỐN 2,65% THU NHẬP TỪNG CUỐC",
+          "2,65%",
+          "AMBER"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 4,
+          "name": "NH ĐẢM BẢO",
+          "sub": "Giải ngân nhanh",
+          "tag": "CẮT −2.000 đ PHÍ",
+          "beat": 1
+        },
+        {
+          "id": 1,
+          "name": "TÀI XẾ GIG",
+          "sub": "Ngân hàng riêng",
+          "tag": "CÒN +73.500 đ",
+          "beat": 2
+        }
+      ],
+      "flow": {
+        "kind": "pipe",
+        "label": "BƯỚC 3/5 · BIẾN TỐC ĐỘ RÚT TIỀN THÀNH DOANH THU",
+        "prop": "split"
+      },
+      "focal": {
+        "type": "HERO_NUM",
+        "target_val": 73500,
+        "prefix": "+",
+        "suffix": " đ",
+        "color": "CORAL",
+        "pill": "ĐỢI CHU KỲ NHẬN ĐỦ 75.500 đ · RÚT NGAY MẤT 2,65%"
+      }
+    },
+    {
+      "step": "BƯỚC 4/5 · NỘP THAY THUẾ & 24/7 FPS",
+      "ket": 4500,
+      "ket_pct": 0.045,
+      "hud_left": "THUẾ NỘP THAY: 4,5K",
+      "hud_right": "FPS 24/7 CẮT PHÍ",
+      "step_cards": [
+        [
+          "B1 CHẶNG 1",
+          "Trừ 100k (3s)"
+        ],
+        [
+          "B2 CHIA 3",
+          "20k · 75,5k · 4,5k"
+        ],
+        [
+          "B3 BỂ NGỦ",
+          "Giữ 2,265 tỷ"
+        ],
+        [
+          "B4 RÚT NGAY",
+          "Cắt 2k (2,65%)"
+        ],
+        [
+          "B5 NỘP THUẾ",
+          "4,5k Kho bạc"
+        ]
+      ],
+      "beat_headlines": [
+        [
+          "NỘP THAY 4.500 Đ KHO BẠC",
+          "4.500 Đ",
+          "TEAL"
+        ],
+        [
+          "RAILS CÔNG CỘNG GIẢM PHÍ RÚT",
+          "GIẢM PHÍ",
+          "GREEN"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 4,
+          "name": "NH ĐẢM BẢO",
+          "sub": "TK 112 tách bạch",
+          "tag": "CHUYỂN 4.500 đ",
+          "beat": 1
+        },
+        {
+          "id": 2,
+          "name": "KHO BẠC",
+          "sub": "Thuế GTGT+TNCN",
+          "tag": "THU ĐỦ 4.500 đ",
+          "beat": 2
+        }
+      ],
+      "flow": {
+        "kind": "pipe",
+        "label": "BƯỚC 4/5 · KHẤU TRỪ THUẾ TẠI NGUỒN & HẠ TẦNG FPS",
+        "prop": "coin"
+      },
+      "focal": {
+        "type": "HERO_NUM",
+        "target_val": 4500,
+        "prefix": "+",
+        "suffix": " đ",
+        "color": "TEAL",
+        "pill": "HẠ TẦNG THANH TOÁN NHANH 24/7 GIÚP GIẢM PHÍ RÚT NGAY"
+      }
+    },
+    {
+      "step": "BƯỚC 5/5 · KHÉP KÍN 100.000 ĐỒNG",
+      "ket": 100000,
+      "ket_pct": 1.0,
+      "hud_left": "20K + 75,5K + 4,5K",
+      "hud_right": "TỔNG: 100.000 đ",
+      "step_cards": [
+        [
+          "B1 CHẶNG 1",
+          "Trừ 100k (3s)"
+        ],
+        [
+          "B2 CHIA 3",
+          "20k · 75,5k · 4,5k"
+        ],
+        [
+          "B3 BỂ NGỦ",
+          "Giữ 2,265 tỷ"
+        ],
+        [
+          "B4 RÚT NGAY",
+          "Cắt 2k (2,65%)"
+        ],
+        [
+          "B5 NỘP THUẾ",
+          "4,5k Kho bạc"
+        ]
+      ],
+      "beat_headlines": [
+        [
+          "TRÒN 100 NGHÌN QUA HAI CHẶNG",
+          "100 NGHÌN",
+          "GREEN"
+        ],
+        [
+          "TIỀN MẶT CẤN TRỪ NGƯỢC 24,5K",
+          "24,5K",
+          "AMBER"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 0,
+          "name": "BẠN ĐẶT APP",
+          "sub": "Trả 100.000 đ",
+          "tag": "KHÉP KÍN 100K",
+          "beat": 1
+        },
+        {
+          "id": 1,
+          "name": "TÀI XẾ GIG",
+          "sub": "Nhận 75,5k",
+          "tag": "TIỀN MẶT −24,5K",
+          "beat": 2
+        }
+      ],
+      "flow": {
+        "kind": "wire",
+        "label": "BƯỚC 5/5 · CÂN BẰNG HAI CHẶNG THẺ VÀ TIỀN MẶT",
+        "prop": "ledger"
+      },
+      "focal": {
+        "type": "HERO_NUM",
+        "fixed_text": "20k + 75,5k + 4,5k",
+        "color": "GREEN",
+        "pill": "MỌI ĐỒNG ĐỀU CÓ ĐÍCH ĐẾN RÕ RÀNG QUA HAI CHẶNG"
+      }
+    }
+  ],
+  "long": [
+    {
+      "is_hook": true,
+      "step": "MỞ ĐẦU · CÂU HỎI ĐẶT RA",
+      "ket": 0,
+      "ket_pct": 0.0,
+      "hud_left": "TRẢ APP: 100.000 đ",
+      "hud_right": "VÍ ĐỐI TÁC: 75.500 đ",
+      "archetype": "HOOK_STAGE",
+      "beat_headlines": [
+        [
+          "THẺ TRỪ 100K SAU 3 GIÂY",
+          "100K",
+          "GREEN"
+        ],
+        [
+          "SAO TÀI XẾ PHẢI ĐỢI RÚT?",
+          "ĐỢI RÚT",
+          "AMBER"
+        ]
+      ],
+      "phrase_beats": [
+        [
+          "CUỐC XE MƯA 100 NGHÌN ĐỒNG",
+          "100 NGHÌN",
+          "NAVY"
+        ],
+        [
+          "THẺ BÁO TRỪ SAU BA GIÂY",
+          "BA GIÂY",
+          "GREEN"
+        ],
+        [
+          "TIỀN VẪN ĐỨNG Ở VÍ APP",
+          "VÍ APP",
+          "AMBER"
+        ],
+        [
+          "RÚT NGAY MẤT THÊM HAI NGHÌN",
+          "HAI NGHÌN",
+          "CORAL"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 0,
+          "name": "BẠN ĐẶT APP",
+          "sub": "Khách hàng",
+          "tag": "TRẢ 100.000 đ (3S)",
+          "beat": 1
+        },
+        {
+          "id": 1,
+          "name": "TÀI XẾ GIG",
+          "sub": "Ví ứng dụng",
+          "tag": "RÚT NGAY CÒN 73,5K",
+          "beat": 2
+        }
+      ],
+      "flow": {
+        "kind": "wire",
+        "label": "CÂU DẪN · HÀNH TRÌNH HAI CHẶNG TRÊN NỀN TẢNG KINH TẾ GIG",
+        "prop": "wire"
+      },
+      "hook_data": {
+        "left_title": "NGƯỜI ĐẶT XE THẤY",
+        "left_amt": "100.000 đ",
+        "left_sub": "Trừ ngay trong 3 giây xuống xe",
+        "left_actor": 0,
+        "left_accent": "NAVY",
+        "right_title": "TÀI XẾ NHẬN ĐƯỢC",
+        "right_amt": "75.500 đ",
+        "right_sub": "Còn 73.500 đ nếu bấm rút ngay",
+        "right_actor": 1,
+        "right_accent": "AMBER",
+        "hook_kicker": "NGHỊCH LÝ NỀN TẢNG GIG (CUỐC XE 100.000 Đ)",
+        "hook_line1": "THẺ TRỪ SAU 3 GIÂY — NHƯNG TIỀN NGỦ LẠI CHỜ CHẶNG 2",
+        "hook_sub": "Theo dõi 2 chặng · 2,265 tỷ tiền ngủ & phí rút nhanh 2,65%"
+      },
+      "arch_data": {
+        "left": {
+          "kicker": "KHI BẠN BẤM TRẢ APP",
+          "actor_id": 0,
+          "big": "100.000 đ",
+          "sub": "Thông báo trừ thẻ tức thì",
+          "tag1": "Tưởng tiền sang thẳng tài xế",
+          "tag2": "Thực tế mới xong chặng 1",
+          "accent": "NAVY"
+        },
+        "right": {
+          "kicker": "TRÊN VÍ ĐỐI TÁC GIG",
+          "actor_id": 1,
+          "big": "75.500 đ",
+          "sub": "Sau cắt 20k app + 4,5k thuế",
+          "tag1": "Đợi 3 ngày nhận đủ miễn phí",
+          "tag2": "Rút ngay mất 2.000 đ (2,65%)",
+          "accent": "AMBER"
+        },
+        "bridge": "VS"
+      },
+      "focal": {
+        "type": "HERO_NUM",
+        "fixed_text": "2 CHẶNG",
+        "color": "AMBER",
+        "pill": "BẮT ĐẦU · HÀNH TRÌNH TỪ THẺ KHÁCH ĐẾN NGÂN HÀNG TÀI XẾ"
+      }
+    },
+    {
+      "step": "B1/10 · 1 CHẶNG QR VS 2 CHẶNG GIG",
+      "ket": 100000,
+      "ket_pct": 1.0,
+      "hud_left": "QUÁN QR: 1 CHẶNG",
+      "hud_right": "APP GIG: 2 CHẶNG",
+      "archetype": "TWIN_SHOWDOWN",
+      "beat_headlines": [
+        [
+          "QUÁN QR ĐI THẲNG MỘT CHẶNG",
+          "MỘT CHẶNG",
+          "TEAL"
+        ],
+        [
+          "NỀN TẢNG GIG TÁCH HAI CHẶNG",
+          "HAI CHẶNG",
+          "AMBER"
+        ]
+      ],
+      "phrase_beats": [
+        [
+          "QUÉT QR TIỀN SANG CHỦ QUÁN",
+          "CHỦ QUÁN",
+          "TEAL"
+        ],
+        [
+          "NỀN TẢNG ĐỨNG GIỮA THU HỘ",
+          "THU HỘ",
+          "AMBER"
+        ],
+        [
+          "CHẶNG MỘT KHÁCH TRẢ CHO APP",
+          "CHẶNG MỘT",
+          "NAVY"
+        ],
+        [
+          "CHẶNG HAI APP TRẢ TÀI XẾ",
+          "CHẶNG HAI",
+          "GREEN"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 1,
+          "name": "QUÁN QUÉT QR",
+          "sub": "1 chặng thẳng",
+          "tag": "NHẬN NGAY 100%",
+          "beat": 1
+        },
+        {
+          "id": 3,
+          "name": "NỀN TẢNG GIG",
+          "sub": "Trục trung gian",
+          "tag": "CHỜ ĐỐI SOÁT 2 CHẶNG",
+          "beat": 2
+        }
+      ],
+      "flow": {
+        "kind": "wire",
+        "label": "BƯỚC 1/10 · KIẾN TRÚC THANH TOÁN HAI CHẶNG (BIS PAPER 177)",
+        "prop": "wire"
+      },
+      "arch_data": {
+        "left": {
+          "kicker": "BÁN LẺ TRUYỀN THỐNG",
+          "actor_id": 1,
+          "big": "1 CHẶNG",
+          "sub": "Khách hàng sang Chủ quán",
+          "tag1": "Quét mã QR báo Có 3 giây",
+          "tag2": "Không qua ví trung gian giữ hộ",
+          "accent": "TEAL"
+        },
+        "right": {
+          "kicker": "KINH TẾ NỀN TẢNG GIG",
+          "actor_id": 3,
+          "big": "2 CHẶNG",
+          "sub": "Khách · Nền tảng · Tài xế",
+          "tag1": "App làm trục thanh toán tư nhân",
+          "tag2": "Nắm nhịp đối soát & phí rút",
+          "accent": "AMBER"
+        },
+        "bridge": "VS"
+      },
+      "focal": {
+        "type": "SPLIT_BAR",
+        "left_lbl": "QR 1 chặng: trực tiếp",
+        "right_lbl": "Gig 2 chặng: giữ qua app",
+        "ratio": 0.48,
+        "pill": "TRỤC TRUNG GIAN QUYẾT ĐỊNH KHI NÀO TIỀN SANG NGÂN HÀNG TÀI XẾ"
+      }
+    },
+    {
+      "step": "B2/10 · CHIA BA DÒNG TỪ 100.000 Đ",
+      "ket": 100000,
+      "ket_pct": 1.0,
+      "hud_left": "TỔNG THU: 100.000 đ",
+      "hud_right": "TK 511: CHỈ 20.000 đ",
+      "archetype": "WATERFALL_SPLIT",
+      "beat_headlines": [
+        [
+          "CHIA 100 NGHÌN THÀNH BA PHẦN",
+          "BA PHẦN",
+          "NAVY"
+        ],
+        [
+          "APP CHỈ HƯỞNG 20% HOA HỒNG",
+          "20%",
+          "GREEN"
+        ]
+      ],
+      "phrase_beats": [
+        [
+          "HAI MƯƠI NGHÌN VÀO TK 511",
+          "TK 511",
+          "GREEN"
+        ],
+        [
+          "BẢY LĂM RƯỠI CỦA TÀI XẾ",
+          "TÀI XẾ",
+          "TEAL"
+        ],
+        [
+          "BỐN NGHÌN RƯỠI THUẾ NỘP THAY",
+          "THUẾ",
+          "AMBER"
+        ],
+        [
+          "TÁM MƯƠI NGHÌN TREO TK 3388",
+          "TK 3388",
+          "CORAL"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 3,
+          "name": "NỀN TẢNG SỐ",
+          "sub": "Doanh thu đại lý",
+          "tag": "HƯỞNG 20.000 đ",
+          "beat": 1
+        },
+        {
+          "id": 1,
+          "name": "TÀI XẾ GIG",
+          "sub": "Ví đối tác",
+          "tag": "TREO 75.500 đ",
+          "beat": 2
+        },
+        {
+          "id": 2,
+          "name": "KHO BẠC",
+          "sub": "Thuế nộp thay",
+          "tag": "TREO 4.500 đ",
+          "beat": 3
+        }
+      ],
+      "flow": {
+        "kind": "pipe",
+        "label": "BƯỚC 2/10 · NGUYÊN TẮC DOANH THU ĐẠI LÝ (TT 99/2025)",
+        "prop": "split"
+      },
+      "arch_data": {
+        "top_left": [
+          "Giữ hộ trả sau (80%)",
+          "80.000 đ",
+          "AMBER"
+        ],
+        "top_right": [
+          "Doanh thu app (20%)",
+          "20.000 đ",
+          "GREEN"
+        ],
+        "top_ratio": 0.64,
+        "buckets": [
+          {
+            "title": "1. TÀI XẾ GIG",
+            "sub": "Công sau khấu trừ",
+            "amt": "75.500 đ",
+            "note": "Treo tại TK 3388 (75,5%)",
+            "color": "TEAL",
+            "actor_id": 1
+          },
+          {
+            "title": "2. THUẾ NỘP THAY",
+            "sub": "GTGT + TNCN (4,5%)",
+            "amt": "4.500 đ",
+            "note": "Nền tảng kê khai thay",
+            "color": "AMBER",
+            "actor_id": 2
+          },
+          {
+            "title": "3. DOANH THU APP",
+            "sub": "Hoa hồng đại lý",
+            "amt": "20.000 đ",
+            "note": "Ghi vào TK 511 (20%)",
+            "color": "GREEN",
+            "actor_id": 3
+          }
+        ]
+      },
+      "focal": {
+        "type": "THREE_SLICE",
+        "slices": [
+          [
+            "Tài xế 75,5%",
+            "75.500 đ",
+            0.56,
+            "TEAL"
+          ],
+          [
+            "App 20%",
+            "20.000 đ",
+            0.26,
+            "GREEN"
+          ],
+          [
+            "Thuế 4,5%",
+            "4.500 đ",
+            0.18,
+            "AMBER"
+          ]
+        ],
+        "pill": "THEO NGUYÊN TẮC ĐẠI LÝ, 80.000 Đ KHÔNG ĐƯỢC GHI VÀO DOANH THU"
+      }
+    },
+    {
+      "step": "B3/10 · TỪ CỔNG TK 1388 ĐẾN TK 112",
+      "ket": 100000,
+      "ket_pct": 1.0,
+      "hud_left": "TK 1388: 100K",
+      "hud_right": "TK 511: 20K · 3388: 80K",
+      "archetype": "LEDGER_BOARD",
+      "beat_headlines": [
+        [
+          "KHỚP SỔ ĐẠI LÝ TT 99",
+          "TT 99",
+          "GREEN"
+        ],
+        [
+          "TÁCH RIÊNG 1,5K PHÍ CỔNG",
+          "PHÍ CỔNG",
+          "CORAL"
+        ]
+      ],
+      "phrase_beats": [
+        [
+          "THẺ TRỪ GHI NỢ TK 1388",
+          "TK 1388",
+          "NAVY"
+        ],
+        [
+          "GHI CÓ 20K VÀO TK 511",
+          "TK 511",
+          "GREEN"
+        ],
+        [
+          "TREO 80K VÀO TK 3388",
+          "TK 3388",
+          "AMBER"
+        ],
+        [
+          "ĐỔ TIỀN THẬT VÀO TK 112",
+          "TK 112",
+          "TEAL"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 3,
+          "name": "NỀN TẢNG SỐ",
+          "sub": "Kế toán đại lý",
+          "tag": "NỢ 1388 / CÓ 511+3388",
+          "beat": 1
+        },
+        {
+          "id": 4,
+          "name": "NH ĐẢM BẢO",
+          "sub": "TK 112 riêng",
+          "tag": "NHẬN +100.000 đ",
+          "beat": 2
+        }
+      ],
+      "flow": {
+        "kind": "wire",
+        "label": "BƯỚC 3/10 · BÚT TOÁN CHẶNG 1 & QUYẾT TOÁN CỔNG THANH TOÁN",
+        "prop": "ledger"
+      },
+      "arch_data": {
+        "active_day": 0,
+        "days": [
+          [
+            "KHÁCH BẤM TRẢ",
+            "Nợ 1388 / 511+3388"
+          ],
+          [
+            "CỔNG ĐỔ TIỀN",
+            "Nợ 112 / Có 1388"
+          ],
+          [
+            "CHI PHÍ CỔNG",
+            "Nợ 641 / Có 112"
+          ]
+        ],
+        "debit_title": "BÊN NỢ · PHẢI THU CỔNG THANH TOÁN",
+        "debit_rows": [
+          [
+            "TK 1388 · Phải thu khác",
+            "100.000 đ",
+            "Khoản chờ cổng thanh toán quyết toán về NH",
+            "TEAL"
+          ]
+        ],
+        "credit_title": "BÊN CÓ · TÁCH DOANH THU & THU HỘ",
+        "credit_rows": [
+          [
+            "TK 511 · Doanh thu dịch vụ",
+            "20.000 đ",
+            "Phần hoa hồng đại lý 20% thực hưởng",
+            "GREEN"
+          ],
+          [
+            "TK 3388 · Phải trả, phải nộp khác",
+            "80.000 đ",
+            "75.500 đ tài xế + 4.500 đ thuế nộp thay",
+            "AMBER"
+          ]
+        ],
+        "balance_lbl": "Σ NỢ = Σ CÓ = 100.000 đ"
+      },
+      "focal": {
+        "type": "T_ACCOUNT",
+        "debit": "Nợ TK 1388 (Phải thu khác): 100.000 đ",
+        "credit": "Có TK 511 (20.000 đ) + Có TK 3388 (80.000 đ)",
+        "pill": "SỔ KẾ TOÁN CÂN ĐỐI TỪNG ĐỒNG NGAY KHI CHUYẾN XE KẾT THÚC"
+      }
+    },
+    {
+      "step": "B4/10 · BỂ TIỀN NGỦ 2,265 TỶ ĐỒNG",
+      "ket": 100000,
+      "ket_pct": 0.755,
+      "hud_left": "10.000 ĐƠN/NGÀY",
+      "hud_right": "FLOAT 3 NGÀY: 2,265 TỶ",
+      "archetype": "GAUGE_AND_LOCK",
+      "beat_headlines": [
+        [
+          "TRỄ 3 NGÀY GOM 2,265 TỶ",
+          "2,265 TỶ",
+          "AMBER"
+        ],
+        [
+          "GIỮ TÁCH BẠCH Ở TK 112",
+          "TK 112",
+          "GREEN"
+        ]
+      ],
+      "phrase_beats": [
+        [
+          "MƯỜI NGHÌN ĐƠN ĐẠT MỘT TỶ/NGÀY",
+          "MỘT TỶ",
+          "NAVY"
+        ],
+        [
+          "755 TRIỆU CỦA TÀI XẾ",
+          "755 TRIỆU",
+          "TEAL"
+        ],
+        [
+          "NHÂN 3 NGÀY LÊN 2,265 TỶ",
+          "2,265 TỶ",
+          "AMBER"
+        ],
+        [
+          "PHẢI TÁCH KHỎI TIỀN VẬN HÀNH",
+          "TÁCH RIÊNG",
+          "GREEN"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 3,
+          "name": "NỀN TẢNG SỐ",
+          "sub": "Thu hộ 1 tỷ/ngày",
+          "tag": "TREO 3 NGÀY ĐỐI SOÁT",
+          "beat": 1
+        },
+        {
+          "id": 4,
+          "name": "NH ĐẢM BẢO",
+          "sub": "TK 112 tách bạch",
+          "tag": "BẢO CHỨNG 2,265 TỶ",
+          "beat": 2
+        }
+      ],
+      "flow": {
+        "kind": "pipe",
+        "label": "BƯỚC 4/10 · QUY MÔ TIỀN NGỦ & TÀI KHOẢN ĐẢM BẢO THANH TOÁN",
+        "prop": "lock"
+      },
+      "arch_data": {
+        "gauge_title": "BỂ TIỀN NGỦ ĐỐI TÁC (10.000 ĐƠN/NGÀY × 3 NGÀY)",
+        "sub_hint": "QUY ĐỊNH TRUNG GIAN THANH TOÁN BẮT BUỘC TÁCH BẠCH TK ĐẢM BẢO",
+        "locked_lbl": "Giữ hộ tài xế TK 3388 (2,265 tỷ đ)",
+        "free_lbl": "Thuế: 135tr",
+        "ratio": 0.76,
+        "mode": "LOCK",
+        "card_left": [
+          "TÀI KHOẢN ĐẢM BẢO",
+          "2,265 tỷ đ",
+          "Giữ tách biệt ở ngân hàng hợp tác",
+          "GREEN"
+        ],
+        "card_right": [
+          "THUẾ CHỜ KÊ KHAI",
+          "135 triệu đ",
+          "45 triệu/ngày × 3 ngày giữ hộ",
+          "AMBER"
+        ]
+      },
+      "focal": {
+        "type": "HOLD_GAUGE",
+        "left_lbl": "Tiền ngủ ví đối tác (2,265 tỷ đ)",
+        "right_lbl": "Thuế 135tr",
+        "ratio": 0.76,
+        "pill": "SỐ DƯ TK ĐẢM BẢO BẮT BUỘC TÁCH BẠCH 100% KHỎI QUỸ CÔNG TY"
+      }
+    },
+    {
+      "step": "B5/10 · VÍ ĐÓNG VS NGÂN HÀNG",
+      "ket": 75500,
+      "ket_pct": 0.755,
+      "hud_left": "VÍ ĐÓNG NỀN TẢNG",
+      "hud_right": "RỦI RO ĐỐI TÁC",
+      "archetype": "RELAY_PIPELINE",
+      "beat_headlines": [
+        [
+          "VÍ ĐÓNG KHÁC GỬI NGÂN HÀNG",
+          "KHÁC",
+          "CORAL"
+        ],
+        [
+          "KHÔNG CÓ BẢO HIỂM TIỀN GỬI",
+          "KHÔNG CÓ",
+          "AMBER"
+        ]
+      ],
+      "phrase_beats": [
+        [
+          "SỐ DƯ VÍ LÀ NỢ APP",
+          "NỢ APP",
+          "AMBER"
+        ],
+        [
+          "KHÔNG CÓ BẢO HIỂM TIỀN GỬI",
+          "BẢO HIỂM",
+          "CORAL"
+        ],
+        [
+          "CHẬM TRỄ KHI CÓ TRANH CHẤP",
+          "TRANH CHẤP",
+          "NAVY"
+        ],
+        [
+          "RÚT ĐỊNH KỲ VỀ NGÂN HÀNG",
+          "NGÂN HÀNG",
+          "GREEN"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 3,
+          "name": "VÍ ĐÓNG APP",
+          "sub": "Sổ nợ nội bộ",
+          "tag": "CHỜ ĐỐI SOÁT",
+          "beat": 1
+        },
+        {
+          "id": 4,
+          "name": "NH ĐẢM BẢO",
+          "sub": "TK tách bạch",
+          "tag": "GIỮ ĐỐI ỨNG",
+          "beat": 2
+        },
+        {
+          "id": 1,
+          "name": "TÀI XẾ GIG",
+          "sub": "TK ngân hàng",
+          "tag": "CÓ BẢO HIỂM TG",
+          "beat": 3
+        }
+      ],
+      "flow": {
+        "kind": "wire",
+        "label": "BƯỚC 5/10 · RỦI RO CỦA VÍ ĐÓNG NỀN TẢNG (BIS PAPER 177)",
+        "prop": "wire"
+      },
+      "arch_data": {
+        "sub_mode": "CHECKLIST"
+      },
+      "focal": {
+        "type": "CHECKLIST_3",
+        "items": [
+          "1. Số dư ví là nghĩa vụ TK 3388",
+          "2. Thiếu bảo hiểm tiền gửi cá nhân",
+          "3. Rủi ro kẹt khi tranh chấp thẻ"
+        ],
+        "pill": "VÍ NỀN TẢNG KHÔNG CÓ BẢO HIỂM TIỀN GỬI TRỰC TIẾP"
+      }
+    },
+    {
+      "step": "B6/10 · ĐỢI LỊCH VS RÚT NGAY −2.000 Đ",
+      "ket": 73500,
+      "ket_pct": 0.735,
+      "hud_left": "CHU KỲ: 75.500 đ",
+      "hud_right": "RÚT NGAY: 73.500 đ",
+      "archetype": "TWIN_SHOWDOWN",
+      "beat_headlines": [
+        [
+          "ĐỢI LỊCH NHẬN ĐỦ 75.500 Đ",
+          "75.500 Đ",
+          "GREEN"
+        ],
+        [
+          "RÚT NGAY MẤT 2.000 Đ (2,65%)",
+          "2,65%",
+          "CORAL"
+        ]
+      ],
+      "phrase_beats": [
+        [
+          "CHỜ LỊCH TUẦN KHÔNG MẤT PHÍ",
+          "KHÔNG PHÍ",
+          "GREEN"
+        ],
+        [
+          "ĐỔ XĂNG BẤM RÚT NGAY",
+          "RÚT NGAY",
+          "AMBER"
+        ],
+        [
+          "APP CẮT 2.000 PHÍ TỨC THÌ",
+          "2.000",
+          "CORAL"
+        ],
+        [
+          "THÊM DOANH THU VÀO TK 511",
+          "TK 511",
+          "NAVY"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 4,
+          "name": "CHỜ CHU KỲ",
+          "sub": "0 đồng phí",
+          "tag": "NHẬN ĐỦ 75.500 đ",
+          "beat": 1
+        },
+        {
+          "id": 1,
+          "name": "RÚT TIỀN NGAY",
+          "sub": "Mất 2.000 đ",
+          "tag": "CHỈ CÒN 73.500 đ",
+          "beat": 2
+        }
+      ],
+      "flow": {
+        "kind": "pipe",
+        "label": "BƯỚC 6/10 · CHẶNG 2: ĐÁNH ĐỔI GIỮA CHỜ ĐỢI VÀ PHÍ RÚT NHANH",
+        "prop": "split"
+      },
+      "arch_data": {
+        "left": {
+          "kicker": "CHỜ ĐÚNG CHU KỲ TUẦN",
+          "actor_id": 4,
+          "big": "75.500 đ",
+          "sub": "Nợ 3388 / Có 112 (0 phí)",
+          "tag1": "Nhận đủ 100% công chạy xe",
+          "tag2": "Phù hợp người có quỹ dự phòng",
+          "accent": "GREEN"
+        },
+        "right": {
+          "kicker": "BẤM RÚT TIỀN NGAY",
+          "actor_id": 1,
+          "big": "73.500 đ",
+          "sub": "Cắt 2.000 đ (2,65%) về TK 511",
+          "tag1": "Tiền về ngân hàng sau vài phút",
+          "tag2": "Đắt ngang phí quẹt thẻ bán lẻ",
+          "accent": "CORAL"
+        },
+        "bridge": "VS"
+      },
+      "focal": {
+        "type": "SPLIT_BAR",
+        "left_lbl": "Nhận ròng: 73.500 đ",
+        "right_lbl": "Phí 2k (2,65%)",
+        "ratio": 0.72,
+        "pill": "PHÍ RÚT NHANH BIẾN TỐC ĐỘ RÚT TIỀN THÀNH DOANH THU APP"
+      }
+    },
+    {
+      "step": "B7/10 · RÚT LẺ 2,65% VS GOM 500K & FPS",
+      "ket": 73500,
+      "ket_pct": 0.735,
+      "hud_left": "RÚT 75,5K: 2,65%",
+      "hud_right": "GOM 500K: 0,4%",
+      "archetype": "RELAY_PIPELINE",
+      "beat_headlines": [
+        [
+          "RÚT LẺ CÀNG NHIỀU CÀNG ĐẮT",
+          "CÀNG ĐẮT",
+          "CORAL"
+        ],
+        [
+          "THANH TOÁN NHANH 24/7 GỠ NÚT",
+          "24/7",
+          "GREEN"
+        ]
+      ],
+      "phrase_beats": [
+        [
+          "RÚT LẺ 75,5K MẤT 2,65%",
+          "2,65%",
+          "CORAL"
+        ],
+        [
+          "GOM NĂM TRĂM NGHÌN CÒN 0,4%",
+          "0,4%",
+          "AMBER"
+        ],
+        [
+          "HẠ TẦNG 24/7 GIÁ RẺ",
+          "24/7",
+          "GREEN"
+        ],
+        [
+          "GIẢM PHỤ THUỘC VÍ ĐÓNG",
+          "VÍ ĐÓNG",
+          "TEAL"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 1,
+          "name": "RÚT LẺ 75,5K",
+          "sub": "Phí 2,65%",
+          "tag": "ĐẮT NHẤT THEO %",
+          "beat": 1
+        },
+        {
+          "id": 4,
+          "name": "GOM LÔ 500K",
+          "sub": "Phí 0,4%",
+          "tag": "GIẢM 6,6 LẦN",
+          "beat": 2
+        },
+        {
+          "id": 2,
+          "name": "FPS CÔNG CỘNG",
+          "sub": "Chuyển nhanh 24/7",
+          "tag": "CẮT PHÍ RÚT NGAY",
+          "beat": 3
+        }
+      ],
+      "flow": {
+        "kind": "pipe",
+        "label": "BƯỚC 7/10 · KHUYẾN NGHỊ HẠ TẦNG FAST PAYMENT SYSTEMS (BIS)",
+        "prop": "coin"
+      },
+      "arch_data": {
+        "sub_mode": "CHECKLIST"
+      },
+      "focal": {
+        "type": "CHECKLIST_3",
+        "items": [
+          "1. Rút lẻ 75,5k mất 2,65%",
+          "2. Gom 500k còn 0,4%",
+          "3. FPS 24/7 liên thông giúp 0 đ phí"
+        ],
+        "pill": "THANH TOÁN NHANH 24/7 GIÚP TRIỆT TIÊU PHÍ RÚT NHANH"
+      }
+    },
+    {
+      "step": "B8/10 · NỘP THAY THUẾ 4.500 Đ",
+      "ket": 4500,
+      "ket_pct": 0.045,
+      "hud_left": "THUẾ GTGT+TNCN",
+      "hud_right": "NỘP THAY: 4.500 đ",
+      "archetype": "LEDGER_BOARD",
+      "beat_headlines": [
+        [
+          "KHẤU TRỪ THUẾ NGAY TRÊN ĐƠN",
+          "KHẤU TRỪ",
+          "TEAL"
+        ],
+        [
+          "TÁCH KHỎI THUẾ CÔNG TY APP",
+          "TÁCH KHỎI",
+          "GREEN"
+        ]
+      ],
+      "phrase_beats": [
+        [
+          "NỀN TẢNG THU TIỀN TRỰC TUYẾN",
+          "TRỰC TUYẾN",
+          "NAVY"
+        ],
+        [
+          "PHẢI KHẤU TRỪ THUẾ CÁ NHÂN",
+          "KHẤU TRỪ",
+          "AMBER"
+        ],
+        [
+          "NỘP THAY 4.500 VỀ KHO BẠC",
+          "KHO BẠC",
+          "GREEN"
+        ],
+        [
+          "HUỶ ĐƠN BÙ TRỪ KỲ SAU",
+          "BÙ TRỪ",
+          "TEAL"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 4,
+          "name": "NH ĐẢM BẢO",
+          "sub": "TK 112 tách bạch",
+          "tag": "NỢ 3388 / CÓ 112",
+          "beat": 1
+        },
+        {
+          "id": 2,
+          "name": "KHO BẠC",
+          "sub": "Ngân sách",
+          "tag": "NHẬN +4.500 đ",
+          "beat": 2
+        }
+      ],
+      "flow": {
+        "kind": "wire",
+        "label": "BƯỚC 8/10 · BÚT TOÁN NỘP THAY THUẾ & TỔNG CÂN ĐỐI 100.000 Đ",
+        "prop": "ledger"
+      },
+      "arch_data": {
+        "active_day": 2,
+        "days": [
+          [
+            "ĐƠN THÀNH CÔNG",
+            "Treo 4,5k TK 3388"
+          ],
+          [
+            "ĐẾN KỲ KÊ KHAI",
+            "Chuyển Kho bạc"
+          ],
+          [
+            "HOÀN / HUỶ ĐƠN",
+            "Bù trừ kỳ sau"
+          ]
+        ],
+        "debit_title": "BÊN NỢ · TẤT TOÁN THUẾ GIỮ HỘ",
+        "debit_rows": [
+          [
+            "TK 3388 · Phải trả, phải nộp khác",
+            "4.500 đ",
+            "Nghĩa vụ thuế GTGT + TNCN khấu trừ thay",
+            "TEAL"
+          ]
+        ],
+        "credit_title": "BÊN CÓ · NỘP NGÂN SÁCH",
+        "credit_rows": [
+          [
+            "TK 112 · Tiền gửi không kỳ hạn",
+            "4.500 đ",
+            "Nộp thẳng vào Kho bạc qua cổng thuế",
+            "GREEN"
+          ]
+        ],
+        "balance_lbl": "Σ NỢ = Σ CÓ = 4.500 đ (20k + 75,5k + 4,5k = 100k)"
+      },
+      "focal": {
+        "type": "T_ACCOUNT",
+        "debit": "Nợ TK 3388 (Phải trả, phải nộp khác): 4.500 đ",
+        "credit": "Có TK 112 (Tiền gửi không kỳ hạn): 4.500 đ",
+        "pill": "THUẾ NỘP HỘ TÁCH BẠCH KHỎI THUẾ DOANH THU CÔNG TY APP"
+      }
+    },
+    {
+      "step": "B9/10 · BA TÌNH HUỐNG NGOẠI LỆ",
+      "ket": 100000,
+      "ket_pct": 1.0,
+      "hud_left": "THẺ · TIỀN MẶT",
+      "hud_right": "3 KỊCH BẢN THỰC TẾ",
+      "archetype": "FULL_TRIPTYCH_3",
+      "beat_headlines": [
+        [
+          "BA KỊCH BẢN TRÊN ĐƯỜNG CHẠY",
+          "BA KỊCH BẢN",
+          "NAVY"
+        ],
+        [
+          "TIỀN MẶT CẤN TRỪ NGƯỢC 24,5K",
+          "24,5K",
+          "AMBER"
+        ]
+      ],
+      "phrase_beats": [
+        [
+          "1. CHUYẾN THẺ VỀ 75,5K",
+          "75,5K",
+          "GREEN"
+        ],
+        [
+          "2. TIỀN MẶT TRỪ NGƯỢC 24,5K",
+          "24,5K",
+          "AMBER"
+        ],
+        [
+          "3. TRANH CHẤP ĐÒI LẠI 100K",
+          "100K",
+          "CORAL"
+        ],
+        [
+          "CÂN ĐỐI TRỌN 100 NGHÌN ĐỒNG",
+          "100 NGHÌN",
+          "TEAL"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 0,
+          "name": "BẠN ĐẶT APP",
+          "sub": "Thẻ / Tiền mặt",
+          "tag": "CHỌN CÁCH TRẢ",
+          "beat": 1
+        },
+        {
+          "id": 1,
+          "name": "TÀI XẾ GIG",
+          "sub": "Ví đối tác",
+          "tag": "CẤN TRỪ HOẶC NHẬN",
+          "beat": 2
+        }
+      ],
+      "flow": {
+        "kind": "wire",
+        "label": "BƯỚC 9/10 · NGOẠI LỆ CHARGEBACK, TIỀN MẶT & FREELANCER",
+        "prop": "wire"
+      },
+      "arch_data": {
+        "cards": [
+          {
+            "num": "TÌNH HUỐNG 01",
+            "title": "CHUYẾN THẺ / VÍ",
+            "sub": "App thu 100k qua cổng",
+            "when": "Đợi chu kỳ nhận đủ",
+            "flow": "20k app · 75,5k lái · 4,5k thuế",
+            "impact": "Hoặc 73,5k nếu bấm rút ngay",
+            "color": "GREEN"
+          },
+          {
+            "num": "TÌNH HUỐNG 02",
+            "title": "CHUYẾN TIỀN MẶT",
+            "sub": "Tài xế cầm đủ 100k giấy",
+            "when": "Nền tảng cấn trừ ví sau",
+            "flow": "Trừ ngược 24,5k từ TK 3388",
+            "impact": "Nhiều chuyến mặt làm ví âm",
+            "color": "AMBER"
+          },
+          {
+            "num": "TÌNH HUỐNG 03",
+            "title": "TRANH CHẤP THẺ",
+            "sub": "Khách khiếu nại sau khi rút",
+            "when": "Tài xế đã rút 75,5k",
+            "flow": "Ngân hàng đòi app 100k",
+            "impact": "App treo nợ thu lại từ ví lái",
+            "color": "CORAL"
+          }
+        ]
+      },
+      "focal": {
+        "type": "TRIPTYCH_3",
+        "cols": [
+          [
+            "1. THẺ / VÍ",
+            "75,5k / 73,5k",
+            "App giữ float trong TK 112"
+          ],
+          [
+            "2. TIỀN MẶT",
+            "Trừ ví 24,5k",
+            "Thu ngược phí & thuế nộp thay"
+          ],
+          [
+            "3. CHARGEBACK",
+            "Truy đòi 100k",
+            "Treo nợ thu lại qua TK 1388"
+          ]
+        ],
+        "pill": "NẮM HAI CHẶNG GIÚP HIỂU ĐÚNG TIỀN NGỦ VÀ PHÍ RÚT TRÊN APP"
+      }
+    }
+  ]
+}

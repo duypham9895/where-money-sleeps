@@ -1,0 +1,239 @@
+1
+00:00:00,300 --> 00:00:01,880
+Mười giờ mười phút tối thứ Năm.
+
+2
+00:00:01,880 --> 00:00:06,250
+Anh trai bạn từ nước ngoài bấm gửi mười nghìn đô la Mỹ về Việt Nam phụ gia đình sửa nhà.
+
+3
+00:00:06,250 --> 00:00:14,870
+Trên màn hình điện thoại, biên lai ghi rất rõ phí chuyển khoản bốn mươi đô la, tương đương một triệu đồng nếu nhân theo tỷ giá giữa ngày là hai mươi lăm nghìn đồng một đô.
+
+4
+00:00:14,870 --> 00:00:18,140
+Tức là mười nghìn đô đáng giá tròn hai trăm năm mươi triệu đồng.
+
+5
+00:00:18,140 --> 00:00:23,170
+Hai ngày sau, tin nhắn báo có tại Việt Nam hiện lên hai trăm bốn mươi hai triệu năm trăm nghìn đồng.
+
+6
+00:00:23,170 --> 00:00:25,530
+Một triệu đồng tiền phí thì bạn đã biết trước.
+
+7
+00:00:25,530 --> 00:00:28,280
+Vậy bảy triệu năm trăm nghìn đồng còn lại biến đi đâu?
+
+8
+00:00:28,280 --> 00:00:30,510
+Không có hacker nào chạm vào giữa đường cả.
+
+9
+00:00:30,510 --> 00:00:35,320
+Khoản hụt đó nằm ngay trên dòng tỷ giá quy đổi của ngân hàng và chuỗi ngân hàng đại lý phía sau.
+
+10
+00:00:35,320 --> 00:00:44,650
+Hôm nay chúng ta sẽ đi qua năm chặng của một lệnh chuyển tiền xuyên biên giới và đặt ba đường ray cạnh nhau: ngân hàng truyền thống, công ty chuyển tiền công nghệ và đồng tiền ổn định.
+
+11
+00:00:45,230 --> 00:00:52,150
+Để hiểu vì sao mất tám triệu năm trăm nghìn đồng, ta phải tách tổng chi phí của một lệnh chuyển tiền quốc tế thành hai phần khác hẳn nhau.
+
+12
+00:00:52,150 --> 00:00:57,790
+Phần thứ nhất là phí hiển thị công khai trên biên lai, trong trường hợp này là bốn mươi đô la tức một triệu đồng.
+
+13
+00:00:57,790 --> 00:01:02,770
+Phần thứ hai là khoản chênh lệch tỷ giá ẩn so với tỷ giá bán buôn gốc của thị trường liên ngân hàng.
+
+14
+00:01:02,770 --> 00:01:17,350
+Theo phân tích của Ngân hàng Thanh toán Quốc tế về các đường ray xuyên biên giới, riêng phần chênh lệch tỷ giá bán lẻ tại các ngân hàng thương mại truyền thống thường dao động từ hai phẩy không đến bốn phẩy bảy phần trăm, ngay cả ở những cặp tiền tệ lớn và có thanh khoản cao nhất thế giới.
+
+15
+00:01:17,350 --> 00:01:24,080
+Lấy mức giữa ba phần trăm, tỷ giá hai mươi lăm nghìn đồng lập tức bị hạ xuống còn hai mươi bốn nghìn hai trăm năm mươi đồng khi mua vào.
+
+16
+00:01:24,080 --> 00:01:31,200
+Trên món tiền mười nghìn đô la, riêng phép trừ lặng lẽ này lấy đi đúng bảy triệu năm trăm nghìn đồng trước khi bạn kịp nhìn thấy con số báo có.
+
+17
+00:01:31,780 --> 00:01:38,260
+Khi bạn chuyển tiền từ ngân hàng này sang ngân hàng khác ở trong nước, cả hai đều nối chung vào một trung tâm bù trừ quốc gia.
+
+18
+00:01:38,260 --> 00:01:45,200
+Nhưng qua biên giới giữa hai quốc gia khác luật lệ và khác đồng tiền, hầu hết các ngân hàng không mở sẵn đường nối trực tiếp với nhau.
+
+19
+00:01:45,200 --> 00:01:50,950
+Vì vậy, ngân hàng ở nước ngoài phải gửi điện chỉ thị thanh toán sang một ngân hàng đại lý trung gian lớn ở giữa.
+
+20
+00:01:50,950 --> 00:01:54,160
+Thực chất không có đồng đô la giấy nào bay xuyên đại dương cả.
+
+21
+00:01:54,160 --> 00:01:59,150
+Các ngân hàng đặt sẵn ở nhau những tài khoản ngoại tệ đối ứng gọi là tài khoản Nostro và Vostro.
+
+22
+00:01:59,150 --> 00:02:04,650
+Khi lệnh đi, ngân hàng đại lý cắt giảm số dư ngoại tệ của ngân hàng gửi và ghi tăng số dư cho ngân hàng nhận.
+
+23
+00:02:04,650 --> 00:02:10,240
+Mỗi trạm gác dọc đường mất thời gian kiểm tra phòng chống rửa tiền và thu thêm phí quản lý tài khoản đại lý.
+
+24
+00:02:10,820 --> 00:02:16,000
+Trên mẫu lệnh chuyển tiền quốc tế luôn có một ô nhỏ gồm ba lựa chọn chia phí là OUR, SHA và BEN.
+
+25
+00:02:16,000 --> 00:02:23,800
+Nếu người gửi chọn OUR, người gửi trả toàn bộ phí của ngân hàng gửi lẫn phí các ngân hàng đại lý dọc đường để đầu nhận nhận tròn gốc ngoại tệ.
+
+26
+00:02:23,800 --> 00:02:30,580
+Nếu chọn SHA, người gửi chỉ trả phần phí tại ngân hàng đầu gửi, còn phí đại lý ở giữa bị cắt thẳng vào khoản tiền đang chạy.
+
+27
+00:02:30,580 --> 00:02:34,550
+Nếu chọn BEN, toàn bộ phí từ đầu đến cuối bị trừ sạch vào số tiền chuyển.
+
+28
+00:02:34,550 --> 00:02:46,820
+Nhiều doanh nghiệp nhập khẩu khi thanh toán hoá đơn mười nghìn đô la vì bấm nhầm sang SHA nên đối tác nước ngoài chỉ nhận về chín nghìn chín trăm bảy mươi đô la, để lại một khoản công nợ thiếu ba mươi đô la rất phiền toái.
+
+29
+00:02:47,400 --> 00:02:51,300
+Chuyển sang góc nhìn kế toán doanh nghiệp theo Thông tư 99 của Bộ Tài chính.
+
+30
+00:02:51,300 --> 00:03:02,530
+Ngày doanh nghiệp nhập lô hàng mười nghìn đô la với tỷ giá tham chiếu hai mươi lăm nghìn đồng, kế toán ghi Nợ tài khoản một năm sáu Hàng hóa và Có tài khoản ba ba một Phải trả cho người bán đúng hai trăm năm mươi triệu đồng.
+
+31
+00:03:02,530 --> 00:03:10,460
+Đến chiều ba mươi mốt tháng mười hai lúc mua ngoại tệ thanh toán, ngân hàng bán ra ở mức hai mươi lăm nghìn bảy trăm năm mươi đồng do biên tỷ giá ba phần trăm.
+
+32
+00:03:10,460 --> 00:03:15,400
+Tổng tiền chi khỏi tài khoản một một hai lên tới hai trăm năm mươi bảy triệu năm trăm nghìn đồng.
+
+33
+00:03:15,400 --> 00:03:22,520
+Phần bảy triệu năm trăm nghìn đồng đắt thêm đó không cộng vào giá vốn hàng hoá mà hạch toán thẳng vào tài khoản sáu ba lăm Chi phí tài chính.
+
+34
+00:03:22,520 --> 00:03:28,720
+Còn nếu cuối ngày lệnh vẫn đang kẹt đối soát ở ngân hàng đại lý, kế toán treo tạm vào tài khoản một một ba Tiền đang chuyển.
+
+35
+00:03:29,300 --> 00:03:32,930
+Hãy nhìn lại bảng tổng kết của đường ray thứ nhất sau hai ngày làm việc.
+
+36
+00:03:32,930 --> 00:03:40,120
+Với lệnh chuyển tiền mười nghìn đô la tương đương hai trăm năm mươi triệu đồng ở đầu vào, biên lai chỉ in nổi bật một triệu đồng tiền phí điện.
+
+37
+00:03:40,120 --> 00:03:46,440
+Nhưng thực tế người gửi hoặc người nhận vừa trả thêm bảy triệu năm trăm nghìn đồng qua tỷ giá mua bán ngoại tệ của ngân hàng.
+
+38
+00:03:46,440 --> 00:03:54,670
+Tổng chi phí thực tế lên tới tám triệu năm trăm nghìn đồng, chiếm đúng ba phẩy bốn phần trăm giá trị giao dịch và cao gấp tám phẩy năm lần con số hiện trên màn hình.
+
+39
+00:03:54,670 --> 00:04:02,510
+Với giao dịch nhỏ hơn như hai trăm đô la, gánh nặng phần trăm còn cao hơn nữa vì chi phí cố định cho từng điện chuyển và tuân thủ không chia nhỏ theo giá trị.
+
+40
+00:04:03,090 --> 00:04:05,850
+Đường ray thứ hai là các công ty chuyển tiền công nghệ.
+
+41
+00:04:05,850 --> 00:04:13,670
+Thay vì đẩy từng lệnh đi vòng qua chuỗi ngân hàng đại lý, họ mở tài khoản ngân hàng nội địa ở cả hai quốc gia và nạp sẵn tiền vào hai bể thanh khoản địa phương.
+
+42
+00:04:13,670 --> 00:04:22,120
+Khi người ở nước ngoài nộp mười nghìn đô la vào bể bên gửi, công ty đối chiếu xong sẽ chi tiền Việt từ bể Việt Nam chuyển thẳng qua mạng thanh toán nội địa cho người nhận.
+
+43
+00:04:22,120 --> 00:04:26,700
+Trong cùng một ngày, chiều tiền gửi đi và chiều tiền gửi về tự bù trừ cho nhau trên sổ nội bộ.
+
+44
+00:04:26,700 --> 00:04:38,380
+Nhờ cách tổ chức này, ở các hành lang thị trường phát triển cho lệnh mười nghìn đô la từ Mỹ, chi phí trung vị nén xuống chỉ còn bốn mươi đến sáu mươi đô la tức không phẩy năm phần trăm, tương đương một triệu hai trăm năm mươi nghìn đồng.
+
+45
+00:04:38,380 --> 00:04:45,870
+Người nhận cầm về tới hai trăm bốn mươi tám triệu bảy trăm năm mươi nghìn đồng, nhiều hơn đường ngân hàng tới sáu triệu hai trăm năm mươi nghìn đồng.
+
+46
+00:04:46,450 --> 00:04:51,940
+Đường ray thứ ba thường được nhắc đến gần đây là đồng tiền ổn định neo theo đô la Mỹ trên mạng chuỗi khối.
+
+47
+00:04:51,940 --> 00:04:57,290
+Nhiều người nhìn phí chuyển mạng chuỗi khối chỉ vài chục xu rồi tưởng đường ray này gần như miễn phí.
+
+48
+00:04:57,290 --> 00:05:01,180
+Nghiên cứu của Ngân hàng Thanh toán Quốc tế gọi đây là mô hình bánh mì kẹp.
+
+49
+00:05:01,180 --> 00:05:11,830
+Để trả được tiền sinh hoạt ngoài đời thật, giao dịch vẫn phải kẹp giữa hai cổng đổi tiền pháp định ở hai đầu: từ tiền ngân hàng đổi sang tài sản số ở nước gửi, rồi từ tài sản số đổi ngược ra nội tệ ở nước nhận.
+
+50
+00:05:11,830 --> 00:05:23,430
+Dù khúc giữa rất rẻ, hai đầu cổng chuyển đổi quyết định phần lớn tổng chi phí vì thu biên độ nạp rút, chịu thanh khoản mỏng ngoài đô la Mỹ dễ trượt giá ở hoá đơn lớn và gánh thêm chi phí sàng lọc tuân thủ phòng chống rửa tiền.
+
+51
+00:05:24,010 --> 00:05:26,750
+Quan trọng hơn cả là ranh giới pháp lý tại Việt Nam.
+
+52
+00:05:26,750 --> 00:05:34,220
+Pháp luật thanh toán không dùng tiền mặt của Việt Nam không công nhận tiền mã hoá hay đồng tiền ổn định là phương tiện thanh toán hợp pháp.
+
+53
+00:05:34,220 --> 00:05:41,160
+Mọi hành vi phát hành, cung ứng hoặc sử dụng tài sản mã hoá để trả tiền hàng hoá, dịch vụ hay chuyển tiền xuyên biên giới đều bị cấm.
+
+54
+00:05:41,160 --> 00:05:49,110
+Khung thí điểm tài sản mã hoá trong nước chỉ phục vụ giao dịch tài sản đầu tư qua tổ chức được cấp phép và bắt buộc thanh toán bằng tiền Việt Nam đồng.
+
+55
+00:05:49,110 --> 00:05:58,610
+Ngoài ra, mọi lệnh chuyển tiền một chiều từ Việt Nam ra nước ngoài qua ngân hàng đều phải có chứng từ chứng minh mục đích hợp pháp như du học, chữa bệnh hay thanh toán thương mại.
+
+56
+00:05:58,610 --> 00:06:05,040
+Vì thế, hai đường ray hợp pháp tại Việt Nam hiện nay vẫn là ngân hàng thương mại và các tổ chức chuyển tiền được cấp phép.
+
+57
+00:06:05,620 --> 00:06:13,100
+Lần tới khi có giao dịch xuyên biên giới mười nghìn đô la hay thậm chí chỉ hai trăm đô la, đừng chỉ đọc mỗi dòng phí cố định trên biên lai.
+
+58
+00:06:13,100 --> 00:06:18,900
+Hãy lấy số tiền thực tế chảy về tài khoản nhận, so trực tiếp với tỷ giá quy đổi giữa ngày tại thời điểm gửi.
+
+59
+00:06:18,900 --> 00:06:24,670
+Khoảng chênh giữa hai con số đó mới là chi phí thật sự của đường ray thanh toán mà tiền của bạn vừa đi qua.
+
+60
+00:06:24,670 --> 00:06:34,690
+Trên website Where Money Sleeps, bạn có thể bật lại mô phỏng năm ngôi nhà, đối chiếu đầy đủ các bút toán chênh lệch tỷ giá theo Thông tư 99 và thử ngay bộ câu hỏi trắc nghiệm cuối bài.

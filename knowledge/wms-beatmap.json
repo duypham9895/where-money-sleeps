@@ -1363,5 +1363,305 @@
         "t1": 109.679
       }
     ]
+  },
+  "crossborder": {
+    "story": "crossborder",
+    "title": "Gửi 10.000 USD qua biên giới: biên lai ghi phí 1 triệu đồng, sao đường ngân hàng vẫn ngốn thêm 7,5 triệu qua tỷ giá?",
+    "audioSrc": "public/audio/crossborder-beats.mp3",
+    "duration": 100.033,
+    "youtubeLongId": "kNOxrVKfxEU",
+    "youtubeShortId": "iEyWPPmQOMA",
+    "beats": [
+      {
+        "beat": 0,
+        "when": "22:10 · Ngày 01",
+        "title": "Đặt lệnh 10.000 USD: biên lai hiện phí 1 triệu, tỷ giá gốc 250 triệu",
+        "lit": [
+          0,
+          1
+        ],
+        "msgs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "tags": {
+          "0": [
+            "gửi 10.000 USD + 1tr phí",
+            "minus"
+          ],
+          "1": [
+            "kiểm chứng từ & khoá lệnh",
+            "plain"
+          ]
+        },
+        "t0": 0.18,
+        "t1": 17.274
+      },
+      {
+        "beat": 1,
+        "when": "08:30 · Ngày 02",
+        "title": "Tiền thật đứng yên: điện chỉ thị chạy qua ngân hàng đại lý",
+        "lit": [
+          1,
+          2
+        ],
+        "msgs": [
+          [
+            1,
+            2
+          ]
+        ],
+        "tags": {
+          "1": [
+            "phát điện qua đại lý",
+            "plain"
+          ],
+          "2": [
+            "đối soát Nostro & AML",
+            "plain"
+          ]
+        },
+        "t0": 17.854,
+        "t1": 33.856
+      },
+      {
+        "beat": 2,
+        "when": "14:00 · Ngày 02",
+        "title": "Biên tỷ giá 3% cắt 7,5 triệu đồng trước khi báo Có",
+        "lit": [
+          2,
+          3
+        ],
+        "msgs": [
+          [
+            2,
+            3
+          ]
+        ],
+        "tags": {
+          "2": [
+            "tất toán Nostro T+1",
+            "plain"
+          ],
+          "3": [
+            "cắt −7,5tr biên tỷ giá 3%",
+            "minus"
+          ]
+        },
+        "t0": 34.436,
+        "t1": 54.742
+      },
+      {
+        "beat": 3,
+        "when": "15:30 · Ngày 02",
+        "title": "Tổng chi phí thật lên tới 8,5 triệu (3,4%), gấp 8,5 lần dòng phí",
+        "lit": [
+          3,
+          4
+        ],
+        "msgs": [
+          [
+            3,
+            4,
+            "money"
+          ]
+        ],
+        "tags": {
+          "3": [
+            "giải ngân TK 112",
+            "plain"
+          ],
+          "4": [
+            "nhận +242.500.000 đ",
+            "plus"
+          ]
+        },
+        "t0": 55.322,
+        "t1": 76.5
+      },
+      {
+        "beat": 4,
+        "when": "So sánh 3 đường ray",
+        "title": "Bể thanh khoản hai đầu giúp tiết kiệm 7,25 triệu; tài sản số bị cấm thanh toán ở VN",
+        "lit": [
+          0,
+          3,
+          4
+        ],
+        "msgs": [
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            4,
+            "money"
+          ]
+        ],
+        "tags": {
+          "0": [
+            "bể MTO phí 0,5%",
+            "plain"
+          ],
+          "4": [
+            "nhận +248.750.000 đ",
+            "plus"
+          ]
+        },
+        "t0": 77.08,
+        "t1": 99.583
+      }
+    ]
+  },
+  "gigpay": {
+    "story": "gigpay",
+    "title": "Trả 100.000 đồng cuốc xe trên app: thẻ trừ sau 3 giây, vì sao tài xế chờ đối soát hoặc trả 2.000 đồng rút ngay?",
+    "audioSrc": "public/audio/gigpay-beats.mp3",
+    "duration": 92.773,
+    "youtubeLongId": "I6ACK9wpLV4",
+    "youtubeShortId": "3NO2nVbhcHo",
+    "beats": [
+      {
+        "beat": 0,
+        "when": "21:30 · Kết thúc chuyến",
+        "title": "Bạn trả 100.000 đ trong 3 giây: tiền chưa sang tay tài xế",
+        "lit": [
+          0,
+          1
+        ],
+        "msgs": [
+          [
+            0,
+            1
+          ]
+        ],
+        "tags": {
+          "0": [
+            "chạm −100.000 đ (3 giây)",
+            "minus"
+          ],
+          "1": [
+            "ghi nhận chờ đối soát",
+            "plain"
+          ]
+        },
+        "t0": 0.18,
+        "t1": 16.11
+      },
+      {
+        "beat": 1,
+        "when": "21:35 · Chia ba dòng",
+        "title": "Nền tảng chỉ ghi 20.000 đ doanh thu TK 511, treo 80.000 đ vào TK 3388",
+        "lit": [
+          1,
+          3
+        ],
+        "msgs": [
+          [
+            1,
+            3
+          ]
+        ],
+        "tags": {
+          "1": [
+            "TK 511: +20k · TK 3388: 80k",
+            "plain"
+          ],
+          "3": [
+            "ví đối tác hiện +75.500 đ",
+            "plain"
+          ]
+        },
+        "t0": 16.69,
+        "t1": 34.282
+      },
+      {
+        "beat": 2,
+        "when": "Gom 10.000 đơn/ngày",
+        "title": "Gom 10.000 đơn/ngày chậm 3 ngày: 2,265 tỷ tiền ngủ trong tài khoản đảm bảo",
+        "lit": [
+          1,
+          2
+        ],
+        "msgs": [
+          [
+            1,
+            2,
+            "money"
+          ]
+        ],
+        "tags": {
+          "1": [
+            "chậm trả 3 ngày đối soát",
+            "plain"
+          ],
+          "2": [
+            "giữ tách bạch 2,265 tỷ đ",
+            "plus"
+          ]
+        },
+        "t0": 34.863,
+        "t1": 52.241
+      },
+      {
+        "beat": 3,
+        "when": "Chặng 2 · Rút tiền",
+        "title": "Nút bấm 'Rút tiền ngay': mất 2.000 đ (2,65%) cho một lần rút 75.500 đ",
+        "lit": [
+          2,
+          3
+        ],
+        "msgs": [
+          [
+            2,
+            3,
+            "money"
+          ]
+        ],
+        "tags": {
+          "2": [
+            "trừ −2.000 đ rút ngay",
+            "minus"
+          ],
+          "3": [
+            "thực nhận +73.500 đ",
+            "plus"
+          ]
+        },
+        "t0": 52.821,
+        "t1": 71.749
+      },
+      {
+        "beat": 4,
+        "when": "Kỳ kê khai thuế",
+        "title": "Nộp thay 4.500 đ thuế GTGT & TNCN: khép kín đường đi của 100.000 đồng",
+        "lit": [
+          2,
+          4
+        ],
+        "msgs": [
+          [
+            2,
+            4,
+            "money"
+          ]
+        ],
+        "tags": {
+          "2": [
+            "nộp thay 4.500 đ thuế",
+            "plain"
+          ],
+          "4": [
+            "Kho bạc nhận +4.500 đ",
+            "plus"
+          ]
+        },
+        "t0": 72.329,
+        "t1": 92.323
+      }
+    ]
   }
 }

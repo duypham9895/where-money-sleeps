@@ -1,0 +1,407 @@
+{
+  "schemaVersion": "1.5-qd65-locked-stage-brand-and-financial-specialists",
+  "story": "crossborder",
+  "storyStatus": "published",
+  "brandSafetyAudit": {
+    "specialist": "brand-safety-reviewer",
+    "rule": "LUẬT 4 (VOICE-AND-PROSODY-SPEC.md §5)",
+    "checks": [
+      "B1_zero_commercial_proper_nouns",
+      "B2_fourth_wall_tool_immunity",
+      "B3_canonical_5house_archetypes",
+      "B4_frame_and_metadata_audit"
+    ],
+    "status": "PASS",
+    "scenesAudited": 16,
+    "properNounsFound": 0
+  },
+  "financialSpecialistAudit": {
+    "specialist": "tai-chinh-reviewer",
+    "kbFile": "knowledge/finance-kb.json",
+    "kbLastCrawledAt": "2026-11-28T11:43:16+07:00",
+    "checks": [
+      "F1_banking_payment_credit_mechanics",
+      "F2_financial_math_irr_eir_ledger",
+      "F3_regulatory_freshness_tt99_2025",
+      "F4_cross_format_post_to_video_fidelity"
+    ],
+    "status": "PASS",
+    "details": [
+      "Cơ chế ngân hàng & phân tách 3 kênh (wire · pipe · book) chuẩn xác (crossborder_correspondent_fx_markup_vs_mto_pool_vs_stablecoin)",
+      "Kho tri thức pháp quy TT 99/2025 & NHNN khớp 100% (các TK sử dụng: 112, 113, 156, 331, 515, 635, 642)",
+      "Đồng nhất số liệu & bản chất tài chính xuyên suốt Bài viết (Diorama + Khảo cứu 2 tầng) ↔ Video (Long 16:9 + Short 9:16)"
+    ]
+  },
+  "youtubeChannel": {
+    "handle": "@WhereMoneySleeps",
+    "url": "https://www.youtube.com/@WhereMoneySleeps"
+  },
+  "licenceCheck": {
+    "audio": {
+      "id": "vieneu-tts-local-apache2",
+      "licence": "Apache License 2.0"
+    },
+    "video": {
+      "id": "google-veo-video-generation",
+      "licence": "Google APIs Terms of Service & Gemini API Additional Terms (Commercial usage permitted; SynthID watermark preserved; YouTube containsSyntheticMedia=true declared)"
+    }
+  },
+  "formats": {
+    "long": {
+      "title": "Gửi 10.000 USD qua biên giới: phí 1 triệu, sao ngân hàng vẫn ngốn thêm 7,5 triệu?",
+      "aspectRatio": "16:9",
+      "resolution": "1920x1080",
+      "videoMode": "programmatic",
+      "videoGenerator": {
+        "provider": "Programmatic Paper-Warm Minimalist Craft 30fps (wms-render-v50-focus.py)",
+        "sdk": "local-pillow-ffmpeg",
+        "heroModelId": "wms-render-v50-focus",
+        "bodyModelId": "wms-render-v50-focus",
+        "referenceImages": [
+          "public/brand/youtube-banner-2560x1440-safezone.jpg",
+          "public/brand/youtube-avatar-1024x1024.png"
+        ],
+        "cacheDir": ".cache/google-veo/"
+      },
+      "audioGenerator": {
+        "provider": "VieNeu-TTS v3 Turbo Local (ONNX Runtime, Apache 2.0 + Cached SFX + Warm Room Tone Bed)",
+        "synthesisMode": "single_take_continuous_with_breath_bridges",
+        "continuousCacheFile": ".cache/tts/crossborder_long_continuous.json",
+        "breathBridgeSeconds": 0.36,
+        "roomToneBedDbfs": -33.0,
+        "transitionSfxDbfs": -22.0,
+        "cacheDir": ".cache/tts/"
+      },
+      "visualTransitionEngine": {
+        "version": "4.3-broadcast-split-stage-30fps",
+        "stageMotion": "0px_pan_1.00x_zoom_locked_stage",
+        "stageLayout": "3_zone_non_overlapping_split_stage_luat_8",
+        "fps": 30,
+        "crossDissolveSeconds": 0.96,
+        "easing": "cubic_smoothstep",
+        "captionMode": "phrase_by_phrase_constant_weight_pill_highlight",
+        "liveConduitAnimation": true
+      },
+      "loudnessTarget": "-14 LUFS (true peak <= -1.0 dBTP)",
+      "elevenlabsVoiceId": "vieneu:Hải Đăng",
+      "youtubeId": "kNOxrVKfxEU",
+      "embedStatus": "uploaded_public",
+      "outputMp4": "dist/youtube/crossborder-long-16x9.mp4",
+      "youtubeUploadSpec": {
+        "api": "YouTube Data API v3 — videos.insert (part=snippet,status)",
+        "channelHandle": "@WhereMoneySleeps",
+        "channelUrl": "https://www.youtube.com/@WhereMoneySleeps",
+        "articleUrl": "https://wheremoneysleeps.duyslab.icu/?story=crossborder",
+        "categoryId": "27",
+        "defaultLanguage": "vi",
+        "privacyStatus": "public",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "selfDeclaredMadeForKids": false,
+        "containsSyntheticMedia": true,
+        "chaptersDescription": "0:00 22:10 tối: gửi 10.000 USD, phí ghi 1 triệu nhưng thực nhận hụt 8,5 triệu\n0:54 Bước 1: Hai lớp chi phí — phí hiện và biên tỷ giá ẩn\n1:48 Bước 2: Vì sao tiền không đi thẳng mà phải qua ngân hàng đại lý?\n2:42 Bước 3: Bẫy ba chữ cái OUR, SHA và BEN trên lệnh chuyển tiền\n3:36 Bước 4: Sổ doanh nghiệp nhập khẩu theo Thông tư 99/2025\n4:30 Bước 5: Tổng thiệt hại 8,5 triệu đồng — gấp 8,5 lần biên lai\n5:24 Bước 6: Đường ray thứ hai — Fintech MTO và bể thanh khoản nạp sẵn\n6:18 Bước 7: Đường ray thứ ba — Stablecoin và ảo giác miễn phí\n7:12 Bước 8: Lằn ranh pháp lý Việt Nam & so sánh 3 đường ray\n8:06 Tổng kết: nhìn tổng chi phí trước khi bấm chuyển",
+        "description": "[TIẾNG VIỆT]\n📖 Tự nhập số & mở sổ Thông tư 99/2025 của bài này: https://wheremoneysleeps.duyslab.icu/?story=crossborder\n▶ Xem bản tóm tắt dọc 9:16 (Shorts): https://youtu.be/iEyWPPmQOMA\n🌐 Xem trọn bộ 10 bài tương tác: https://wheremoneysleeps.duyslab.icu\n\nGửi 10.000 USD tương đương 250 triệu (ví dụ), biên lai chỉ ghi 1 triệu tiền phí điện, nhưng chênh lệch tỷ giá ẩn 3% âm thầm lấy thêm 7,5 triệu qua chuỗi ngân hàng đại lý.\n\nCác chặng trong video:\n0:00 22:10 tối: gửi 10.000 USD, phí ghi 1 triệu nhưng thực nhận hụt 8,5 triệu\n0:54 Bước 1: Hai lớp chi phí — phí hiện và biên tỷ giá ẩn\n1:48 Bước 2: Vì sao tiền không đi thẳng mà phải qua ngân hàng đại lý?\n2:42 Bước 3: Bẫy ba chữ cái OUR, SHA và BEN trên lệnh chuyển tiền\n3:36 Bước 4: Sổ doanh nghiệp nhập khẩu theo Thông tư 99/2025\n4:30 Bước 5: Tổng thiệt hại 8,5 triệu đồng — gấp 8,5 lần biên lai\n5:24 Bước 6: Đường ray thứ hai — Fintech MTO và bể thanh khoản nạp sẵn\n6:18 Bước 7: Đường ray thứ ba — Stablecoin và ảo giác miễn phí\n7:12 Bước 8: Lằn ranh pháp lý Việt Nam & so sánh 3 đường ray\n8:06 Tổng kết: nhìn tổng chi phí trước khi bấm chuyển\n\nMọi con số chỉ làm ví dụ để thấy đường đi của tiền qua sổ sách, không lấy tên ngân hàng hay thương hiệu thật, và không phải lời khuyên tài chính.\n\n────────────────────────\n\n[ENGLISH]\n📖 Interactive Walkthrough, Calculators & Circular 99 ⇄ IFRS/GAAP Ledger: https://wheremoneysleeps.duyslab.icu/?story=crossborder&lang=en\n▶ Watch the 9:16 Quick Summary (Shorts): https://youtu.be/iEyWPPmQOMA\n🌐 Full Library: https://wheremoneysleeps.duyslab.icu/?lang=en\n\nA 10,000 USD transfer (250M VND illustrative mid-market value) lists just a 1M VND wire fee on the receipt, while a hidden 3% FX spread through correspondent banks quietly trims 7.5M VND. (Unofficial summary of Circular 99/2025/TT-BTC.)\n\nChapters:\n0:00 22:10 transfer: 1M receipt fee vs 8.5M total drop\n0:54 Step 1: Two cost layers—explicit fee and implicit FX markup\n1:48 Step 2: Correspondent banks and Nostro/Vostro accounts\n2:42 Step 3: OUR, SHA, and BEN fee instructions\n3:36 Step 4: Importer books under Circular 99/2025\n4:30 Step 5: Real bank cost hits 8.5M VND (8.5x the receipt)\n5:24 Step 6: Rail 2—Prefunded fintech pools save 7.25M VND\n6:18 Step 7: Rail 3—The stablecoin sandwich and real bottlenecks\n7:12 Step 8: Vietnam's legal boundary & 3-rail summary\n8:06 Wrap-up: check landed cash against the mid-market rate\n\nNote: Numbers and scenes are everyday illustrative examples showing how payments clear and settle (unofficial summary of Circular 99/2025/TT-BTC). Zero real brands; not financial advice.\n\nWhere Money Sleeps (@WhereMoneySleeps) · https://wheremoneysleeps.duyslab.icu"
+      },
+      "scenes": [
+        {
+          "sceneIndex": 0,
+          "time": "0:00 – 0:54",
+          "beat": null,
+          "sha256CacheKey": "63085e057458e4bfbfd5f5dc90fb8005167c2cd437c179ec15f687def8529ac7",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "Mặt cắt 5 ngôi nhà lúc 22:10: người gửi đặt 10.000 USD (250 triệu đ), màn hình biên lai chỉ ghi 1 triệu phí điện, vế phải cho thấy số tiền thực nhận chỉ còn 242,5 triệu đ.",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 193
+        },
+        {
+          "sceneIndex": 1,
+          "time": "0:54 – 1:48",
+          "beat": 0,
+          "sha256CacheKey": "b4ddff6182e1fb82ce27550122bcff1340298499e8d2ca1d826324ea79e0e27e",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "Thước tách chi phí thành 2 khúc: 1 triệu phí điện hiển thị rõ và 7,5 triệu chênh lệch tỷ giá ẩn (3%) bên dưới.",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 203
+        },
+        {
+          "sceneIndex": 2,
+          "time": "1:48 – 2:42",
+          "beat": 1,
+          "sha256CacheKey": "26fa27abc01a4f345d94915e12eacf508ade640830244d07a7574d28418fbee1",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "Bản đồ kết nối giữa Ngân hàng gửi → Ngân hàng đại lý trung gian (Nostro/Vostro) → Ngân hàng nhận Việt Nam.",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 167
+        },
+        {
+          "sceneIndex": 3,
+          "time": "2:42 – 3:36",
+          "beat": 1,
+          "sha256CacheKey": "9b64923268680b1def7265e78b537b17a1147922336741d8e79ea202ae5e66be",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "Ba thẻ so sánh OUR (gửi chịu hết), SHA (chia đôi, đại lý trừ vào gốc), BEN (nhận chịu toàn bộ).",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 149
+        },
+        {
+          "sceneIndex": 4,
+          "time": "3:36 – 4:30",
+          "beat": 2,
+          "sha256CacheKey": "60bd04f2c21491d8239679fa28f334a6f92a180f412afbd57e6507df942a2161",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "Bảng chữ T đối ứng: ngày nhận hàng Nợ TK 156 / Có TK 331 (250tr); ngày trả nợ Nợ TK 331 (250tr) + Nợ TK 635 (7,5tr) / Có TK 113 (257,5tr).",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 182
+        },
+        {
+          "sceneIndex": 5,
+          "time": "4:30 – 5:24",
+          "beat": 3,
+          "sha256CacheKey": "cd4bfccf2345054d696c2f543d411074cb599ca1d9f2615e4fd2603ba6eaa48b",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "Thanh so sánh đối xứng: 1 triệu phí trên biên lai (11,8%) vs 7,5 triệu biên tỷ giá ẩn (88,2%).",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 147
+        },
+        {
+          "sceneIndex": 6,
+          "time": "5:24 – 6:18",
+          "beat": 4,
+          "sha256CacheKey": "4514f5176e55ab546c2a7dbcd57afeea5a0772a946df47cceccfec2c41a356f7",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "Hai bể tiền nội địa đặt sẵn ở 2 nước, mũi tên bù trừ hai chiều không cần vượt biên từng lệnh.",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 192
+        },
+        {
+          "sceneIndex": 7,
+          "time": "6:18 – 7:12",
+          "beat": 4,
+          "sha256CacheKey": "ca1a4b43d9f15805347b07a90d6cc46bc1cfb90b4b41539627da21853801f3d4",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "Sơ đồ bánh mì kẹp 3 khúc: Fiat On-Ramp (phí) → On-chain (rẻ) → Fiat Off-Ramp (phí + trượt giá).",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 162
+        },
+        {
+          "sceneIndex": 8,
+          "time": "7:12 – 8:06",
+          "beat": 4,
+          "sha256CacheKey": "cf21822074cc2dc5aeb48119d62a03ec00add65ae06c0ccf15ff9229c8389d8d",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "Bảng 3 cột so sánh Ngân hàng đại lý (242,5tr) · Fintech MTO (248,75tr) · Tài sản số (bị cấm thanh toán ở VN).",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 170
+        },
+        {
+          "sceneIndex": 9,
+          "time": "8:06 – 9:00",
+          "beat": null,
+          "sha256CacheKey": "1c6be4dcb9c112340f9654a323157ca734fdc5111fe3f047e7f43c3326bcd7f0",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "Ba thẻ tổng kết 3 đường ray và công thức kiểm tra trước khi gửi: Giá trị thực nhận vs Giá trị giữa ngày.",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 122
+        }
+      ]
+    },
+    "short": {
+      "title": "Gửi 10.000 USD: phí 1 triệu, sao ngân hàng vẫn ngốn thêm 7,5 triệu qua tỷ giá?",
+      "aspectRatio": "9:16",
+      "resolution": "1080x1920",
+      "videoMode": "programmatic",
+      "videoGenerator": {
+        "provider": "Programmatic Paper-Warm Minimalist Craft 30fps (wms-render-v50-focus.py)",
+        "sdk": "local-pillow-ffmpeg",
+        "heroModelId": "wms-render-v50-focus",
+        "bodyModelId": "wms-render-v50-focus",
+        "referenceImages": [
+          "public/brand/youtube-banner-2560x1440-safezone.jpg",
+          "public/brand/youtube-avatar-1024x1024.png"
+        ],
+        "cacheDir": ".cache/google-veo/"
+      },
+      "audioGenerator": {
+        "provider": "VieNeu-TTS v3 Turbo Local (ONNX Runtime, Apache 2.0 + Cached SFX + Warm Room Tone Bed)",
+        "synthesisMode": "single_take_continuous_with_breath_bridges",
+        "continuousCacheFile": ".cache/tts/crossborder_short_continuous.json",
+        "breathBridgeSeconds": 0.36,
+        "roomToneBedDbfs": -33.0,
+        "transitionSfxDbfs": -22.0,
+        "cacheDir": ".cache/tts/"
+      },
+      "visualTransitionEngine": {
+        "version": "4.3-broadcast-split-stage-30fps",
+        "stageMotion": "0px_pan_1.00x_zoom_locked_stage",
+        "stageLayout": "3_zone_non_overlapping_split_stage_luat_8",
+        "fps": 30,
+        "crossDissolveSeconds": 0.96,
+        "easing": "cubic_smoothstep",
+        "captionMode": "phrase_by_phrase_constant_weight_pill_highlight",
+        "liveConduitAnimation": true
+      },
+      "loudnessTarget": "-14 LUFS (true peak <= -1.0 dBTP)",
+      "elevenlabsVoiceId": "vieneu:Hải Đăng",
+      "youtubeId": "iEyWPPmQOMA",
+      "embedStatus": "uploaded_public",
+      "outputMp4": "dist/youtube/crossborder-short-9x16.mp4",
+      "youtubeUploadSpec": {
+        "api": "YouTube Data API v3 — videos.insert (part=snippet,status)",
+        "channelHandle": "@WhereMoneySleeps",
+        "channelUrl": "https://www.youtube.com/@WhereMoneySleeps",
+        "articleUrl": "https://wheremoneysleeps.duyslab.icu/?story=crossborder",
+        "categoryId": "27",
+        "defaultLanguage": "vi",
+        "privacyStatus": "public",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "selfDeclaredMadeForKids": false,
+        "containsSyntheticMedia": true,
+        "chaptersDescription": "0:00 Gửi 10.000 USD: phí 1 triệu, sao ngân hàng vẫn ngốn thêm 7,5 triệu qua tỷ giá?\n0:12 Scene 2\n0:24 Scene 3\n0:36 Scene 4\n0:48 Scene 5\n0:58 Scene 6",
+        "description": "[TIẾNG VIỆT]\n📖 Tự nhập số & mở sổ Thông tư 99/2025 của bài này: https://wheremoneysleeps.duyslab.icu/?story=crossborder\n▶ Xem bài giảng 16:9 đầy đủ: https://youtu.be/kNOxrVKfxEU\n🌐 Xem trọn bộ 10 bài tương tác: https://wheremoneysleeps.duyslab.icu\n\nGửi 10.000 USD tương đương 250 triệu (ví dụ), biên lai chỉ ghi 1 triệu tiền phí điện, nhưng chênh lệch tỷ giá ẩn 3% âm thầm lấy thêm 7,5 triệu qua chuỗi ngân hàng đại lý.\n\nCác chặng trong video:\n0:00 Gửi 10.000 USD: phí 1 triệu, sao ngân hàng vẫn ngốn thêm 7,5 triệu qua tỷ giá?\n0:12 Scene 2\n0:24 Scene 3\n0:36 Scene 4\n0:48 Scene 5\n0:58 Scene 6\n\nMọi con số chỉ làm ví dụ để thấy đường đi của tiền qua sổ sách, không lấy tên ngân hàng hay thương hiệu thật, và không phải lời khuyên tài chính.\n\n────────────────────────\n\n[ENGLISH]\n📖 Interactive Walkthrough, Calculators & Circular 99 ⇄ IFRS/GAAP Ledger: https://wheremoneysleeps.duyslab.icu/?story=crossborder&lang=en\n▶ Watch the Full 16:9 Deep Dive: https://youtu.be/kNOxrVKfxEU\n🌐 Full Library: https://wheremoneysleeps.duyslab.icu/?lang=en\n\nA 10,000 USD transfer (250M VND illustrative mid-market value) lists just a 1M VND wire fee on the receipt, while a hidden 3% FX spread through correspondent banks quietly trims 7.5M VND. (Unofficial summary of Circular 99/2025/TT-BTC.)\n\nChapters:\n0:00 Sending 10,000 USD: 1M fee on paper, so why did 7.5M more vanish?\n0:12 Scene 2\n0:24 Scene 3\n0:36 Scene 4\n0:48 Scene 5\n0:58 Scene 6\n\nNote: Numbers and scenes are everyday illustrative examples showing how payments clear and settle (unofficial summary of Circular 99/2025/TT-BTC). Zero real brands; not financial advice.\n\nWhere Money Sleeps (@WhereMoneySleeps) · https://wheremoneysleeps.duyslab.icu"
+      },
+      "scenes": [
+        {
+          "sceneIndex": 0,
+          "time": "0:00 – 0:12",
+          "beat": 0,
+          "sha256CacheKey": "f76d5b47dfb48f6505bb510aed35c7f1aaa624f27d4c15b288fe506d0e005bdd",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "Biên lai gửi 10.000 USD ghi phí 1 triệu vs tin nhắn nhận hụt 8,5 triệu.",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 42
+        },
+        {
+          "sceneIndex": 1,
+          "time": "0:12 – 0:24",
+          "beat": 1,
+          "sha256CacheKey": "5d343998c65a847f6c973548a4c184bfd3349071e2f348027b83c5746554b29b",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "Thước tỷ giá 25.000 đ hạ xuống 24.250 đ (chênh 3% = 7,5 triệu đ).",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 35
+        },
+        {
+          "sceneIndex": 2,
+          "time": "0:24 – 0:36",
+          "beat": 2,
+          "sha256CacheKey": "0b628b0d150444bf05a25f234c366e6ea544c5d3c9d0d00935097ff7c8dcbca2",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "Chuỗi ngân hàng đại lý Nostro và bút toán TK 635 trên sổ doanh nghiệp.",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 38
+        },
+        {
+          "sceneIndex": 3,
+          "time": "0:36 – 0:48",
+          "beat": 3,
+          "sha256CacheKey": "357cb2e3b05fe4196e0ca27159884675737895b457ae868879a2c02623c8caf4",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "Bể thanh khoản nạp sẵn của Fintech MTO giữ được 248.750.000 đ (phí 0,5%).",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 41
+        },
+        {
+          "sceneIndex": 4,
+          "time": "0:48 – 0:58",
+          "beat": 4,
+          "sha256CacheKey": "f52f9ecd86feef4327c7a3707dfb23030ff5b49b9a0ad53584e442116b83f8d2",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "Ba đường ray + cảnh báo lằn ranh pháp lý Việt Nam với tài sản mã hoá.",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 34
+        },
+        {
+          "sceneIndex": 5,
+          "time": "0:58 – 1:08",
+          "beat": null,
+          "sha256CacheKey": "466b188a48f46eea2f1b7084723bbd16fa068bb86db0c5b53fe9667a8b761f4c",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "Công thức kiểm tra: Số tiền thực nhận vs Tỷ giá giữa ngày.",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 31
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,139 @@
+1
+00:00:00,300 --> 00:00:05,920
+At nine-thirty on a rainy night, you tap to pay one hundred thousand dong for a ride home.
+
+2
+00:00:05,920 --> 00:00:12,790
+Within three seconds, your card alert confirms the charge, so you step out thinking the driver has your money.
+
+3
+00:00:12,790 --> 00:00:16,790
+Yet on the driver's phone, zero cash has entered a bank account.
+
+4
+00:00:16,790 --> 00:00:31,840
+That balance sits inside a closed app wallet, already trimmed by a twenty-thousand-dong commission and four thousand five hundred dong in withheld tax, and pulling it out right away can trigger another two-thousand-dong instant cash-out fee.
+
+5
+00:00:31,840 --> 00:00:38,340
+Today we follow how a one-hundred-thousand-dong gig transaction splits across two stages and five stops.
+
+6
+00:00:38,920 --> 00:00:46,020
+Scanning a QR code at a neighborhood cafe moves money in one hop straight from your bank to the owner's bank.
+
+7
+00:00:46,020 --> 00:00:54,880
+Ride-hailing, food delivery, and freelance platforms run on a two-stage rail highlighted by Bank for International Settlements research.
+
+8
+00:00:54,880 --> 00:00:57,810
+Stage one sends your payment to the platform.
+
+9
+00:00:57,810 --> 00:01:03,480
+Stage two happens hours or days later when the platform settles earnings to the worker.
+
+10
+00:01:03,480 --> 00:01:10,830
+Sitting in the middle turns the platform into a private payment hub controlling settlement speed and payout fees.
+
+11
+00:01:11,410 --> 00:01:19,490
+Look at how one hundred thousand dong splits on the platform's books under Circular ninety-nine of twenty twenty-five (unofficial summary).
+
+12
+00:01:19,490 --> 00:01:29,660
+Because the app acts as an agent connecting riders and independent drivers, it records only its twenty percent commission—twenty thousand dong—in Revenue Account five one one.
+
+13
+00:01:29,660 --> 00:01:44,710
+The remaining eighty thousand dong splits into seventy-five thousand five hundred dong owed to the driver and four thousand five hundred dong in VAT and income tax withheld on the driver's behalf, both parked in Other payables Account three three eight eight.
+
+14
+00:01:45,290 --> 00:01:50,810
+When your card clears in three seconds, cash is still moving through the payment gateway.
+
+15
+00:01:50,810 --> 00:02:03,580
+The platform books Debit Account one three eight eight Other receivables for one hundred thousand dong against Credit five one one for twenty thousand and Credit three three eight eight for eighty thousand.
+
+16
+00:02:03,580 --> 00:02:17,590
+Once the gateway settles, real cash lands inside a segregated Demand deposits Account one one two, while the platform pays its one-thousand-five-hundred-dong gateway processing fee out of Selling expenses Account six four one.
+
+17
+00:02:18,170 --> 00:02:22,690
+Holding seventy-five thousand five hundred dong on one ride looks small.
+
+18
+00:02:22,690 --> 00:02:27,530
+Scale that to ten thousand rides a day—one billion dong in daily collections.
+
+19
+00:02:27,530 --> 00:02:35,690
+Across a three-day settlement lag, partner float waiting inside the platform hits two billion two hundred sixty-five million dong.
+
+20
+00:02:35,690 --> 00:02:47,370
+Vietnam's payment intermediary rules require platforms to segregate collection and payout guarantee accounts from corporate operating cash and maintain full backing for issued e-wallets.
+
+21
+00:02:47,950 --> 00:02:57,950
+Even with segregated escrow rules, BIS warnings highlight a sharp legal gap between a closed-loop platform wallet and a personal bank account.
+
+22
+00:02:57,950 --> 00:03:07,100
+Numbers inside an app wallet represent an internal liability on the platform's books rather than personally insured bank deposits.
+
+23
+00:03:07,100 --> 00:03:17,380
+If a platform suffers technical freezes, surge chargebacks, or liquidity distress, workers waiting on payouts stand directly in the line of delay.
+
+24
+00:03:17,960 --> 00:03:20,880
+Stage two moves money out to the driver's bank.
+
+25
+00:03:20,880 --> 00:03:33,160
+Waiting until the weekly settlement run clears Debit Account three three eight eight against Credit Account one one two for the full seventy-five thousand five hundred dong with zero withdrawal fee.
+
+26
+00:03:33,160 --> 00:03:37,630
+Yet drivers paying daily fuel and meal bills often tap instant cash-out.
+
+27
+00:03:37,630 --> 00:03:49,530
+A two-thousand-dong instant fee drops bank proceeds to seventy-three thousand five hundred dong—a two point six five percent cut on a single trip that flows straight into Account five one one.
+
+28
+00:03:50,110 --> 00:03:56,000
+Flat two-thousand-dong withdrawal fees bite hardest on workers cashing out small daily balances.
+
+29
+00:03:56,000 --> 00:04:05,750
+Batching payouts at five hundred thousand dong lowers that ratio to zero point four percent, yet daily liquidity needs push workers toward immediate transfers.
+
+30
+00:04:05,750 --> 00:04:18,090
+That is why BIS Paper one seven seven urges authorities to open interoperable public Fast Payment Systems, letting platforms push instant low-cost bank payouts without charging workers extra for speed.
+
+31
+00:04:18,670 --> 00:04:27,330
+Finally, the four thousand five hundred dong withheld on your fare moves from segregated escrow to the State Treasury on filing day.
+
+32
+00:04:27,330 --> 00:04:32,250
+What if you handed the driver a one-hundred-thousand-dong banknote instead?
+
+33
+00:04:32,250 --> 00:04:46,420
+Then the driver holds every dong immediately, and the platform reverses the flow—deducting twenty-four thousand five hundred dong for its commission and tax withholding straight out of the driver's card-ride balance.
+
+34
+00:04:47,000 --> 00:05:13,990
+So every slice of your one-hundred-thousand-dong rainy-night ride lands in a specific ledger: twenty thousand stays with the platform, four thousand five hundred goes to the tax treasury, and seventy-five thousand five hundred reaches the driver—unless they pay two thousand dong to get it right away.
+
+35
+00:05:13,990 --> 00:05:24,390
+Explore the interactive five-house diorama, Circular ninety-nine entries, and self-check quiz on Where Money Sleeps.

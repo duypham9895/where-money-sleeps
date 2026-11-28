@@ -309,7 +309,31 @@
         "public/brand/insure-fig-3.webp",
         "public/brand/insure-fig-4.avif",
         "public/brand/insure-fig-4.jpg",
-        "public/brand/insure-fig-4.webp"
+        "public/brand/insure-fig-4.webp",
+        "public/brand/crossborder-fig-1.avif",
+        "public/brand/crossborder-fig-1.jpg",
+        "public/brand/crossborder-fig-1.webp",
+        "public/brand/crossborder-fig-2.avif",
+        "public/brand/crossborder-fig-2.jpg",
+        "public/brand/crossborder-fig-2.webp",
+        "public/brand/crossborder-fig-3.avif",
+        "public/brand/crossborder-fig-3.jpg",
+        "public/brand/crossborder-fig-3.webp",
+        "public/brand/crossborder-fig-4.avif",
+        "public/brand/crossborder-fig-4.jpg",
+        "public/brand/crossborder-fig-4.webp",
+        "public/brand/gigpay-fig-1.avif",
+        "public/brand/gigpay-fig-1.jpg",
+        "public/brand/gigpay-fig-1.webp",
+        "public/brand/gigpay-fig-2.avif",
+        "public/brand/gigpay-fig-2.jpg",
+        "public/brand/gigpay-fig-2.webp",
+        "public/brand/gigpay-fig-3.avif",
+        "public/brand/gigpay-fig-3.jpg",
+        "public/brand/gigpay-fig-3.webp",
+        "public/brand/gigpay-fig-4.avif",
+        "public/brand/gigpay-fig-4.jpg",
+        "public/brand/gigpay-fig-4.webp"
       ]
     },
     {
@@ -388,6 +412,12 @@
       "audio_files": [
         {
           "file": "public/audio/insure-beats.mp3"
+        },
+        {
+          "file": "public/audio/crossborder-beats.mp3"
+        },
+        {
+          "file": "public/audio/gigpay-beats.mp3"
         }
       ]
     }

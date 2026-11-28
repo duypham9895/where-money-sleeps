@@ -1,0 +1,1471 @@
+{
+  "fig_scenes": [
+    1,
+    2,
+    6,
+    4
+  ],
+  "short": [
+    {
+      "is_hook": true,
+      "step": "MỞ ĐẦU · CÂU HỎI ĐẶT RA",
+      "ket": 0,
+      "ket_pct": 0.0,
+      "hud_left": "GỬI: 10.000 USD (250 TR)",
+      "hud_right": "THỰC NHẬN: 242,5 TRIỆU",
+      "step_cards": [
+        [
+          "B1 ĐẶT LỆNH",
+          "10.000 USD + 1tr"
+        ],
+        [
+          "B2 ĐẠI LÝ",
+          "Qua sổ Nostro"
+        ],
+        [
+          "B3 TỶ GIÁ",
+          "Biên 3% cắt 7,5tr"
+        ],
+        [
+          "B4 NHẬN TIỀN",
+          "Còn 242,5 triệu"
+        ],
+        [
+          "B5 SO SÁNH",
+          "Bể MTO 248,75tr"
+        ]
+      ],
+      "beat_headlines": [
+        [
+          "BIÊN LAI GHI PHÍ 1 TRIỆU",
+          "1 TRIỆU",
+          "GREEN"
+        ],
+        [
+          "NHƯNG CHỈ NHẬN 242,5 TRIỆU?",
+          "242,5 TRIỆU",
+          "AMBER"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 0,
+          "name": "NGƯỜI GỬI",
+          "sub": "Nước ngoài",
+          "tag": "GỬI 10.000 USD",
+          "beat": 1
+        },
+        {
+          "id": 4,
+          "name": "NGƯỜI NHẬN",
+          "sub": "Tại Việt Nam",
+          "tag": "CÒN 242,5 TRIỆU",
+          "beat": 2
+        }
+      ],
+      "flow": {
+        "kind": "wire",
+        "label": "CÂU DẪN · TỪ BIÊN LAI 1 TRIỆU ĐẾN CHÊNH LỆCH TỶ GIÁ 7,5 TRIỆU",
+        "prop": "wire"
+      },
+      "hook_data": {
+        "left_title": "BIÊN LAI HIỆN PHÍ",
+        "left_amt": "1.000.000 đ",
+        "left_sub": "40 USD phí điện chuyển ban đầu",
+        "left_actor": 0,
+        "left_accent": "NAVY",
+        "right_title": "MẤT QUA TỶ GIÁ",
+        "right_amt": "7.500.000 đ",
+        "right_sub": "Biên 3% ẩn vào giá mua USD",
+        "right_actor": 4,
+        "right_accent": "CORAL",
+        "hook_kicker": "BÍ MẬT CHUYỂN TIỀN 10.000 USD (250 TRIỆU)",
+        "hook_line1": "BIÊN LAI GHI PHÍ CHỈ 1 TRIỆU ĐỒNG",
+        "hook_line2": "NHƯNG TỶ GIÁ ẨN CẮT THÊM 7,5 TRIỆU",
+        "hook_sub": "So sánh đường ngân hàng đại lý, bể fintech và stablecoin"
+      },
+      "focal": {
+        "type": "HERO_NUM",
+        "fixed_text": "−8.500.000 đ",
+        "color": "CORAL",
+        "pill": "BẮT ĐẦU · 88% CHI PHÍ NẰM TRONG TỶ GIÁ QUY ĐỔI"
+      }
+    },
+    {
+      "step": "BƯỚC 1/5 · ĐẶT LỆNH & PHÁT ĐIỆN",
+      "ket": 250000000,
+      "ket_pct": 1.0,
+      "hud_left": "GỐC: 250.000.000 đ",
+      "hud_right": "PHÍ ĐIỆN: 1.000.000 đ",
+      "step_cards": [
+        [
+          "B1 ĐẶT LỆNH",
+          "10.000 USD + 1tr"
+        ],
+        [
+          "B2 ĐẠI LÝ",
+          "Qua sổ Nostro"
+        ],
+        [
+          "B3 TỶ GIÁ",
+          "Biên 3% cắt 7,5tr"
+        ],
+        [
+          "B4 NHẬN TIỀN",
+          "Còn 242,5 triệu"
+        ],
+        [
+          "B5 SO SÁNH",
+          "Bể MTO 248,75tr"
+        ]
+      ],
+      "beat_headlines": [
+        [
+          "CHƯA CÓ ĐỒNG NÀO QUA BIỂN",
+          "CHƯA CÓ",
+          "NAVY"
+        ],
+        [
+          "ĐIỆN GHÉ NGÂN HÀNG ĐẠI LÝ",
+          "ĐẠI LÝ",
+          "AMBER"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 0,
+          "name": "NGƯỜI GỬI",
+          "sub": "Nước ngoài",
+          "tag": "CHUYỂN 10.000 USD",
+          "beat": 1
+        },
+        {
+          "id": 3,
+          "name": "ĐẠI LÝ NOSTRO",
+          "sub": "Trung gian",
+          "tag": "CẮT CHUYỂN NOSTRO",
+          "beat": 2
+        }
+      ],
+      "flow": {
+        "kind": "wire",
+        "label": "BƯỚC 1/5 · CHỈ THỊ CHẠY QUA TÀI KHOẢN NOSTRO",
+        "prop": "wire"
+      },
+      "focal": {
+        "type": "HERO_NUM",
+        "fixed_text": "OUR · SHA · BEN",
+        "color": "AMBER",
+        "pill": "KHÔNG BAY THẲNG: ĐI QUA TÀI KHOẢN NOSTRO / VOSTRO"
+      }
+    },
+    {
+      "step": "BƯỚC 2/5 · BIÊN TỶ GIÁ ẨN 3%",
+      "ket": 242500000,
+      "ket_pct": 0.97,
+      "hud_left": "GIỮA NGÀY: 25.000",
+      "hud_right": "MUA VÀO: 24.250 đ",
+      "step_cards": [
+        [
+          "B1 ĐẶT LỆNH",
+          "10.000 USD + 1tr"
+        ],
+        [
+          "B2 ĐẠI LÝ",
+          "Qua sổ Nostro"
+        ],
+        [
+          "B3 TỶ GIÁ",
+          "Biên 3% cắt 7,5tr"
+        ],
+        [
+          "B4 NHẬN TIỀN",
+          "Còn 242,5 triệu"
+        ],
+        [
+          "B5 SO SÁNH",
+          "Bể MTO 248,75tr"
+        ]
+      ],
+      "beat_headlines": [
+        [
+          "BIÊN TỶ GIÁ CẮT 7,5 TRIỆU",
+          "7,5 TRIỆU",
+          "CORAL"
+        ],
+        [
+          "DOANH NGHIỆP GHI TK 635",
+          "TK 635",
+          "AMBER"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 2,
+          "name": "NH NHẬN VN",
+          "sub": "Quy đổi VND",
+          "tag": "ÁP GIÁ 24.250 đ",
+          "beat": 1
+        },
+        {
+          "id": 1,
+          "name": "SỔ TT 99/2025",
+          "sub": "Doanh nghiệp",
+          "tag": "LỖ TỶ GIÁ TK 635",
+          "beat": 2
+        }
+      ],
+      "flow": {
+        "kind": "pipe",
+        "label": "BƯỚC 2/5 · TẤT TOÁN NOSTRO & CHÊNH LỆCH TỶ GIÁ",
+        "prop": "split"
+      },
+      "focal": {
+        "type": "HERO_NUM",
+        "target_val": 7500000,
+        "prefix": "−",
+        "suffix": " đ",
+        "color": "CORAL",
+        "pill": "LỆNH TREO QUA ĐÊM 31/12 GHI VÀO TK 113 TIỀN ĐANG CHUYỂN"
+      }
+    },
+    {
+      "step": "BƯỚC 3/5 · BỂ THANH KHOẢN NẠP SẴN",
+      "ket": 248750000,
+      "ket_pct": 0.995,
+      "hud_left": "NGÂN HÀNG: 242,5 TR",
+      "hud_right": "BỂ MTO: 248,75 TR",
+      "step_cards": [
+        [
+          "B1 ĐẶT LỆNH",
+          "10.000 USD + 1tr"
+        ],
+        [
+          "B2 ĐẠI LÝ",
+          "Qua sổ Nostro"
+        ],
+        [
+          "B3 TỶ GIÁ",
+          "Biên 3% cắt 7,5tr"
+        ],
+        [
+          "B4 NHẬN TIỀN",
+          "Còn 242,5 triệu"
+        ],
+        [
+          "B5 SO SÁNH",
+          "Bể MTO 248,75tr"
+        ]
+      ],
+      "beat_headlines": [
+        [
+          "BỂ NỘI ĐỊA BÙ TRỪ CHÉO",
+          "BÙ TRỪ",
+          "GREEN"
+        ],
+        [
+          "GIỮ ĐƯỢC 248,75 TRIỆU (0,5%)",
+          "248,75 TRIỆU",
+          "TEAL"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 2,
+          "name": "BỂ NẠP SẴN",
+          "sub": "Fintech MTO",
+          "tag": "PHÍ TỔNG 0,5%",
+          "beat": 1
+        },
+        {
+          "id": 4,
+          "name": "NGƯỜI NHẬN",
+          "sub": "Tại Việt Nam",
+          "tag": "NHẬN +248,75 TR",
+          "beat": 2
+        }
+      ],
+      "flow": {
+        "kind": "pipe",
+        "label": "BƯỚC 3/5 · KHÔNG ĐẨY TỪNG LỆNH QUA CHUỖI ĐẠI LÝ",
+        "prop": "coin"
+      },
+      "focal": {
+        "type": "HERO_NUM",
+        "target_val": 248750000,
+        "prefix": "+",
+        "suffix": " đ",
+        "color": "GREEN",
+        "pill": "BỂ THANH KHOẢN NẠP SẴN GIỮ LẠI THÊM 6,25 TRIỆU ĐỒNG"
+      }
+    },
+    {
+      "step": "BƯỚC 4/5 · ĐỒNG TIỀN ỔN ĐỊNH & PHÁP LÝ VN",
+      "ket": 248750000,
+      "ket_pct": 0.995,
+      "hud_left": "STABLECOIN: BỊ CẤM TT",
+      "hud_right": "VƯỚNG ON/OFF-RAMP",
+      "step_cards": [
+        [
+          "B1 ĐẶT LỆNH",
+          "10.000 USD + 1tr"
+        ],
+        [
+          "B2 ĐẠI LÝ",
+          "Qua sổ Nostro"
+        ],
+        [
+          "B3 TỶ GIÁ",
+          "Biên 3% cắt 7,5tr"
+        ],
+        [
+          "B4 NHẬN TIỀN",
+          "Còn 242,5 triệu"
+        ],
+        [
+          "B5 SO SÁNH",
+          "Bể MTO 248,75tr"
+        ]
+      ],
+      "beat_headlines": [
+        [
+          "HAI ĐẦU NẠP RÚT TỐN PHÍ",
+          "NẠP RÚT",
+          "AMBER"
+        ],
+        [
+          "CẤM THANH TOÁN TẠI VIỆT NAM",
+          "CẤM",
+          "CORAL"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 3,
+          "name": "CỔNG ĐỔI TIỀN",
+          "sub": "On / Off-Ramp",
+          "tag": "TRƯỢT GIÁ & AML",
+          "beat": 1
+        },
+        {
+          "id": 1,
+          "name": "RANH GIỚI VN",
+          "sub": "Pháp lý",
+          "tag": "CẤM CHUYỂN TIỀN",
+          "beat": 2
+        }
+      ],
+      "flow": {
+        "kind": "wire",
+        "label": "BƯỚC 4/5 · MÔ HÌNH BÁNH MÌ KẸP & LẰN RANH PHÁP LÝ",
+        "prop": "lock"
+      },
+      "focal": {
+        "type": "HERO_NUM",
+        "fixed_text": "KHÔNG HỢP PHÁP",
+        "color": "CORAL",
+        "pill": "TẠI VN CHỈ CHUYỂN TIỀN QUA NGÂN HÀNG & MTO CẤP PHÉP"
+      }
+    },
+    {
+      "step": "BƯỚC 5/5 · SO GIÁ THỰC NHẬN VỚI TỶ GIÁ GỐC",
+      "ket": 248750000,
+      "ket_pct": 0.995,
+      "hud_left": "NH: 242,5 TR (3,4%)",
+      "hud_right": "MTO: 248,75 TR (0,5%)",
+      "step_cards": [
+        [
+          "B1 ĐẶT LỆNH",
+          "10.000 USD + 1tr"
+        ],
+        [
+          "B2 ĐẠI LÝ",
+          "Qua sổ Nostro"
+        ],
+        [
+          "B3 TỶ GIÁ",
+          "Biên 3% cắt 7,5tr"
+        ],
+        [
+          "B4 NHẬN TIỀN",
+          "Còn 242,5 triệu"
+        ],
+        [
+          "B5 SO SÁNH",
+          "Bể MTO 248,75tr"
+        ]
+      ],
+      "beat_headlines": [
+        [
+          "ĐỪNG CHỈ NHÌN DÒNG PHÍ",
+          "DÒNG PHÍ",
+          "NAVY"
+        ],
+        [
+          "HÃY SO TIỀN THỰC NHẬN",
+          "THỰC NHẬN",
+          "GREEN"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 0,
+          "name": "NGƯỜI GỬI",
+          "sub": "Nước ngoài",
+          "tag": "SO TỶ GIÁ GỐC",
+          "beat": 1
+        },
+        {
+          "id": 4,
+          "name": "NGƯỜI NHẬN",
+          "sub": "Tại Việt Nam",
+          "tag": "GIỮ THÊM 6,25 TR",
+          "beat": 2
+        }
+      ],
+      "flow": {
+        "kind": "pipe",
+        "label": "BƯỚC 5/5 · ĐO TỔNG CHI PHÍ THỰC TẾ QUA 3 ĐƯỜNG RAY",
+        "prop": "coin"
+      },
+      "focal": {
+        "type": "HERO_NUM",
+        "fixed_text": "3,4% vs 0,5%",
+        "color": "GREEN",
+        "pill": "SO TIỀN THỰC NHẬN VỚI TỶ GIÁ GIỮA NGÀY TRƯỚC KHI CHUYỂN"
+      }
+    }
+  ],
+  "long": [
+    {
+      "is_hook": true,
+      "step": "MỞ ĐẦU · CÂU HỎI ĐẶT RA",
+      "ket": 0,
+      "ket_pct": 0.0,
+      "hud_left": "GỬI: 10.000 USD",
+      "hud_right": "NHẬN: 242,5 TRIỆU",
+      "archetype": "HOOK_STAGE",
+      "beat_headlines": [
+        [
+          "BIÊN LAI GHI PHÍ 1 TRIỆU",
+          "1 TRIỆU",
+          "GREEN"
+        ],
+        [
+          "NHƯNG CHỈ NHẬN 242,5 TR?",
+          "242,5 TR",
+          "CORAL"
+        ]
+      ],
+      "phrase_beats": [
+        [
+          "GỬI 10.000 ĐÔ VỀ VIỆT NAM",
+          "10.000 ĐÔ",
+          "NAVY"
+        ],
+        [
+          "BIÊN LAI GHI PHÍ 1 TRIỆU",
+          "1 TRIỆU",
+          "GREEN"
+        ],
+        [
+          "NHƯNG CHỈ NHẬN 242,5 TRIỆU",
+          "242,5 TRIỆU",
+          "CORAL"
+        ],
+        [
+          "7,5 TRIỆU BIẾN ĐI ĐÂU?",
+          "7,5 TRIỆU",
+          "AMBER"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 0,
+          "name": "NGƯỜI GỬI",
+          "sub": "Nước ngoài",
+          "tag": "GỬI 10.000 USD",
+          "beat": 1
+        },
+        {
+          "id": 4,
+          "name": "NGƯỜI NHẬN",
+          "sub": "Việt Nam",
+          "tag": "NHẬN 242,5 TRIỆU",
+          "beat": 2
+        }
+      ],
+      "flow": {
+        "kind": "wire",
+        "label": "CÂU DẪN · SO SÁNH 3 ĐƯỜNG RAY CHUYỂN TIỀN XUYÊN BIÊN GIỚI",
+        "prop": "wire"
+      },
+      "hook_data": {
+        "left_title": "PHÍ TRÊN BIÊN LAI",
+        "left_amt": "1.000.000 đ",
+        "left_sub": "40 USD phí điện chuyển ghi rõ",
+        "left_actor": 0,
+        "left_accent": "NAVY",
+        "right_title": "TỔNG HỤT THỰC TẾ",
+        "right_amt": "8.500.000 đ",
+        "right_sub": "Gồm 7,5 triệu mất qua tỷ giá",
+        "right_actor": 4,
+        "right_accent": "CORAL",
+        "hook_kicker": "NGHỊCH LÝ CHUYỂN TIỀN QUỐC TẾ (10.000 USD = 250 TR)",
+        "hook_line1": "PHÍ HIỆN CHỈ 1 TRIỆU — NHƯNG TỶ GIÁ ẨN LẤY THÊM 7,5 TRIỆU",
+        "hook_sub": "Đi qua 5 trạm từ Ngân hàng gửi tới Bể Fintech & Stablecoin"
+      },
+      "arch_data": {
+        "left": {
+          "kicker": "NHÌN TRÊN BIÊN LAI",
+          "actor_id": 0,
+          "big": "1.000.000 đ",
+          "sub": "Phí chuyển khoản 40 USD",
+          "tag1": "Tưởng chỉ mất 0,4% giá trị",
+          "tag2": "Tỷ giá gốc: 25.000 đ = 250tr",
+          "accent": "NAVY"
+        },
+        "right": {
+          "kicker": "KHI TIỀN TỚI TÀI KHOẢN",
+          "actor_id": 4,
+          "big": "242.500.000 đ",
+          "sub": "Mất thêm 7,5 triệu vì biên 3%",
+          "tag1": "Tỷ giá mua áp còn 24.250 đ",
+          "tag2": "Tổng phí thật gấp 8,5 lần",
+          "accent": "CORAL"
+        },
+        "bridge": "VS"
+      },
+      "focal": {
+        "type": "HERO_NUM",
+        "fixed_text": "8,5 TRIỆU (3,4%)",
+        "color": "CORAL",
+        "pill": "BẮT ĐẦU · BÓC TÁCH HAI LỚP CHI PHÍ CỦA 10.000 USD"
+      }
+    },
+    {
+      "step": "B1/10 · HAI LỚP CHI PHÍ",
+      "ket": 242500000,
+      "ket_pct": 0.97,
+      "hud_left": "PHÍ HIỆN: 1 TRIỆU",
+      "hud_right": "PHÍ ẨN: 7,5 TRIỆU",
+      "archetype": "WATERFALL_SPLIT",
+      "beat_headlines": [
+        [
+          "TÁCH CHI PHÍ THÀNH HAI LỚP",
+          "HAI LỚP",
+          "NAVY"
+        ],
+        [
+          "88% CHI PHÍ Ở TỶ GIÁ",
+          "88%",
+          "CORAL"
+        ]
+      ],
+      "phrase_beats": [
+        [
+          "MỘT TRIỆU LÀ PHÍ HIỂN THỊ",
+          "MỘT TRIỆU",
+          "AMBER"
+        ],
+        [
+          "7,5 TRIỆU LÀ BIÊN TỶ GIÁ",
+          "7,5 TRIỆU",
+          "CORAL"
+        ],
+        [
+          "BIÊN NGÂN HÀNG 2 ĐẾN 4,7%",
+          "4,7%",
+          "NAVY"
+        ],
+        [
+          "GIÁ TRỊ GỐC CÒN 242,5 TRIỆU",
+          "242,5 TRIỆU",
+          "GREEN"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 0,
+          "name": "NGƯỜI GỬI",
+          "sub": "Nước ngoài",
+          "tag": "GỬI 250 TRIỆU",
+          "beat": 1
+        },
+        {
+          "id": 4,
+          "name": "NGƯỜI NHẬN",
+          "sub": "Việt Nam",
+          "tag": "CÒN 242,5 TRIỆU",
+          "beat": 2
+        }
+      ],
+      "flow": {
+        "kind": "pipe",
+        "label": "BƯỚC 1/10 · PHÂN RÃ CHI PHÍ 10.000 USD (BIS WP 1385)",
+        "prop": "split"
+      },
+      "arch_data": {
+        "top_left": [
+          "Thực nhận về tay (97% gốc)",
+          "242,5 tr",
+          "GREEN"
+        ],
+        "top_right": [
+          "Tổng phí + tỷ giá (OUR)",
+          "8,5 tr",
+          "CORAL"
+        ],
+        "top_ratio": 0.64,
+        "buckets": [
+          {
+            "title": "1. PHÍ HIỆN (OUR)",
+            "sub": "40 USD trên biên lai",
+            "amt": "1.000.000 đ",
+            "note": "Chiếm chỉ 11,8% tổng chi phí",
+            "color": "AMBER",
+            "actor_id": 1
+          },
+          {
+            "title": "2. BIÊN TỶ GIÁ 3%",
+            "sub": "25.000 xuống 24.250 đ",
+            "amt": "7.500.000 đ",
+            "note": "Ngân hàng hưởng âm thầm",
+            "color": "CORAL",
+            "actor_id": 3
+          },
+          {
+            "title": "3. VỀ TÀI KHOẢN",
+            "sub": "Ghi Có TK 112",
+            "amt": "242,5 tr",
+            "note": "Chưa trừ nếu chọn SHA/BEN",
+            "color": "GREEN",
+            "actor_id": 4
+          }
+        ]
+      },
+      "focal": {
+        "type": "THREE_SLICE",
+        "slices": [
+          [
+            "Nhận 97% gốc",
+            "242,5 tr",
+            0.56,
+            "GREEN"
+          ],
+          [
+            "FX 3% (ẩn)",
+            "7,5 tr",
+            0.28,
+            "CORAL"
+          ],
+          [
+            "Phí gửi OUR",
+            "1 tr",
+            0.16,
+            "AMBER"
+          ]
+        ],
+        "pill": "CHÊNH LỆCH TỶ GIÁ ẨN LẤY GẤP 7,5 LẦN PHÍ TRÊN BIÊN LAI"
+      }
+    },
+    {
+      "step": "B2/10 · NGÂN HÀNG ĐẠI LÝ NOSTRO",
+      "ket": 250000000,
+      "ket_pct": 1.0,
+      "hud_left": "CHUỖI ĐẠI LÝ",
+      "hud_right": "XỬ LÝ: T+1 ĐẾN T+2",
+      "archetype": "RELAY_PIPELINE",
+      "beat_headlines": [
+        [
+          "KHÔNG CÓ TIỀN BAY QUA BIỂN",
+          "KHÔNG",
+          "NAVY"
+        ],
+        [
+          "CHẠY QUA SỔ NOSTRO ĐẠI LÝ",
+          "NOSTRO",
+          "AMBER"
+        ]
+      ],
+      "phrase_beats": [
+        [
+          "HAI NGÂN HÀNG CHƯA NỐI THẲNG",
+          "CHƯA NỐI",
+          "NAVY"
+        ],
+        [
+          "ĐIỆN GHÉ NGÂN HÀNG ĐẠI LÝ",
+          "ĐẠI LÝ",
+          "AMBER"
+        ],
+        [
+          "GHI GIẢM TÀI KHOẢN NOSTRO",
+          "NOSTRO",
+          "TEAL"
+        ],
+        [
+          "KIỂM TRA TUÂN THỦ TỪNG CHẶNG",
+          "TUÂN THỦ",
+          "CORAL"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 1,
+          "name": "NH GỬI",
+          "sub": "Nước ngoài",
+          "tag": "PHÁT ĐIỆN CHUYỂN",
+          "beat": 1
+        },
+        {
+          "id": 3,
+          "name": "ĐẠI LÝ",
+          "sub": "Giữ Nostro",
+          "tag": "CẮT SỔ NOSTRO",
+          "beat": 2
+        },
+        {
+          "id": 2,
+          "name": "NH NHẬN",
+          "sub": "Việt Nam",
+          "tag": "CHỜ BÁO CÓ T+1",
+          "beat": 3
+        }
+      ],
+      "flow": {
+        "kind": "wire",
+        "label": "BƯỚC 2/10 · CƠ CHẾ TÀI KHOẢN NOSTRO / VOSTRO",
+        "prop": "wire"
+      },
+      "arch_data": {
+        "sub_mode": "CHECKLIST"
+      },
+      "focal": {
+        "type": "CHECKLIST_3",
+        "items": [
+          "1. Không nối thẳng giữa 2 nước",
+          "2. Cắt chuyển sổ Nostro/Vostro",
+          "3. Sàng lọc AML từng trạm"
+        ],
+        "pill": "MỖI TRẠM ĐẠI LÝ TĂNG ĐỘ TRỄ T+1/T+2 VÀ PHÍ TRUNG GIAN"
+      }
+    },
+    {
+      "step": "B3/10 · BA TUỲ CHỌN OUR · SHA · BEN",
+      "ket": 250000000,
+      "ket_pct": 1.0,
+      "hud_left": "CHỌN PHÍ ĐIỆN",
+      "hud_right": "OUR vs SHA vs BEN",
+      "archetype": "FULL_TRIPTYCH_3",
+      "beat_headlines": [
+        [
+          "BA CHỮ QUYẾT ĐỊNH NGƯỜI CHỊU",
+          "BA CHỮ",
+          "NAVY"
+        ],
+        [
+          "CHỌN SHA DỄ HỤT HOÁ ĐƠN",
+          "HỤT",
+          "CORAL"
+        ]
+      ],
+      "phrase_beats": [
+        [
+          "CHỌN OUR GỬI CHỊU HẾT PHÍ",
+          "OUR",
+          "GREEN"
+        ],
+        [
+          "CHỌN SHA ĐẠI LÝ CẮT PHÍ",
+          "SHA",
+          "AMBER"
+        ],
+        [
+          "CHỌN BEN NGƯỜI NHẬN CHỊU TRỌN",
+          "BEN",
+          "CORAL"
+        ],
+        [
+          "HOÁ ĐƠN DỄ BỊ THIẾU NỢ",
+          "THIẾU NỢ",
+          "CORAL"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 0,
+          "name": "NGƯỜI GỬI",
+          "sub": "Chọn mã phí",
+          "tag": "CHỌN OUR/SHA/BEN",
+          "beat": 1
+        },
+        {
+          "id": 4,
+          "name": "NGƯỜI NHẬN",
+          "sub": "Đầu nhận",
+          "tag": "BỊ CẮT NẾU SHA/BEN",
+          "beat": 2
+        }
+      ],
+      "flow": {
+        "kind": "wire",
+        "label": "BƯỚC 3/10 · PHÂN BỔ PHÍ ĐIỆN CHUYỂN QUỐC TẾ",
+        "prop": "wire"
+      },
+      "arch_data": {
+        "cards": [
+          {
+            "num": "MÃ PHÍ 01",
+            "title": "OUR (GỬI TRẢ)",
+            "sub": "Người gửi bao toàn bộ phí",
+            "when": "Trả hoá đơn đúng 10.000 USD",
+            "flow": "Gửi trả phí điện + phí đại lý",
+            "impact": "Bên nhận nhận tròn 10.000 USD",
+            "color": "GREEN"
+          },
+          {
+            "num": "MÃ PHÍ 02",
+            "title": "SHA (CHIA ĐÔI)",
+            "sub": "Đại lý cắt dọc đường",
+            "when": "Mặc định nhiều app ngân hàng",
+            "flow": "Cắt 20–35 USD ngay trên gốc",
+            "impact": "Hoá đơn thiếu 30 USD công nợ",
+            "color": "AMBER"
+          },
+          {
+            "num": "MÃ PHÍ 03",
+            "title": "BEN (NHẬN TRẢ)",
+            "sub": "Trừ hết vào số tiền chuyển",
+            "when": "Chuyển tiền không bao phí",
+            "flow": "Trừ cả phí gửi lẫn phí đại lý",
+            "impact": "Số tiền về ví giảm mạnh nhất",
+            "color": "CORAL"
+          }
+        ]
+      },
+      "focal": {
+        "type": "TRIPTYCH_3",
+        "cols": [
+          [
+            "OUR",
+            "Gửi trả hết",
+            "Nhận đủ 10.000 USD"
+          ],
+          [
+            "SHA",
+            "Chia giữa đường",
+            "Có thể hụt 20–35 USD"
+          ],
+          [
+            "BEN",
+            "Nhận chịu hết",
+            "Trừ sạch vào gốc"
+          ]
+        ],
+        "pill": "CHỌN SHA KHI TRẢ HOÁ ĐƠN DỄ ĐỂ LẠI CÔNG NỢ THIẾU"
+      }
+    },
+    {
+      "step": "B4/10 · SỔ DOANH NGHIỆP TT 99/2025",
+      "ket": 257500000,
+      "ket_pct": 1.0,
+      "hud_left": "TK 331: 250 TR",
+      "hud_right": "TK 635: +7,5 TRIỆU",
+      "archetype": "LEDGER_BOARD",
+      "beat_headlines": [
+        [
+          "CHÊNH TỶ GIÁ VÀO TK 635",
+          "TK 635",
+          "CORAL"
+        ],
+        [
+          "TREO ĐÊM 31/12 VÀO TK 113",
+          "TK 113",
+          "AMBER"
+        ]
+      ],
+      "phrase_beats": [
+        [
+          "NHẬN HÀNG GHI TK 331",
+          "TK 331",
+          "NAVY"
+        ],
+        [
+          "MUA ĐÔ CHI 257,5 TRIỆU",
+          "257,5 TRIỆU",
+          "AMBER"
+        ],
+        [
+          "LỖ TỶ GIÁ VÀO TK 635",
+          "TK 635",
+          "CORAL"
+        ],
+        [
+          "PHÍ ĐIỆN TÁCH RIÊNG TK 642",
+          "TK 642",
+          "TEAL"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 1,
+          "name": "DOANH NGHIỆP",
+          "sub": "Sổ TT 99/2025",
+          "tag": "GHI NỢ TK 635",
+          "beat": 1
+        },
+        {
+          "id": 2,
+          "name": "NH BÁN USD",
+          "sub": "Tỷ giá 25.750",
+          "tag": "CHI 257,5 TR TK 112",
+          "beat": 2
+        }
+      ],
+      "flow": {
+        "kind": "wire",
+        "label": "BƯỚC 4/10 · BÚT TOÁN THANH TOÁN NGOẠI TỆ (TT 99/2025)",
+        "prop": "ledger"
+      },
+      "arch_data": {
+        "active_day": 1,
+        "days": [
+          [
+            "NHẬN HÀNG",
+            "Nợ 156 / Có 331"
+          ],
+          [
+            "CHUYỂN 31/12",
+            "Nợ 113 / Có 112"
+          ],
+          [
+            "TẤT TOÁN T+2",
+            "331 + 635 / Có 113"
+          ]
+        ],
+        "debit_title": "BÊN NỢ · XOÁ CÔNG NỢ & LỖ TỶ GIÁ",
+        "debit_rows": [
+          [
+            "TK 331 · Phải trả cho người bán",
+            "250.000.000 đ",
+            "Tất toán nợ gốc 10.000 USD × 25.000 đ",
+            "GREEN"
+          ],
+          [
+            "TK 635 · Chi phí tài chính",
+            "7.500.000 đ",
+            "Chênh lệch tỷ giá thực tế 3%",
+            "CORAL"
+          ]
+        ],
+        "credit_title": "BÊN CÓ · TẤT TOÁN TIỀN ĐANG CHUYỂN",
+        "credit_rows": [
+          [
+            "TK 113 · Tiền đang chuyển",
+            "257.500.000 đ",
+            "Tổng VND chi mua 10.000 USD tỷ giá 25.750",
+            "AMBER"
+          ]
+        ],
+        "balance_lbl": "Σ NỢ = Σ CÓ = 257.500.000 đ"
+      },
+      "focal": {
+        "type": "T_ACCOUNT",
+        "debit": "Nợ TK 331 (250tr) + Nợ TK 635 (7,5tr)",
+        "credit": "Có TK 113 (Tiền đang chuyển): 257.500.000 đ",
+        "pill": "LỖ TỶ GIÁ VÀO TK 635 · PHÍ ĐIỆN VÀO TK 642"
+      }
+    },
+    {
+      "step": "B5/10 · GÁNH NẶNG KHOẢN NHỎ 200 USD",
+      "ket": 250000000,
+      "ket_pct": 1.0,
+      "hud_left": "LỆNH 10.000 USD",
+      "hud_right": "LỆNH NHỎ 200 USD",
+      "archetype": "GAUGE_AND_LOCK",
+      "beat_headlines": [
+        [
+          "GỬI NHỎ TỶ LỆ PHÍ CAO",
+          "PHÍ CAO",
+          "CORAL"
+        ],
+        [
+          "PHÍ CỐ ĐỊNH KHÔNG CHIA NHỎ",
+          "CỐ ĐỊNH",
+          "AMBER"
+        ]
+      ],
+      "phrase_beats": [
+        [
+          "LỆNH 200 ĐÔ TỐN TUÂN THỦ",
+          "200 ĐÔ",
+          "AMBER"
+        ],
+        [
+          "PHÍ CỐ ĐỊNH TRÊN 1,75%",
+          "1,75%",
+          "CORAL"
+        ],
+        [
+          "LỆNH 10.000 ĐÔ PHA LOÃNG PHÍ",
+          "10.000 ĐÔ",
+          "GREEN"
+        ],
+        [
+          "CÒN 0,4–0,6% Ở MTO LỚN",
+          "0,4–0,6%",
+          "TEAL"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 0,
+          "name": "NGƯỜI GỬI",
+          "sub": "Món 200 USD",
+          "tag": "CHỊU PHÍ CỐ ĐỊNH",
+          "beat": 1
+        },
+        {
+          "id": 2,
+          "name": "NGÂN HÀNG",
+          "sub": "Sàng lọc AML",
+          "tag": "TỶ LỆ > 1,75%",
+          "beat": 2
+        }
+      ],
+      "flow": {
+        "kind": "wire",
+        "label": "BƯỚC 5/10 · TÁC ĐỘNG QUY MÔ LỆNH ĐẾN TỶ LỆ PHÍ (200 USD vs 10.000 USD)",
+        "prop": "lock"
+      },
+      "arch_data": {
+        "gauge_title": "TỶ TRỌNG CHI PHÍ CỐ ĐỊNH TRÊN MÓN NHỎ 200 USD",
+        "sub_hint": "PHÍ TUÂN THỦ & ĐIỆN CHUYỂN TÍNH THEO LỆNH CHỨ KHÔNG TÍNH %",
+        "locked_lbl": "Biên tỷ giá + phí cố định (>1,75% ở 200 USD)",
+        "free_lbl": "Pha loãng ở 10k USD",
+        "ratio": 0.68,
+        "mode": "LOCK",
+        "card_left": [
+          "MÓN LỚN 10.000 USD",
+          "0,4% – 0,6%",
+          "Phí cố định pha loãng theo quy mô",
+          "GREEN"
+        ],
+        "card_right": [
+          "MÓN NHỎ 200 USD",
+          "≥ 1,75%",
+          "Phí cố định đè nặng từng lần gửi",
+          "CORAL"
+        ]
+      },
+      "focal": {
+        "type": "HOLD_GAUGE",
+        "left_lbl": "Phí cố định ở món 200 USD (≥1,75%)",
+        "right_lbl": "Pha loãng 10k",
+        "ratio": 0.68,
+        "pill": "CHI PHÍ TUÂN THỦ CỐ ĐỊNH KHIẾN LỆNH NHỎ 200 USD ĐẮT HƠN THEO %"
+      }
+    },
+    {
+      "step": "B6/10 · ĐƯỜNG RAY 2 — FINTECH MTO",
+      "ket": 248750000,
+      "ket_pct": 0.995,
+      "hud_left": "BỂ NỘI ĐỊA 2 ĐẦU",
+      "hud_right": "PHÍ 0,5% · 248,75 TR",
+      "archetype": "TWIN_SHOWDOWN",
+      "beat_headlines": [
+        [
+          "BỂ THANH KHOẢN BÙ TRỪ CHÉO",
+          "BÙ TRỪ",
+          "GREEN"
+        ],
+        [
+          "NGƯỜI NHẬN GIỮ THÊM 6,25 TRIỆU",
+          "6,25 TRIỆU",
+          "TEAL"
+        ]
+      ],
+      "phrase_beats": [
+        [
+          "NẠP SẴN TIỀN HAI ĐẦU NƯỚC",
+          "HAI ĐẦU",
+          "GREEN"
+        ],
+        [
+          "HAI CHIỀU TRIỆT TIÊU NỘI BỘ",
+          "TRIỆT TIÊU",
+          "TEAL"
+        ],
+        [
+          "PHÍ NÉN CÒN 0,5% TỔNG",
+          "0,5%",
+          "GREEN"
+        ],
+        [
+          "HÀNH LANG MỚI NỔI DƯỚI 1,5%",
+          "1,5%",
+          "AMBER"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 1,
+          "name": "ĐƯỜNG NGÂN HÀNG",
+          "sub": "Đại lý Nostro",
+          "tag": "NHẬN 242,5 TRIỆU",
+          "beat": 1
+        },
+        {
+          "id": 2,
+          "name": "BỂ FINTECH MTO",
+          "sub": "Bù trừ nội bộ",
+          "tag": "NHẬN 248,75 TRIỆU",
+          "beat": 2
+        }
+      ],
+      "flow": {
+        "kind": "pipe",
+        "label": "BƯỚC 6/10 · ĐỐI CHIẾU ĐƯỜNG NGÂN HÀNG VS BỂ THANH KHOẢN NẠP SẴN",
+        "prop": "coin"
+      },
+      "arch_data": {
+        "left": {
+          "kicker": "ĐƯỜNG RAY 1 · NGÂN HÀNG",
+          "actor_id": 1,
+          "big": "242.500.000 đ",
+          "sub": "Tổng chi phí 8,5tr (3,4%)",
+          "tag1": "1tr phí điện + 7,5tr biên tỷ giá",
+          "tag2": "Trễ T+1 đến T+2 qua Nostro",
+          "accent": "CORAL"
+        },
+        "right": {
+          "kicker": "ĐƯỜNG RAY 2 · BỂ MTO",
+          "actor_id": 2,
+          "big": "248.750.000 đ",
+          "sub": "Tổng chi phí 1,25tr (0,5%)",
+          "tag1": "Bù trừ dòng tiền hai chiều nội bộ",
+          "tag2": "Hành lang phát triển 40–60 bps",
+          "accent": "GREEN"
+        },
+        "bridge": "VS"
+      },
+      "focal": {
+        "type": "SPLIT_BAR",
+        "left_lbl": "Ngân hàng: 242,5tr (3,4%)",
+        "right_lbl": "Bể MTO: 248,75tr",
+        "ratio": 0.48,
+        "pill": "BỂ THANH KHOẢN NẠP SẴN GIỮ LẠI THÊM 6,25 TRIỆU ĐỒNG"
+      }
+    },
+    {
+      "step": "B7/10 · ĐƯỜNG RAY 3 — STABLECOIN",
+      "ket": 0,
+      "ket_pct": 0.0,
+      "hud_left": "ON-CHAIN: RẺ",
+      "hud_right": "HAI ĐẦU: ĐẮT & BỊ CẤM",
+      "archetype": "RELAY_PIPELINE",
+      "beat_headlines": [
+        [
+          "BÁNH MÌ KẸP BA KHÚC",
+          "BA KHÚC",
+          "AMBER"
+        ],
+        [
+          "NẠP RÚT, THANH KHOẢN KÉO PHÍ",
+          "NẠP RÚT",
+          "CORAL"
+        ]
+      ],
+      "phrase_beats": [
+        [
+          "KHÚC GIỮA TRÊN MẠNG RẤT RẺ",
+          "RẤT RẺ",
+          "TEAL"
+        ],
+        [
+          "HAI ĐẦU ĐỔI TIỀN ĐẮT ĐỎ",
+          "ĐỔI TIỀN",
+          "CORAL"
+        ],
+        [
+          "CẶP NGOÀI USD DỄ TRƯỢT GIÁ",
+          "TRƯỢT GIÁ",
+          "AMBER"
+        ],
+        [
+          "TỐN CHI PHÍ SÀNG LỌC AML",
+          "AML",
+          "NAVY"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 0,
+          "name": "ON-RAMP",
+          "sub": "Đổi sang token",
+          "tag": "MẤT PHÍ NẠP FIAT",
+          "beat": 1
+        },
+        {
+          "id": 3,
+          "name": "CHUỖI KHỐI",
+          "sub": "On-chain",
+          "tag": "PHÍ MẠNG THẤP",
+          "beat": 2
+        },
+        {
+          "id": 4,
+          "name": "OFF-RAMP",
+          "sub": "Đổi ra nội tệ",
+          "tag": "TRƯỢT GIÁ & KYC",
+          "beat": 3
+        }
+      ],
+      "flow": {
+        "kind": "wire",
+        "label": "BƯỚC 7/10 · STABLECOIN SANDWICH & BA ĐIỂM NGHẼN",
+        "prop": "wire"
+      },
+      "arch_data": {
+        "sub_mode": "CHECKLIST"
+      },
+      "focal": {
+        "type": "CHECKLIST_3",
+        "items": [
+          "1. Biên đổi tiền Fiat On/Off-Ramp",
+          "2. Thanh khoản mỏng ngoài USD",
+          "3. Chi phí AML/KYC hai đầu"
+        ],
+        "pill": "ON-CHAIN RẺ NHƯNG TỔNG PHÍ BỊ HAI ĐẦU PHÁP ĐỊNH KHOÁ"
+      }
+    },
+    {
+      "step": "B8/10 · LẰN RANH PHÁP LÝ VIỆT NAM",
+      "ket": 250000000,
+      "ket_pct": 1.0,
+      "hud_left": "PHÁP LÝ VN",
+      "hud_right": "CẤM DÙNG LÀM TT",
+      "archetype": "LEDGER_BOARD",
+      "beat_headlines": [
+        [
+          "TÀI SẢN SỐ KHÔNG PHẢI TIỀN",
+          "KHÔNG PHẢI",
+          "CORAL"
+        ],
+        [
+          "CHỈ CHUYỂN QUA KÊNH CẤP PHÉP",
+          "CẤP PHÉP",
+          "GREEN"
+        ]
+      ],
+      "phrase_beats": [
+        [
+          "TIỀN ĐIỆN TỬ CHỈ LÀ VND",
+          "VND",
+          "GREEN"
+        ],
+        [
+          "TÀI SẢN SỐ CẤM THANH TOÁN",
+          "CẤM",
+          "CORAL"
+        ],
+        [
+          "THÍ ĐIỂM GIAO DỊCH BẰNG VND",
+          "VND",
+          "AMBER"
+        ],
+        [
+          "CHUYỂN RA NGOÀI CẦN CHỨNG TỪ",
+          "CHỨNG TỪ",
+          "NAVY"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 1,
+          "name": "NGÂN HÀNG VN",
+          "sub": "Kênh hợp pháp",
+          "tag": "ĐỐI ỨNG 1:1 VND",
+          "beat": 1
+        },
+        {
+          "id": 3,
+          "name": "TÀI SẢN MÃ HOÁ",
+          "sub": "Khung thí điểm",
+          "tag": "CẤM CHUYỂN TIỀN",
+          "beat": 2
+        }
+      ],
+      "flow": {
+        "kind": "wire",
+        "label": "BƯỚC 8/10 · PHÂN ĐỊNH PHÁP LÝ THANH TOÁN TẠI VIỆT NAM",
+        "prop": "lock"
+      },
+      "arch_data": {
+        "active_day": 0,
+        "days": [
+          [
+            "THANH TOÁN",
+            "Chỉ dùng VND/NH"
+          ],
+          [
+            "TÀI SẢN SỐ",
+            "Cấm trả hàng/nợ"
+          ],
+          [
+            "RA NƯỚC NGOÀI",
+            "Cần chứng từ"
+          ]
+        ],
+        "debit_title": "KÊNH HỢP PHÁP CHUYỂN TIỀN",
+        "debit_rows": [
+          [
+            "Ngân hàng & MTO cấp phép",
+            "Hợp pháp",
+            "Đối ứng VND 1:1 hoặc chứng từ hợp lệ",
+            "GREEN"
+          ]
+        ],
+        "credit_title": "LẰN RANH CẤM THANH TOÁN",
+        "credit_rows": [
+          [
+            "Tài sản mã hoá / Stablecoin",
+            "Bị cấm TT",
+            "Chỉ đầu tư thí điểm bằng VND, cấm thanh toán",
+            "CORAL"
+          ]
+        ],
+        "balance_lbl": "RANH GIỚI ĐỎ: KHÔNG DÙNG TÀI SẢN MÃ HOÁ ĐỂ THANH TOÁN"
+      },
+      "focal": {
+        "type": "T_ACCOUNT",
+        "debit": "Hợp pháp: Ngân hàng & tổ chức chuyển tiền được cấp phép",
+        "credit": "Cấm: Dùng tiền mã hoá/stablecoin thanh toán & chuyển tiền",
+        "pill": "CHUYỂN TIỀN HỢP PHÁP CHỈ ĐI QUA ĐỊNH CHẾ CẤP PHÉP"
+      }
+    },
+    {
+      "step": "B9/10 · SO SÁNH 3 ĐƯỜNG RAY",
+      "ket": 248750000,
+      "ket_pct": 0.995,
+      "hud_left": "10.000 USD = 250 TR",
+      "hud_right": "3 ĐƯỜNG RAY",
+      "archetype": "FULL_TRIPTYCH_3",
+      "beat_headlines": [
+        [
+          "BA ĐƯỜNG RAY CẠNH NHAU",
+          "BA ĐƯỜNG",
+          "NAVY"
+        ],
+        [
+          "SO THỰC NHẬN VỚI GIÁ GỐC",
+          "GIÁ GỐC",
+          "GREEN"
+        ]
+      ],
+      "phrase_beats": [
+        [
+          "NGÂN HÀNG CHỨNG TỪ TỐN 3,4%",
+          "3,4%",
+          "AMBER"
+        ],
+        [
+          "BỂ MTO TIẾT KIỆM CÒN 0,5%",
+          "0,5%",
+          "GREEN"
+        ],
+        [
+          "STABLECOIN VƯỚNG CỔNG VÀ PHÁP LÝ",
+          "PHÁP LÝ",
+          "CORAL"
+        ],
+        [
+          "KIỂM TRA TỔNG CHI PHÍ THỰC",
+          "CHI PHÍ THỰC",
+          "NAVY"
+        ]
+      ],
+      "actors": [
+        {
+          "id": 1,
+          "name": "NGÂN HÀNG",
+          "sub": "242,5 triệu",
+          "tag": "TỐN 8,5 TRIỆU",
+          "beat": 1
+        },
+        {
+          "id": 2,
+          "name": "BỂ MTO",
+          "sub": "248,75 triệu",
+          "tag": "TỐN 1,25 TRIỆU",
+          "beat": 2
+        },
+        {
+          "id": 4,
+          "name": "NGƯỜI NHẬN",
+          "sub": "So tỷ giá",
+          "tag": "ĐO KHOẢNG CÁCH",
+          "beat": 3
+        }
+      ],
+      "flow": {
+        "kind": "pipe",
+        "label": "BƯỚC 9/10 · TỔNG KẾT BA ĐƯỜNG RAY CHUYỂN TIỀN",
+        "prop": "coin"
+      },
+      "arch_data": {
+        "cards": [
+          {
+            "num": "RAY 01",
+            "title": "NGÂN HÀNG ĐẠI LÝ",
+            "sub": "Qua Nostro & T+1/T+2",
+            "when": "Đầy đủ chứng từ pháp lý",
+            "flow": "1tr phí + 7,5tr biên tỷ giá 3%",
+            "impact": "Còn 242,5 triệu · mất 3,4%",
+            "color": "AMBER"
+          },
+          {
+            "num": "RAY 02",
+            "title": "BỂ FINTECH MTO",
+            "sub": "Nạp sẵn & bù trừ nội bộ",
+            "when": "Hành lang thanh khoản cao",
+            "flow": "Phí tổng 0,4%–0,6% (1,25tr)",
+            "impact": "Còn 248,75 triệu · giữ +6,25tr",
+            "color": "GREEN"
+          },
+          {
+            "num": "RAY 03",
+            "title": "STABLECOIN",
+            "sub": "On-Ramp · Chain · Off-Ramp",
+            "when": "So sánh cơ chế quốc tế",
+            "flow": "Phí nạp rút + trượt giá + KYC",
+            "impact": "Cấm thanh toán tại Việt Nam",
+            "color": "CORAL"
+          }
+        ]
+      },
+      "focal": {
+        "type": "TRIPTYCH_3",
+        "cols": [
+          [
+            "1. NGÂN HÀNG",
+            "242,5 tr (3,4%)",
+            "Chứng từ chuẩn · biên cao"
+          ],
+          [
+            "2. BỂ MTO",
+            "248,75 tr (0,5%)",
+            "Bù trừ 2 chiều · chi phí thấp"
+          ],
+          [
+            "3. TÀI SẢN SỐ",
+            "Vướng 2 đầu",
+            "Cấm thanh toán ở VN"
+          ]
+        ],
+        "pill": "LẤY TIỀN THỰC NHẬN SO VỚI TỶ GIÁ GIỮA NGÀY LÀ RA CHI PHÍ THẬT"
+      }
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+{
+  "schemaVersion": "1.5-qd65-locked-stage-brand-and-financial-specialists",
+  "story": "gigpay",
+  "storyStatus": "published",
+  "brandSafetyAudit": {
+    "specialist": "brand-safety-reviewer",
+    "rule": "LUẬT 4 (VOICE-AND-PROSODY-SPEC.md §5)",
+    "checks": [
+      "B1_zero_commercial_proper_nouns",
+      "B2_fourth_wall_tool_immunity",
+      "B3_canonical_5house_archetypes",
+      "B4_frame_and_metadata_audit"
+    ],
+    "status": "PASS",
+    "scenesAudited": 16,
+    "properNounsFound": 0
+  },
+  "financialSpecialistAudit": {
+    "specialist": "tai-chinh-reviewer",
+    "kbFile": "knowledge/finance-kb.json",
+    "kbLastCrawledAt": "2026-11-28T11:43:16+07:00",
+    "checks": [
+      "F1_banking_payment_credit_mechanics",
+      "F2_financial_math_irr_eir_ledger",
+      "F3_regulatory_freshness_tt99_2025",
+      "F4_cross_format_post_to_video_fidelity"
+    ],
+    "status": "PASS",
+    "details": [
+      "Cơ chế ngân hàng & phân tách 3 kênh (wire · pipe · book) chuẩn xác (two_stage_gig_platform_agent_escrow_instant_cashout)",
+      "Kho tri thức pháp quy TT 99/2025 & NHNN khớp 100% (các TK sử dụng: 112, 1388, 3388, 511, 641)",
+      "Đồng nhất số liệu & bản chất tài chính xuyên suốt Bài viết (Diorama + Khảo cứu 2 tầng) ↔ Video (Long 16:9 + Short 9:16)"
+    ]
+  },
+  "youtubeChannel": {
+    "handle": "@WhereMoneySleeps",
+    "url": "https://www.youtube.com/@WhereMoneySleeps"
+  },
+  "licenceCheck": {
+    "audio": {
+      "id": "vieneu-tts-local-apache2",
+      "licence": "Apache License 2.0"
+    },
+    "video": {
+      "id": "google-veo-video-generation",
+      "licence": "Google APIs Terms of Service & Gemini API Additional Terms (Commercial usage permitted; SynthID watermark preserved; YouTube containsSyntheticMedia=true declared)"
+    }
+  },
+  "formats": {
+    "long": {
+      "title": "Trả 100k cuốc xe trên app: thẻ trừ 3 giây, sao tài xế chờ đối soát hoặc trả 2k rút ngay?",
+      "aspectRatio": "16:9",
+      "resolution": "1920x1080",
+      "videoMode": "programmatic",
+      "videoGenerator": {
+        "provider": "Programmatic Paper-Warm Minimalist Craft 30fps (wms-render-v50-focus.py)",
+        "sdk": "local-pillow-ffmpeg",
+        "heroModelId": "wms-render-v50-focus",
+        "bodyModelId": "wms-render-v50-focus",
+        "referenceImages": [
+          "public/brand/youtube-banner-2560x1440-safezone.jpg",
+          "public/brand/youtube-avatar-1024x1024.png"
+        ],
+        "cacheDir": ".cache/google-veo/"
+      },
+      "audioGenerator": {
+        "provider": "VieNeu-TTS v3 Turbo Local (ONNX Runtime, Apache 2.0 + Cached SFX + Warm Room Tone Bed)",
+        "synthesisMode": "single_take_continuous_with_breath_bridges",
+        "continuousCacheFile": ".cache/tts/gigpay_long_continuous.json",
+        "breathBridgeSeconds": 0.36,
+        "roomToneBedDbfs": -33.0,
+        "transitionSfxDbfs": -22.0,
+        "cacheDir": ".cache/tts/"
+      },
+      "visualTransitionEngine": {
+        "version": "4.3-broadcast-split-stage-30fps",
+        "stageMotion": "0px_pan_1.00x_zoom_locked_stage",
+        "stageLayout": "3_zone_non_overlapping_split_stage_luat_8",
+        "fps": 30,
+        "crossDissolveSeconds": 0.96,
+        "easing": "cubic_smoothstep",
+        "captionMode": "phrase_by_phrase_constant_weight_pill_highlight",
+        "liveConduitAnimation": true
+      },
+      "loudnessTarget": "-14 LUFS (true peak <= -1.0 dBTP)",
+      "elevenlabsVoiceId": "vieneu:Hải Đăng",
+      "youtubeId": "I6ACK9wpLV4",
+      "embedStatus": "uploaded_public",
+      "outputMp4": "dist/youtube/gigpay-long-16x9.mp4",
+      "youtubeUploadSpec": {
+        "api": "YouTube Data API v3 — videos.insert (part=snippet,status)",
+        "channelHandle": "@WhereMoneySleeps",
+        "channelUrl": "https://www.youtube.com/@WhereMoneySleeps",
+        "articleUrl": "https://wheremoneysleeps.duyslab.icu/?story=gigpay",
+        "categoryId": "27",
+        "defaultLanguage": "vi",
+        "privacyStatus": "public",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "selfDeclaredMadeForKids": false,
+        "containsSyntheticMedia": true,
+        "chaptersDescription": "0:00 21:30 trả 100.000 đ trên app: thẻ trừ sau 3 giây nhưng hành trình mới đi một nửa\n0:54 Bước 1: Khác biệt giữa quét QR một chặng và nền tảng hai chặng\n1:48 Bước 2: Chia ba dòng tiền từ 100.000 đ & nguyên tắc doanh thu đại lý\n2:42 Bước 3: Bút toán sổ kế toán của nền tảng từ lúc quẹt thẻ tới khi cổng trả tiền\n3:36 Bước 4: Tiền ngủ 2,265 tỷ đồng & quy định tài khoản đảm bảo tách bạch\n4:30 Bước 5: Rủi ro của ví đóng so với tài khoản ngân hàng\n5:24 Bước 6: Đợi chu kỳ nhận 75.500 đ vs bấm rút ngay mất 2.000 đ (2,65%)\n6:18 Bước 7: Vì sao hạ tầng thanh toán nhanh công cộng là lời giải của BIS?\n7:12 Bước 8: Khấu trừ 4.500 đ thuế nộp thay và kịch bản cuốc xe tiền mặt\n8:06 Tổng kết: đường đi tròn trịa của 100.000 đồng qua hai chặng",
+        "description": "[TIẾNG VIỆT]\n📖 Tự nhập số & mở sổ Thông tư 99/2025 của bài này: https://wheremoneysleeps.duyslab.icu/?story=gigpay\n▶ Xem bản tóm tắt dọc 9:16 (Shorts): https://youtu.be/3NO2nVbhcHo\n🌐 Xem trọn bộ 10 bài tương tác: https://wheremoneysleeps.duyslab.icu\n\nChạm trả 100.000 đồng (ví dụ), nền tảng chỉ hưởng 20.000 đồng doanh thu đại lý; 75.500 đồng cho tài xế và 4.500 đồng tiền thuế phải đi qua chặng đối soát thứ hai.\n\nCác chặng trong video:\n0:00 21:30 trả 100.000 đ trên app: thẻ trừ sau 3 giây nhưng hành trình mới đi một nửa\n0:54 Bước 1: Khác biệt giữa quét QR một chặng và nền tảng hai chặng\n1:48 Bước 2: Chia ba dòng tiền từ 100.000 đ & nguyên tắc doanh thu đại lý\n2:42 Bước 3: Bút toán sổ kế toán của nền tảng từ lúc quẹt thẻ tới khi cổng trả tiền\n3:36 Bước 4: Tiền ngủ 2,265 tỷ đồng & quy định tài khoản đảm bảo tách bạch\n4:30 Bước 5: Rủi ro của ví đóng so với tài khoản ngân hàng\n5:24 Bước 6: Đợi chu kỳ nhận 75.500 đ vs bấm rút ngay mất 2.000 đ (2,65%)\n6:18 Bước 7: Vì sao hạ tầng thanh toán nhanh công cộng là lời giải của BIS?\n7:12 Bước 8: Khấu trừ 4.500 đ thuế nộp thay và kịch bản cuốc xe tiền mặt\n8:06 Tổng kết: đường đi tròn trịa của 100.000 đồng qua hai chặng\n\nMọi con số chỉ làm ví dụ để thấy đường đi của tiền qua sổ sách, không lấy tên ngân hàng hay thương hiệu thật, và không phải lời khuyên tài chính.\n\n────────────────────────\n\n[ENGLISH]\n📖 Interactive Walkthrough, Calculators & Circular 99 ⇄ IFRS/GAAP Ledger: https://wheremoneysleeps.duyslab.icu/?story=gigpay&lang=en\n▶ Watch the 9:16 Quick Summary (Shorts): https://youtu.be/3NO2nVbhcHo\n🌐 Full Library: https://wheremoneysleeps.duyslab.icu/?lang=en\n\nPay 100,000 VND in-app (illustrative); the platform earns only 20,000 VND as an agent while 75,500 VND for the driver and 4,500 VND in withheld tax route through a second payout leg. (Unofficial summary of Circular 99/2025/TT-BTC.)\n\nChapters:\n0:00 21:30 rain ride: card drops 100k in 3 seconds, only half the trip is done\n0:54 Step 1: One-stage QR vs two-stage gig platform rails\n1:48 Step 2: Splitting 100,000 VND under Agent revenue rules\n2:42 Step 3: From gateway receivable 1388 to ring-fenced escrow 112\n3:36 Step 4: 10,000 daily orders create 2.265B VND in wallet float\n4:30 Step 5: Why closed-loop wallets differ from insured bank deposits\n5:24 Step 6: Leg 2—wait for 75,500 VND free or pay 2,000 VND (2.65%) now\n6:18 Step 7: How public Fast Payment Systems compress instant cash-out fees\n7:12 Step 8: 4,500 VND tax remittance and cash-ride reversal\n8:06 Wrap-up: the 100,000 VND equation across two stages\n\nNote: Numbers and scenes are everyday illustrative examples showing how payments clear and settle (unofficial summary of Circular 99/2025/TT-BTC). Zero real brands; not financial advice.\n\nWhere Money Sleeps (@WhereMoneySleeps) · https://wheremoneysleeps.duyslab.icu"
+      },
+      "scenes": [
+        {
+          "sceneIndex": 0,
+          "time": "0:00 – 0:54",
+          "beat": null,
+          "sha256CacheKey": "fa5d4a9cab27178fe5e9156eb3e6ef406186acffa83a78806fba30fd7d189dfe",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "Mặt cắt 5 ngôi nhà lúc 21:30: khách trả 100.000 đ qua thẻ trong 3 giây, ví tài xế chỉ hiện 75.500 đ chưa về ngân hàng.",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 164
+        },
+        {
+          "sceneIndex": 1,
+          "time": "0:54 – 1:48",
+          "beat": 0,
+          "sha256CacheKey": "3c7f529bd2cd8b012124fe8f7689bd7bed9f7fa31d3a8aac2dad4fb5c9f3183a",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "So sánh 2 luồng: Quét QR 1 chặng (Khách → Quán) vs Nền tảng Gig 2 chặng (Khách → Nền tảng → Tài xế).",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 137
+        },
+        {
+          "sceneIndex": 2,
+          "time": "1:48 – 2:42",
+          "beat": 1,
+          "sha256CacheKey": "3150da1f3ec333360f9b2c0620e0d11194331f240ddcb3eb84df27f41ffba733",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "Thanh chia 100.000 đ thành 3 khối: 20.000 đ hoa hồng (TK 511), 75.500 đ ví tài xế (TK 3388), 4.500 đ thuế nộp thay.",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 144
+        },
+        {
+          "sceneIndex": 3,
+          "time": "2:42 – 3:36",
+          "beat": 1,
+          "sha256CacheKey": "fa339e3b6d6d5e59cc83c0f15c2af89b1f34bdb5d58eca3a7d899977b77d0946",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "Bảng chữ T: Nợ TK 1388 (100k) / Có TK 511 (20k) + Có TK 3388 (80k), rồi đổ về TK 112 tách bạch.",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 140
+        },
+        {
+          "sceneIndex": 4,
+          "time": "3:36 – 4:30",
+          "beat": 2,
+          "sha256CacheKey": "fba723c097f088cf62065d68a401e586164a4ba4d0a1aa6a99437e9576af6ef2",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "Tháp 10.000 đơn/ngày (1 tỷ/ngày) × 3 ngày đối soát = 2,265 tỷ đồng giữ trong TK 112 tách bạch.",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 132
+        },
+        {
+          "sceneIndex": 5,
+          "time": "4:30 – 5:24",
+          "beat": 2,
+          "sha256CacheKey": "84742c4040a4c0a030ab1233457d4807d3adf9027fcee56d993b2021be5f327c",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "So sánh Ví đóng nền tảng (giấy ghi nợ nội bộ, thiếu bảo hiểm tiền gửi trực tiếp) vs Tài khoản ngân hàng.",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 130
+        },
+        {
+          "sceneIndex": 6,
+          "time": "5:24 – 6:18",
+          "beat": 3,
+          "sha256CacheKey": "56c5895fe6618ba74f6c7561998b976a0c6df7d2538dde67a81553b9a0a071ad",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "Hai đường rút tiền: Chu kỳ tuần nhận đủ 75.500 đ (0 phí) vs Rút tức thì mất 2.000 đ còn 73.500 đ.",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 138
+        },
+        {
+          "sceneIndex": 7,
+          "time": "6:18 – 7:12",
+          "beat": 3,
+          "sha256CacheKey": "316117a4fffdf3fdeae00161313dd820e5c28f5b08cb8781f09eafbeaf3cdb79",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "So sánh chi phí rút lẻ 2,65% vs gom lô 500k (0,4%) và kết nối chuyển khoản nhanh 24/7 công cộng.",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 123
+        },
+        {
+          "sceneIndex": 8,
+          "time": "7:12 – 8:06",
+          "beat": 4,
+          "sha256CacheKey": "f0a463e8873bdbdb5d4bb3af86c4b72c5f37048a139fbf121c0f43d6c884e300",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "Luồng nộp thuế 4.500 đ về Kho bạc + kịch bản khách trả tiền mặt 100k khiến ví tài xế bị trừ ngược 24,5k.",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 124
+        },
+        {
+          "sceneIndex": 9,
+          "time": "8:06 – 9:00",
+          "beat": null,
+          "sha256CacheKey": "90a2abfab439c39c41267fb2936e03c43da1222cbec6a917310d446a9a38b825",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "Phương trình cân bằng 20.000 đ (app) + 75.500 đ (tài xế) + 4.500 đ (thuế) = 100.000 đ.",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 155
+        }
+      ]
+    },
+    "short": {
+      "title": "Trả 100k cuốc xe: thẻ trừ 3 giây, sao tài xế chờ đối soát hoặc trả 2k rút ngay?",
+      "aspectRatio": "9:16",
+      "resolution": "1080x1920",
+      "videoMode": "programmatic",
+      "videoGenerator": {
+        "provider": "Programmatic Paper-Warm Minimalist Craft 30fps (wms-render-v50-focus.py)",
+        "sdk": "local-pillow-ffmpeg",
+        "heroModelId": "wms-render-v50-focus",
+        "bodyModelId": "wms-render-v50-focus",
+        "referenceImages": [
+          "public/brand/youtube-banner-2560x1440-safezone.jpg",
+          "public/brand/youtube-avatar-1024x1024.png"
+        ],
+        "cacheDir": ".cache/google-veo/"
+      },
+      "audioGenerator": {
+        "provider": "VieNeu-TTS v3 Turbo Local (ONNX Runtime, Apache 2.0 + Cached SFX + Warm Room Tone Bed)",
+        "synthesisMode": "single_take_continuous_with_breath_bridges",
+        "continuousCacheFile": ".cache/tts/gigpay_short_continuous.json",
+        "breathBridgeSeconds": 0.36,
+        "roomToneBedDbfs": -33.0,
+        "transitionSfxDbfs": -22.0,
+        "cacheDir": ".cache/tts/"
+      },
+      "visualTransitionEngine": {
+        "version": "4.3-broadcast-split-stage-30fps",
+        "stageMotion": "0px_pan_1.00x_zoom_locked_stage",
+        "stageLayout": "3_zone_non_overlapping_split_stage_luat_8",
+        "fps": 30,
+        "crossDissolveSeconds": 0.96,
+        "easing": "cubic_smoothstep",
+        "captionMode": "phrase_by_phrase_constant_weight_pill_highlight",
+        "liveConduitAnimation": true
+      },
+      "loudnessTarget": "-14 LUFS (true peak <= -1.0 dBTP)",
+      "elevenlabsVoiceId": "vieneu:Hải Đăng",
+      "youtubeId": "3NO2nVbhcHo",
+      "embedStatus": "uploaded_public",
+      "outputMp4": "dist/youtube/gigpay-short-9x16.mp4",
+      "youtubeUploadSpec": {
+        "api": "YouTube Data API v3 — videos.insert (part=snippet,status)",
+        "channelHandle": "@WhereMoneySleeps",
+        "channelUrl": "https://www.youtube.com/@WhereMoneySleeps",
+        "articleUrl": "https://wheremoneysleeps.duyslab.icu/?story=gigpay",
+        "categoryId": "27",
+        "defaultLanguage": "vi",
+        "privacyStatus": "public",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "selfDeclaredMadeForKids": false,
+        "containsSyntheticMedia": true,
+        "chaptersDescription": "0:00 Trả 100k cuốc xe: thẻ trừ 3 giây, sao tài xế chờ đối soát hoặc trả 2k rút ngay?\n0:12 Scene 2\n0:24 Scene 3\n0:36 Scene 4\n0:48 Scene 5\n0:58 Scene 6",
+        "description": "[TIẾNG VIỆT]\n📖 Tự nhập số & mở sổ Thông tư 99/2025 của bài này: https://wheremoneysleeps.duyslab.icu/?story=gigpay\n▶ Xem bài giảng 16:9 đầy đủ: https://youtu.be/I6ACK9wpLV4\n🌐 Xem trọn bộ 10 bài tương tác: https://wheremoneysleeps.duyslab.icu\n\nChạm trả 100.000 đồng (ví dụ), nền tảng chỉ hưởng 20.000 đồng doanh thu đại lý; 75.500 đồng cho tài xế và 4.500 đồng tiền thuế phải đi qua chặng đối soát thứ hai.\n\nCác chặng trong video:\n0:00 Trả 100k cuốc xe: thẻ trừ 3 giây, sao tài xế chờ đối soát hoặc trả 2k rút ngay?\n0:12 Scene 2\n0:24 Scene 3\n0:36 Scene 4\n0:48 Scene 5\n0:58 Scene 6\n\nMọi con số chỉ làm ví dụ để thấy đường đi của tiền qua sổ sách, không lấy tên ngân hàng hay thương hiệu thật, và không phải lời khuyên tài chính.\n\n────────────────────────\n\n[ENGLISH]\n📖 Interactive Walkthrough, Calculators & Circular 99 ⇄ IFRS/GAAP Ledger: https://wheremoneysleeps.duyslab.icu/?story=gigpay&lang=en\n▶ Watch the Full 16:9 Deep Dive: https://youtu.be/I6ACK9wpLV4\n🌐 Full Library: https://wheremoneysleeps.duyslab.icu/?lang=en\n\nPay 100,000 VND in-app (illustrative); the platform earns only 20,000 VND as an agent while 75,500 VND for the driver and 4,500 VND in withheld tax route through a second payout leg. (Unofficial summary of Circular 99/2025/TT-BTC.)\n\nChapters:\n0:00 100k ride: card drops in 3s, why wait or pay 2k to cash out?\n0:12 Scene 2\n0:24 Scene 3\n0:36 Scene 4\n0:48 Scene 5\n0:58 Scene 6\n\nNote: Numbers and scenes are everyday illustrative examples showing how payments clear and settle (unofficial summary of Circular 99/2025/TT-BTC). Zero real brands; not financial advice.\n\nWhere Money Sleeps (@WhereMoneySleeps) · https://wheremoneysleeps.duyslab.icu"
+      },
+      "scenes": [
+        {
+          "sceneIndex": 0,
+          "time": "0:00 – 0:12",
+          "beat": 0,
+          "sha256CacheKey": "e6a9cc7508231a023a335d40d9b12fa5c68e7ac23ba4f26064c8a0570faff1cc",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "Khách bấm trả 100.000 đ trong 3 giây vs ví tài xế chỉ hiện 75.500 đ.",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 34
+        },
+        {
+          "sceneIndex": 1,
+          "time": "0:12 – 0:24",
+          "beat": 1,
+          "sha256CacheKey": "c12c09663ec88c334c502f63ff03a4d6a16fc554507880372d915ae1145d1dfb",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "Chia 100k thành 20k TK 511 + 75,5k tài xế + 4,5k thuế (treo TK 3388).",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 47
+        },
+        {
+          "sceneIndex": 2,
+          "time": "0:24 – 0:36",
+          "beat": 2,
+          "sha256CacheKey": "56495d48a29e2d6b85b0079f23eb59e73994f285d0c2afe2b155a93a2194a487",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "10.000 đơn/ngày (1 tỷ/ngày) × 3 ngày = 2,265 tỷ đ nằm ở TK 112 đảm bảo.",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 34
+        },
+        {
+          "sceneIndex": 3,
+          "time": "0:36 – 0:48",
+          "beat": 3,
+          "sha256CacheKey": "7196c7666575c72d7ea651a3c2e20685eef5a262198f737230f2cecbbadaed8c",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "Rút ngay trừ 2.000 đ (2,65%) còn 73.500 đ; đợi chu kỳ nhận đủ 75.500 đ.",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 37
+        },
+        {
+          "sceneIndex": 4,
+          "time": "0:48 – 0:58",
+          "beat": 4,
+          "sha256CacheKey": "d153865c7605aa82a1705a3cb20783d9afd5318477a4161b3d8e6d6803254c8f",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "Nộp thay 4.500 đ thuế về Kho bạc và kết nối thanh toán nhanh 24/7.",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 26
+        },
+        {
+          "sceneIndex": 5,
+          "time": "0:58 – 1:08",
+          "beat": null,
+          "sha256CacheKey": "f495569adceb74fb7067997747108de7bb1df1496e87fc0d6f3937ba64389db6",
+          "cached": true,
+          "ttsProvider": "vieneu",
+          "elevenlabsTtsEndpoint": null,
+          "elevenlabsModelId": "vieneu",
+          "googleVeoVideo": null,
+          "visualPrompt": "Tổng cân đối 20k + 75,5k + 4,5k = 100k.",
+          "sfxEndpoint": null,
+          "sfxPrompt": "",
+          "voWords": 29
+        }
+      ]
+    }
+  }
+}

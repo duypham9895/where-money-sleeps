@@ -1,0 +1,31 @@
+1
+00:00:00,250 --> 00:00:03,060
+Bạn bấm trả một trăm nghìn đồng cuốc xe trong ba giây.
+
+2
+00:00:03,060 --> 00:00:07,740
+Nhưng tiền đó chưa vào tài khoản ngân hàng của tài xế mà mới dừng ở ví nội bộ trên ứng dụng.
+
+3
+00:00:08,320 --> 00:00:18,860
+Theo nguyên tắc đại lý trên Thông tư 99, nền tảng chỉ ghi hai mươi nghìn đồng hoa hồng vào doanh thu, còn bảy mươi lăm nghìn năm trăm đồng của tài xế và bốn nghìn rưỡi tiền thuế treo ở tài khoản ba ba tám tám.
+
+4
+00:00:19,440 --> 00:00:26,840
+Nhân lên mười nghìn đơn mỗi ngày chậm trả ba ngày, lượng tiền ngủ giữ hộ vọt lên hai tỷ hai trăm sáu mươi lăm triệu đồng trong tài khoản đảm bảo tách bạch.
+
+5
+00:00:27,420 --> 00:00:35,180
+Đợi đúng chu kỳ thì bác tài nhận đủ bảy mươi lăm nghìn năm trăm đồng, còn bấm rút tiền ngay để đổ xăng thì mất hai nghìn đồng phí tức hai phẩy sáu lăm phần trăm.
+
+6
+00:00:35,760 --> 00:00:41,480
+Phí rút nhanh biến tốc độ thành nguồn thu phụ cho app, còn bốn nghìn rưỡi tiền thuế được nền tảng nộp thay về ngân sách.
+
+7
+00:00:42,060 --> 00:00:44,750
+Hai chặng đi của một trăm nghìn đồng khép lại ở đây.
+
+8
+00:00:44,750 --> 00:00:48,820
+Xem toàn bộ mô phỏng năm ngôi nhà và làm bài kiểm tra trên Where Money Sleeps.

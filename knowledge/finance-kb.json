@@ -3,7 +3,7 @@
   "kbId": "wms-financial-specialist-kb",
   "title": "Kho Tri thức Chuyên gia Tài chính, Cơ chế Ngân hàng & Pháp quy Kế toán — Where Money Sleeps",
   "description": "Kho tri thức chuẩn hoá phục vụ Agent Chuyên gia Tài chính (tai-chinh-reviewer) để đối chiếu tính đúng đắn của toàn bộ bài viết (Diorama 5 đoạn + Bài khảo cứu 2 tầng) và Kịch bản/Đồ hoạ Video (YouTube Dài 16:9 + YouTube Shorts 9:16), kèm cơ chế tự động crawl & chắt lọc định kỳ theo thời gian.",
-  "lastCrawledAt": "2026-11-21T17:13:15+07:00",
+  "lastCrawledAt": "2026-11-28T11:43:16+07:00",
   "freshnessPolicy": {
     "maxAgeDays": 30,
     "recommendedCron": "0 8 * * 1",
@@ -91,6 +91,36 @@
         "legal/licences.json"
       ],
       "distilledScope": "Nguyên tắc kế toán kép (Tổng phát sinh Nợ = Tổng phát sinh Có trong mọi bút toán), cơ sở dồn tích (Accrual Basis — ghi nhận doanh thu và phải thu ngay khi chuyển giao quyền kiểm soát hàng hoá/dịch vụ, không đợi tiền mặt về tài khoản), và nguyên tắc phù hợp (Matching Principle)."
+    },
+    {
+      "sourceId": "SRC-BIS-WP1385",
+      "authority": "Bank for International Settlements (BIS) — Monetary and Economic Department",
+      "documentNumber": "BIS Working Papers No 1385",
+      "title": "Cross-border payment rails: correspondent banking, fintech liquidity pools, and stablecoin sandwiches",
+      "issuedDate": "2026-09-01",
+      "effectiveFrom": "2026-09-01",
+      "status": "active",
+      "verificationTier": "domain_standard",
+      "officialUrls": [
+        "https://www.bis.org/publ/work1385.htm"
+      ],
+      "localRepoFiles": [],
+      "distilledScope": "Phân tích thực nghiệm 3 đường ray chuyển tiền xuyên biên giới: (1) Ngân hàng đại lý (Correspondent Banking / Nostro-Vostro) gánh phí điện minh bạch kèm chênh lệch tỷ giá ẩn bán lẻ 2,0%–4,7%; (2) Công ty chuyển tiền công nghệ (Fintech MTO) dùng bể thanh khoản nạp sẵn hai đầu và bù trừ nội bộ giúp nén chi phí hành lang lớn xuống ~0,5%; (3) Đồng tiền ổn định (Stablecoin Sandwich: On-Ramp -> On-Chain -> Off-Ramp) vẫn bị chi phối bởi phí nạp/rút hai đầu, thanh khoản mỏng ngoài USD và chi phí sàng lọc AML."
+    },
+    {
+      "sourceId": "SRC-BIS-PAPER177",
+      "authority": "Bank for International Settlements (BIS)",
+      "documentNumber": "BIS Papers No 177",
+      "title": "Digital platforms, gig economy payouts, closed-loop wallets, and fast payment systems",
+      "issuedDate": "2026-10-01",
+      "effectiveFrom": "2026-10-01",
+      "status": "active",
+      "verificationTier": "domain_standard",
+      "officialUrls": [
+        "https://www.bis.org/publ/bppdf/bispap177.htm"
+      ],
+      "localRepoFiles": [],
+      "distilledScope": "Mô hình thanh toán 2 chặng trên nền tảng kinh tế gig (Khách hàng -> Nền tảng -> Người lao động): tách doanh thu hoa hồng đại lý (TK 511) khỏi khoản thu hộ chi hộ đối tác & thuế khấu trừ (TK 3388), tích tụ vốn nổi ví đóng trong chu kỳ đối soát chậm dù có tài khoản đảm bảo tách bạch, phân tích tỷ lệ phí rút tiền nhanh cố định (Regressive Cash-Out Fee) trên khoản rút nhỏ, và vai trò hệ thống thanh toán nhanh công cộng 24/7 (Fast Payment Systems) trong giảm ma sát giải ngân."
     }
   ],
   "domainRules": [
@@ -230,6 +260,51 @@
       "sourceRefs": [
         "SRC-SBV-PAYROLL-BOOK-TRANSFER",
         "SRC-SBV-PAYMENT-CARD",
+        "SRC-MOF-TT99-2025"
+      ]
+    },
+    {
+      "ruleId": "FIN-MECH-08",
+      "checkCode": "F1",
+      "category": "insuring",
+      "title": "Hợp đồng Bảo hiểm 1 Năm: Tách Biệt Tiền Mặt Thu Trước (TK 242 / TK 3387 LRC), Chi Phí Khai Thác Đầu Kỳ (25%) & Vốn Nổi Sinh Lãi (TK 128 -> TK 515)",
+      "distilledTruth": "Khi người mua đóng 12.000.000đ phí bảo hiểm cả năm trong 1 lần: doanh nghiệp mua treo trên TK 242 (Chi phí chờ phân bổ) và phân bổ 1.000.000đ/tháng vào TK 642. Trên bể 1.000 hợp đồng (12 tỷ đồng), 25% (3 tỷ đồng: 2 tỷ hoa hồng TK 641 + 1 tỷ thẩm định TK 642) chi ra ngay tuần đầu; bên phát hành chỉ ghi nhận 1.000.000đ/hợp đồng vào TK 511 hết Tháng 1 và khoá 11.000.000đ tại TK 3387 (tương đương LRC IFRS 17). Trong 9 tỷ quỹ thực giữ, 1 tỷ nằm lỏng ở TK 112 trả bồi thường nhanh (TK 352 / IFRS 17 LIC), còn 8 tỷ chảy sang TK 128 trái phiếu chính phủ & tiền gửi kỳ hạn (vốn nổi) sinh 480 triệu lãi/năm vào TK 515 ở giả định 6%/năm, giúp doanh nghiệp vẫn có thặng dư ngay cả khi Tỷ lệ kết hợp (Combined Ratio) chạm 100%.",
+      "forbiddenErrors": [
+        "Ghi nhận trọn 12.000.000đ phí bảo hiểm thu trước 1 năm vào Doanh thu TK 511 ngay trong Tháng 1",
+        "Nói toàn bộ 12 tỷ đồng phí thu năm được cất nguyên vẹn không chi hoa hồng hay không đưa vào vốn nổi đầu tư TK 128"
+      ],
+      "sourceRefs": [
+        "SRC-MOF-TT99-2025",
+        "SRC-HERMANSON-ACCOUNTING"
+      ]
+    },
+    {
+      "ruleId": "FIN-MECH-09",
+      "checkCode": "F1",
+      "category": "crossborder",
+      "title": "Ba Đường Ray Chuyển Tiền Xuyên Biên Giới: Ngân Hàng Đại Lý (Nostro/Vostro + Biên Tỷ Giá Ẩn 3%), Fintech MTO (Bể Thanh Khoản Nạp Sẵn 0,5%) & Ranh Giới Pháp Lý Stablecoin",
+      "distilledTruth": "Trên lệnh chuyển 10.000 USD (250.000.000đ tại tỷ giá gốc 25.000đ/USD) qua ngân hàng đại lý (Nostro/Vostro), biên lai chỉ ghi rõ 40 USD (1.000.000đ) phí điện, nhưng biên tỷ giá mua vào thấp hơn 3% (24.250đ/USD) lấy ẩn 7.500.000đ, nâng tổng chi phí thật lên 8.500.000đ (3,4%, thực nhận 242.500.000đ); chọn nhầm OUR/SHA/BEN còn làm khấu trừ giữa đường hoặc để thiếu công nợ. Doanh nghiệp nhập khẩu hạch toán lỗ chênh lệch tỷ giá vào Nợ TK 635, phí điện OUR vào TK 642 và lệnh treo qua đêm vào TK 113. Đường ray Fintech MTO dùng bể thanh khoản nạp sẵn hai đầu tự bù trừ nội bộ giúp nén chi phí hành lang lớn xuống ~0,5% (1.250.000đ, thực nhận 248.750.000đ). Đồng tiền ổn định (Stablecoin Sandwich) vẫn gánh phí On/Off-Ramp, trượt giá ngoài USD và không được công nhận làm phương tiện thanh toán hay chuyển tiền xuyên biên giới tại Việt Nam.",
+      "forbiddenErrors": [
+        "Cộng phần chênh lệch tỷ giá thanh toán công nợ (7.500.000đ) vào giá vốn hàng hoá TK 156 thay vì TK 635 Chi phí tài chính",
+        "Khẳng định đồng tiền ổn định / tài sản mã hoá là phương tiện thanh toán hợp pháp tại Việt Nam hoặc miễn phí hoàn toàn từ đầu gửi tới đầu nhận"
+      ],
+      "sourceRefs": [
+        "SRC-BIS-WP1385",
+        "SRC-MOF-TT99-2025"
+      ]
+    },
+    {
+      "ruleId": "FIN-MECH-10",
+      "checkCode": "F1",
+      "category": "gigpay",
+      "title": "Thanh Toán Hai Chặng Nền Tảng Gig: Doanh Thu Đại Lý (TK 511), Giữ Hộ Đối Tác & Thuế (TK 3388), Tiền Ngủ Tài Khoản Đảm Bảo & Phí Rút Tiền Nhanh",
+      "distilledTruth": "Khi khách thanh toán 100.000đ cuốc xe trên ứng dụng: nền tảng đóng vai trò đại lý kết nối nên chỉ ghi nhận 20.000đ hoa hồng vào Doanh thu TK 511, còn 75.500đ công tài xế và 4.500đ thuế GTGT/TNCN khấu trừ nộp thay treo tại TK 3388 (Phải trả phải nộp khác), đối ứng TK 1388 lúc qua cổng thanh toán rồi quyết toán vào TK 112 tách bạch (trả phí cổng 1.500đ ở TK 641). Ở quy mô 10.000 đơn/ngày chậm 3 ngày đối soát, tiền ngủ của đối tác đạt 2,265 tỷ đồng: tuy bắt buộc giữ ở tài khoản đảm bảo tách bạch, ví đóng trên ứng dụng không phải tiền gửi có bảo hiểm tiền gửi cá nhân. Khi rút tiền: chờ kỳ tự động nhận đủ 75.500đ (0đ phí), còn bấm rút ngay chịu phí cố định 2.000đ (2,65% đơn lẻ) ghi vào TK 511 của nền tảng.",
+      "forbiddenErrors": [
+        "Ghi nhận toàn bộ 100.000đ cuốc xe vào doanh thu TK 511 của nền tảng môi giới thay vì tách 20.000đ đại lý (TK 511) và 80.000đ giữ hộ (TK 3388)",
+        "Đồng nhất số dư ví đóng đối tác trên nền tảng với tiền gửi tiết kiệm có bảo hiểm tiền gửi cá nhân tại ngân hàng"
+      ],
+      "sourceRefs": [
+        "SRC-BIS-PAPER177",
         "SRC-MOF-TT99-2025"
       ]
     }
@@ -898,15 +973,297 @@
           ]
         ]
       }
+    },
+    "insure": {
+      "storySlug": "insure",
+      "category": "c5",
+      "mechanismType": "annual_insurance_prepaid_unearned_float",
+      "parameters": {
+        "annualPremiumSingle": 12000000,
+        "monthlyEarnedAmount": 1000000,
+        "unearnedRemainingMonth1": 11000000,
+        "cohortPolicies": 1000,
+        "cohortPoolTotal": 12000000000,
+        "upfrontAcquisitionAndOpsCost": 3000000000,
+        "liquidClaimBuffer112": 1000000000,
+        "investedFloat128": 8000000000,
+        "floatYieldRate": 0.06,
+        "floatAnnualIncome515": 480000000
+      },
+      "wireOnlyBeats": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "pipeMoneyBeats": [],
+      "requiredAccounts": [
+        "242",
+        "112",
+        "641",
+        "642",
+        "3387",
+        "511",
+        "128",
+        "352",
+        "515"
+      ],
+      "forbiddenAccounts": [],
+      "postToVideoAnchors": {
+        "beatsAndArticleMustContain": [
+          "12.000.000",
+          "1.000.000",
+          "11.000.000",
+          "242",
+          "3387",
+          "128",
+          "511"
+        ],
+        "longVideoMustContainAny": [
+          [
+            "12 triệu",
+            "12.000.000"
+          ],
+          [
+            "11 triệu"
+          ],
+          [
+            "3 triệu"
+          ],
+          [
+            "8 tỷ"
+          ],
+          [
+            "480 triệu"
+          ],
+          [
+            "3387"
+          ]
+        ],
+        "shortVideoMustContainAny": [
+          [
+            "12 triệu",
+            "12.000.000"
+          ],
+          [
+            "11 triệu"
+          ],
+          [
+            "3 triệu"
+          ],
+          [
+            "8 tỷ"
+          ],
+          [
+            "480 triệu"
+          ],
+          [
+            "3387"
+          ]
+        ]
+      }
+    },
+    "crossborder": {
+      "storySlug": "crossborder",
+      "category": "c6",
+      "mechanismType": "crossborder_correspondent_fx_markup_vs_mto_pool_vs_stablecoin",
+      "parameters": {
+        "remittanceUsd": 10000,
+        "midMarketFxVnd": 25000,
+        "benchmarkVndAmount": 250000000,
+        "explicitWireFeeVnd": 1000000,
+        "fxMarkupRate": 0.03,
+        "hiddenFxLossVnd": 7500000,
+        "bankTotalRealCostVnd": 8500000,
+        "bankRealCostPct": 0.034,
+        "bankNetReceivedVnd": 242500000,
+        "fintechMtoFeeRate": 0.005,
+        "fintechMtoFeeVnd": 1250000,
+        "fintechNetReceivedVnd": 248750000
+      },
+      "wireOnlyBeats": [
+        0,
+        1,
+        2
+      ],
+      "pipeMoneyBeats": [
+        3,
+        4
+      ],
+      "requiredAccounts": [
+        "156",
+        "331",
+        "113",
+        "112",
+        "635",
+        "642",
+        "515"
+      ],
+      "forbiddenAccounts": [],
+      "postToVideoAnchors": {
+        "beatsAndArticleMustContain": [
+          "10.000",
+          "250.000.000",
+          "242.500.000",
+          "7.500.000",
+          "8.500.000",
+          "248.750.000",
+          "113",
+          "635"
+        ],
+        "longVideoMustContainAny": [
+          [
+            "10.000",
+            "10 nghìn"
+          ],
+          [
+            "250 triệu",
+            "250.000.000"
+          ],
+          [
+            "7,5 triệu",
+            "7.500.000"
+          ],
+          [
+            "8.500.000",
+            "8,5 triệu"
+          ],
+          [
+            "248.750.000",
+            "248,75 triệu"
+          ],
+          [
+            "635"
+          ]
+        ],
+        "shortVideoMustContainAny": [
+          [
+            "10.000",
+            "10 nghìn"
+          ],
+          [
+            "7.500.000",
+            "7,5 triệu"
+          ],
+          [
+            "8,5 triệu",
+            "8.500.000"
+          ],
+          [
+            "248,75 triệu",
+            "248.750.000"
+          ],
+          [
+            "635"
+          ]
+        ]
+      }
+    },
+    "gigpay": {
+      "storySlug": "gigpay",
+      "category": "c7",
+      "mechanismType": "two_stage_gig_platform_agent_escrow_instant_cashout",
+      "parameters": {
+        "grossRideFareVnd": 100000,
+        "platformCommission511Vnd": 20000,
+        "driverSharePayableVnd": 75500,
+        "taxWithheld3388Vnd": 4500,
+        "gatewayFee641Vnd": 1500,
+        "dailyOrderVolume": 10000,
+        "settlementLagDays": 3,
+        "partnerEscrowFloatVnd": 2265000000,
+        "instantCashOutFeeVnd": 2000,
+        "netInstantCashOutVnd": 73500,
+        "instantCashOutFeePctSingle": 0.0265
+      },
+      "wireOnlyBeats": [
+        0,
+        1
+      ],
+      "pipeMoneyBeats": [
+        2,
+        3,
+        4
+      ],
+      "requiredAccounts": [
+        "1388",
+        "511",
+        "3388",
+        "112",
+        "641"
+      ],
+      "forbiddenAccounts": [],
+      "postToVideoAnchors": {
+        "beatsAndArticleMustContain": [
+          "100.000",
+          "20.000",
+          "75.500",
+          "4.500",
+          "2.000",
+          "73.500",
+          "3388",
+          "511"
+        ],
+        "longVideoMustContainAny": [
+          [
+            "100.000",
+            "100 nghìn",
+            "100k"
+          ],
+          [
+            "20.000",
+            "20 nghìn",
+            "20k"
+          ],
+          [
+            "75.500",
+            "75,5k"
+          ],
+          [
+            "2,265 tỷ"
+          ],
+          [
+            "2.000",
+            "2 nghìn",
+            "2k"
+          ],
+          [
+            "3388"
+          ]
+        ],
+        "shortVideoMustContainAny": [
+          [
+            "100.000",
+            "100 nghìn",
+            "100k"
+          ],
+          [
+            "75.500",
+            "75,5k"
+          ],
+          [
+            "2,265 tỷ"
+          ],
+          [
+            "2.000",
+            "2 nghìn",
+            "2k"
+          ],
+          [
+            "3388"
+          ]
+        ]
+      }
     }
   },
   "lastCrawlSummary": {
-    "crawledAt": "2026-11-21T17:13:15+07:00",
+    "crawledAt": "2026-11-28T11:43:16+07:00",
     "localArtifactsVerified": 3,
     "localArtifactsTotal": 3,
-    "liveUrlsProbed": 7,
-    "liveUrlsReachable": 7,
-    "domainRulesCount": 9,
-    "storyInvariantsCount": 7
+    "liveUrlsProbed": 9,
+    "liveUrlsReachable": 9,
+    "domainRulesCount": 12,
+    "storyInvariantsCount": 10
   }
 }
