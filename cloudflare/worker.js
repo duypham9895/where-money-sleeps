@@ -17,7 +17,9 @@ const ALLOWED_LESSONS = new Set([
   "qr",
   "profitcash",
   "offus",
-  "insure"
+  "insure",
+  "crossborder",
+  "gigpay"
 ]);
 
 const ALLOWED_CARDS = new Set([
@@ -36,7 +38,11 @@ const ALLOWED_CARDS = new Set([
   "offus-q1.v1",
   "offus-q2.v1",
   "insure-q1.v1",
-  "insure-q2.v1"
+  "insure-q2.v1",
+  "crossborder-q1.v1",
+  "crossborder-q2.v1",
+  "gigpay-q1.v1",
+  "gigpay-q2.v1"
 ]);
 
 const ALLOWED_METHODS = new Set(["link", "code"]);
@@ -175,6 +181,32 @@ const SEO_CATALOG = {
         title: "Pay 12M VND for a year of insurance: why only 1M is earned today, and where the other 11M sits? — Where Money Sleeps",
         desc: "One 12M transfer upfront (illustrative), 25% paid out immediately for commissions and underwriting, 11M locked in unearned liabilities, and 8B VND in float earning 6%/year on bonds. (Unofficial summary of Circular 99/2025/TT-BTC.)",
         imgAlt: "Pay 12M VND for a year of insurance: why only 1M is earned today, and where the other 11M sits?"
+      }
+    },
+    crossborder: {
+      ytLong: "kNOxrVKfxEU",
+      vi: {
+        title: "Gửi 10.000 USD qua biên giới: biên lai ghi phí 1 triệu đồng, sao đường ngân hàng vẫn ngốn thêm 7,5 triệu qua tỷ giá? — Where Money Sleeps",
+        desc: "Gửi 10.000 USD tương đương 250 triệu (ví dụ), biên lai chỉ ghi 1 triệu tiền phí điện, nhưng chênh lệch tỷ giá ẩn 3% âm thầm lấy thêm 7,5 triệu qua chuỗi ngân hàng đại lý.",
+        imgAlt: "Gửi 10.000 USD qua biên giới: biên lai ghi phí 1 triệu đồng, sao đường ngân hàng vẫn ngốn thêm 7,5 triệu qua tỷ giá?"
+      },
+      en: {
+        title: "Sending 10,000 USD across borders: the receipt shows a 1M VND fee, so why do bank FX markups still take 7.5M VND? — Where Money Sleeps",
+        desc: "A 10,000 USD transfer (250M VND illustrative mid-market value) lists just a 1M VND wire fee on the receipt, while a hidden 3% FX spread through correspondent banks quietly trims 7.5M VND. (Unofficial summary of Circular 99/2025/TT-BTC.)",
+        imgAlt: "Sending 10,000 USD across borders: the receipt shows a 1M VND fee, so why do bank FX markups still take 7.5M VND?"
+      }
+    },
+    gigpay: {
+      ytLong: "I6ACK9wpLV4",
+      vi: {
+        title: "Trả 100.000 đồng cuốc xe trên app: thẻ trừ sau 3 giây, vì sao tài xế chờ đối soát hoặc trả 2.000 đồng rút ngay? — Where Money Sleeps",
+        desc: "Chạm trả 100.000 đồng (ví dụ), nền tảng chỉ hưởng 20.000 đồng doanh thu đại lý; 75.500 đồng cho tài xế và 4.500 đồng tiền thuế phải đi qua chặng đối soát thứ hai.",
+        imgAlt: "Trả 100.000 đồng cuốc xe trên app: thẻ trừ sau 3 giây, vì sao tài xế chờ đối soát hoặc trả 2.000 đồng rút ngay?"
+      },
+      en: {
+        title: "Paying 100,000 VND for an app ride: your card drops in 3 seconds, so why does the driver wait or pay 2,000 VND to cash out? — Where Money Sleeps",
+        desc: "Pay 100,000 VND in-app (illustrative); the platform earns only 20,000 VND as an agent while 75,500 VND for the driver and 4,500 VND in withheld tax route through a second payout leg. (Unofficial summary of Circular 99/2025/TT-BTC.)",
+        imgAlt: "Paying 100,000 VND for an app ride: your card drops in 3 seconds, so why does the driver wait or pay 2,000 VND to cash out?"
       }
     }
   }

@@ -25,7 +25,7 @@ When you tap your credit card at a restaurant or scan a QR code at a café, the 
 
 ---
 
-## Published Stories (5 Categories · 8 Lessons Live — VI ⇄ EN)
+## Published Stories (7 Categories · 10 Lessons Live — VI ⇄ EN)
 
 | Story | Title | Mechanism & Focus | YouTube (16:9 & Shorts · v7.2) |
 |---|---|---|---|
@@ -37,6 +37,8 @@ When you tap your credit card at a restaurant or scan a QR code at a café, the 
 | `profitcash` | Lãi ròng 2 tỷ nhưng két còn 50 triệu | Net income on accrual basis vs operating cash flow | `doLPegldsWE` · `RlYjvtiVuDA` |
 | `offus` | Chuyển khoản On-Us vs Off-Us | Internal ledger debit vs interbank clearing & RTGS | `pyf9muWYLmI` · `csafiwCITcQ` |
 | `insure` | 12 triệu đóng phí bảo hiểm một năm | One 12M transfer upfront (illustrative), 25% paid out immediately for commissions and underwriting, 11M locked in unearned liabilities, and 8B VND in float earning 6%/year on bonds | `7634SEhjkWY` · `e_qInpsTcOk` |
+| `crossborder` | Gửi 10.000 USD qua biên giới | A 10,000 USD transfer (250M VND illustrative mid-market value) lists just a 1M VND wire fee on the receipt, while a hidden 3% FX spread through correspondent banks quietly trims 7.5M VND | `kNOxrVKfxEU` · `iEyWPPmQOMA` |
+| `gigpay` | 100 nghìn cuốc xe trên ứng dụng | Pay 100,000 VND in-app (illustrative); the platform earns only 20,000 VND as an agent while 75,500 VND for the driver and 4,500 VND in withheld tax route through a second payout leg | `I6ACK9wpLV4` · `3NO2nVbhcHo` |
 
 ---
 

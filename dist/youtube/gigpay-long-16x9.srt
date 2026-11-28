@@ -1,0 +1,179 @@
+1
+00:00:00,300 --> 00:00:01,750
+Chín giờ rưỡi tối trời mưa.
+
+2
+00:00:01,750 --> 00:00:04,680
+Bạn đặt một cuốc xe về nhà hết đúng một trăm nghìn đồng.
+
+3
+00:00:04,680 --> 00:00:09,660
+Xe dừng trước cổng, điện thoại của bạn báo thẻ đã trừ đủ một trăm nghìn đồng chỉ trong ba giây.
+
+4
+00:00:09,660 --> 00:00:13,400
+Bạn bước xuống xe và nghĩ số tiền đó đã sang ngay tài khoản của bác tài.
+
+5
+00:00:13,400 --> 00:00:18,580
+Nhưng trên màn hình điện thoại của người lái xe, một trăm nghìn đồng đó chưa nằm trong ngân hàng.
+
+6
+00:00:18,580 --> 00:00:30,940
+Nó chỉ mới là một con số hiện tạm trên ví nội bộ của ứng dụng, bị cắt hai mươi nghìn đồng hoa hồng, bốn nghìn năm trăm đồng tiền thuế, và nếu muốn rút tiền mặt ra ngay lập tức, bác tài có thể phải mất thêm hai nghìn đồng phí rút tiền nhanh.
+
+7
+00:00:30,940 --> 00:00:38,340
+Hôm nay chúng ta cùng bóc tách hành trình hai chặng của đồng tiền trên các nền tảng kinh tế gig, từ lúc thẻ vừa trừ tới khi tiền về ngân hàng.
+
+8
+00:00:38,920 --> 00:00:45,700
+Khi bạn ra quán cà phê quét mã QR trả năm mươi nghìn đồng, tiền đi thẳng một chặng từ tài khoản của bạn sang tài khoản của chủ quán.
+
+9
+00:00:45,700 --> 00:00:51,140
+Giao dịch trên các ứng dụng gọi xe, giao đồ ăn hay thuê người làm tự do vận hành theo cách hoàn toàn khác.
+
+10
+00:00:51,140 --> 00:00:57,620
+Báo cáo của Ngân hàng Thanh toán Quốc tế về kinh tế gig chỉ ra mọi giao dịch trên nền tảng đều tách thành hai chặng tách rời.
+
+11
+00:00:57,620 --> 00:01:00,310
+Chặng thứ nhất là khách hàng trả tiền cho nền tảng.
+
+12
+00:01:00,310 --> 00:01:04,600
+Chặng thứ hai là nền tảng đối soát rồi mới giải ngân lại cho tài xế hoặc người bán.
+
+13
+00:01:04,600 --> 00:01:10,830
+Chính ở khoảng giữa hai chặng này, nền tảng trở thành một trục trung gian nắm giữ dòng tiền và quyết định lịch chi trả.
+
+14
+00:01:11,410 --> 00:01:16,180
+Hãy nhìn xem một trăm nghìn đồng vừa rời thẻ của bạn bị chia thành ba dòng tiền như thế nào.
+
+15
+00:01:16,180 --> 00:01:23,500
+Trên sổ kế toán doanh nghiệp theo Thông tư 99 năm hai nghìn không trăm hai mươi lăm, nền tảng không hề sở hữu chiếc xe hay trực tiếp cầm lái.
+
+16
+00:01:23,500 --> 00:01:25,800
+Họ chỉ đóng vai trò đại lý kết nối giao dịch.
+
+17
+00:01:25,800 --> 00:01:33,190
+Vì vậy, nền tảng chỉ được ghi nhận đúng phần hoa hồng hai mươi phần trăm tương đương hai mươi nghìn đồng vào doanh thu tài khoản năm một một.
+
+18
+00:01:33,190 --> 00:01:44,710
+Còn tám mươi nghìn đồng còn lại gồm bảy mươi lăm nghìn năm trăm đồng trả công tài xế và bốn nghìn năm trăm đồng thuế khấu trừ nộp thay đều là nghĩa vụ thu hộ, bắt buộc treo bên tài khoản ba ba tám tám Phải trả phải nộp khác.
+
+19
+00:01:45,290 --> 00:01:51,770
+Khi bạn vừa bấm thanh toán xong, tiền chưa vào ngay tài khoản ngân hàng của nền tảng mà đang nằm ở cổng trung gian xử lý thẻ.
+
+20
+00:01:51,770 --> 00:02:01,400
+Kế toán nền tảng ghi Nợ tài khoản một ba tám tám Phải thu khác một trăm nghìn đồng, đối ứng Có tài khoản năm một một hai mươi nghìn đồng và Có tài khoản ba ba tám tám tám mươi nghìn đồng.
+
+21
+00:02:01,400 --> 00:02:10,610
+Một hai ngày sau khi cổng thanh toán quyết toán tiền về ngân hàng, kế toán ghi Nợ tài khoản một một hai Tiền gửi không kỳ hạn một trăm nghìn đồng và xoá tài khoản một ba tám tám.
+
+22
+00:02:10,610 --> 00:02:17,590
+Riêng chi phí cổng thanh toán ví dụ một nghìn năm trăm đồng được nền tảng hạch toán riêng vào chi phí bán hàng tài khoản sáu bốn một.
+
+23
+00:02:18,170 --> 00:02:21,710
+Một cuốc xe giữ lại bảy mươi lăm nghìn năm trăm đồng nghe có vẻ nhỏ bé.
+
+24
+00:02:21,710 --> 00:02:27,090
+Nhưng hãy nhân con số này với quy mô mười nghìn đơn hàng mỗi ngày, tức tổng giao dịch một tỷ đồng một ngày.
+
+25
+00:02:27,090 --> 00:02:35,130
+Nếu nền tảng đối soát và chi trả định kỳ chậm ba ngày, lượng tiền ngủ của đối tác nằm chờ trong hệ thống lập tức lên tới hai tỷ hai trăm sáu mươi lăm triệu đồng.
+
+26
+00:02:35,130 --> 00:02:47,370
+Pháp luật về trung gian thanh toán tại Việt Nam buộc các tổ chức thu hộ chi hộ phải mở tài khoản đảm bảo thanh toán tách bạch hoàn toàn khỏi tài khoản chi tiêu thường của công ty, và bảo chứng một trăm phần trăm cho số dư ví điện tử phát hành.
+
+27
+00:02:47,950 --> 00:02:56,540
+Dù có quy chế tài khoản đảm bảo, báo cáo của Ngân hàng Thanh toán Quốc tế vẫn cảnh báo sự khác biệt rất rõ giữa ví đóng trên nền tảng và tài khoản ngân hàng thương mại.
+
+28
+00:02:56,540 --> 00:03:06,690
+Con số bạn nhìn thấy trên ví đối tác thực chất chỉ là nghĩa vụ phải trả trên sổ nội bộ của công ty công nghệ chứ không phải tiền gửi có bảo hiểm tiền gửi trực tiếp mang tên cá nhân bạn tại ngân hàng.
+
+29
+00:03:06,690 --> 00:03:17,380
+Khi nền tảng gặp sự cố kỹ thuật, tranh chấp khiếu nại thẻ từ người mua hoặc trục trặc thanh khoản, người lao động làm việc trên nền tảng là bên chịu chậm trễ đầu tiên, dù hợp đồng vẫn ghi nhận đủ công chạy xe.
+
+30
+00:03:17,960 --> 00:03:21,590
+Sang chặng thứ hai là lúc tiền rời ví đối tác về ngân hàng của tài xế.
+
+31
+00:03:21,590 --> 00:03:32,140
+Nếu bác tài đủ dự phòng tiền mặt và đợi tới kỳ chi trả tự động trong tuần, nền tảng ghi Nợ tài khoản ba ba tám tám và Có tài khoản một một hai đúng bảy mươi lăm nghìn năm trăm đồng với không đồng phí rút.
+
+32
+00:03:32,140 --> 00:03:35,820
+Nhưng phần lớn người chạy xe cần tiền đổ xăng và chi tiêu trong ngày.
+
+33
+00:03:35,820 --> 00:03:42,870
+Khi họ bấm nút rút tiền ngay lập tức, hệ thống cắt hai nghìn đồng phí rút tiền nhanh, chỉ chuyển ròng bảy mươi ba nghìn năm trăm đồng.
+
+34
+00:03:42,870 --> 00:03:49,530
+Khoản hai nghìn đồng đó bằng tới hai phẩy sáu lăm phần trăm số tiền rút lẻ và trở thành doanh thu dịch vụ bổ sung cho nền tảng.
+
+35
+00:03:50,110 --> 00:03:55,550
+Phí rút tiền nhanh cố định hai nghìn đồng đánh mạnh nhất vào những người thu nhập thấp cần rút tiền hàng ngày.
+
+36
+00:03:55,550 --> 00:04:02,730
+Nếu bác tài ráng gom được năm trăm nghìn đồng mới rút một lần, tỷ lệ phí giảm xuống còn không phẩy bốn phần trăm, nhưng không phải ai cũng chờ được.
+
+37
+00:04:02,730 --> 00:04:09,190
+Vì thế, nghiên cứu của Ngân hàng Thanh toán Quốc tế nhấn mạnh vai trò của hệ thống thanh toán nhanh công cộng hai mươi bốn trên bảy.
+
+38
+00:04:09,190 --> 00:04:18,090
+Khi các nền tảng kết nối thẳng vào đường ray chuyển tiền nhanh chi phí thấp của ngân hàng trung ương hoặc liên ngân hàng, nhu cầu giữ ví đóng và phí rút tiền nhanh sẽ bị thu hẹp mạnh.
+
+39
+00:04:18,670 --> 00:04:21,130
+Cuối cùng là bốn nghìn năm trăm đồng tiền thuế.
+
+40
+00:04:21,130 --> 00:04:30,570
+Khi nền tảng có cả tính năng đặt chuyến lẫn thu tiền trực tuyến, pháp luật thuế yêu cầu nền tảng khấu trừ và nộp thay thuế giá trị gia tăng cùng thu nhập cá nhân cho cá nhân kinh doanh.
+
+41
+00:04:30,570 --> 00:04:36,670
+Cuối kỳ, nền tảng ghi Nợ tài khoản ba ba tám tám và Có tài khoản một một hai để chuyển bốn nghìn năm trăm đồng về Kho bạc.
+
+42
+00:04:36,670 --> 00:04:46,420
+Ngược lại, nếu bạn trả tờ một trăm nghìn tiền mặt cho tài xế, bác tài cầm cả một trăm nghìn nên nền tảng sẽ trừ ngược hai mươi bốn nghìn năm trăm đồng từ các cuốc thẻ trước đó trong ví đối tác.
+
+43
+00:04:47,000 --> 00:05:05,390
+Nhìn lại toàn bộ hành trình của một trăm nghìn đồng bạn vừa bấm trả lúc trời mưa: hai mươi nghìn đồng ở lại làm doanh thu đại lý cho nền tảng, bốn nghìn năm trăm đồng đi về ngân sách tiền thuế, và bảy mươi lăm nghìn năm trăm đồng thuộc về người cầm lái nếu họ chờ đúng lịch đối soát, hoặc còn bảy mươi ba nghìn năm trăm đồng nếu phải bấm rút tiền ngay.
+
+44
+00:05:05,390 --> 00:05:15,920
+Nếu nhìn thêm quy mô mười nghìn đơn mỗi ngày, lượng tiền ngủ lên tới hơn hai tỷ đồng cũng giải thích vì sao tài khoản đảm bảo tách bạch và đường ray thanh toán nhanh công cộng lại quan trọng đến vậy.
+
+45
+00:05:15,920 --> 00:05:24,390
+Trên website Where Money Sleeps, bạn có thể bật mô phỏng năm ngôi nhà, đối chiếu năm bút toán Thông tư 99 và kiểm tra ngay bằng bộ câu hỏi trắc nghiệm cuối bài.

@@ -1,0 +1,195 @@
+1
+00:00:00,300 --> 00:00:07,340
+At ten-ten on Thursday night, your brother overseas taps send on ten thousand US dollars to help your family renovate at home in Vietnam.
+
+2
+00:00:07,340 --> 00:00:16,180
+On his banking receipt, the transfer fee reads forty dollars, equal to one million dong at an illustrative mid-market exchange rate of twenty-five thousand dong per dollar.
+
+3
+00:00:16,180 --> 00:00:19,470
+That puts the benchmark value at two hundred fifty million dong.
+
+4
+00:00:19,470 --> 00:00:26,460
+Two business days later, your local phone alert shows two hundred forty-two million five hundred thousand dong arriving in your account.
+
+5
+00:00:26,460 --> 00:00:28,670
+You already knew about the one million fee.
+
+6
+00:00:28,670 --> 00:00:32,110
+So where did the other seven million five hundred thousand dong go?
+
+7
+00:00:32,110 --> 00:00:33,700
+Nobody stole it along the wire.
+
+8
+00:00:33,700 --> 00:00:38,530
+That hidden slice sits directly inside the bank's exchange rate quote and correspondent chain.
+
+9
+00:00:38,530 --> 00:00:44,650
+Today we trace all five stops of a cross-border payment and compare banks, fintech pools, and stablecoins side by side.
+
+10
+00:00:45,230 --> 00:00:52,140
+To see where the eight million five hundred thousand dong goes, split international transfer pricing into two layers.
+
+11
+00:00:52,140 --> 00:00:57,520
+First comes the explicit fee printed on the receipt—here forty dollars or one million dong.
+
+12
+00:00:57,520 --> 00:01:02,900
+Second comes the implicit exchange-rate markup compared with the wholesale mid-market rate.
+
+13
+00:01:02,900 --> 00:01:14,240
+Research from the Bank for International Settlements shows traditional retail bank wires carry FX markups between two percent and four point seven percent, even in major liquid currency pairs.
+
+14
+00:01:14,240 --> 00:01:22,870
+Using a middle three percent markup shifts twenty-five thousand dong down to twenty-four thousand two hundred fifty dong per dollar on conversion.
+
+15
+00:01:22,870 --> 00:01:31,200
+On a ten-thousand-dollar wire, that quiet spread trims seven million five hundred thousand dong before a single coin hits your local balance.
+
+16
+00:01:31,780 --> 00:01:37,140
+Domestic transfers clear quickly because local banks plug into one central switch.
+
+17
+00:01:37,140 --> 00:01:42,440
+Across borders, most commercial banks have no direct ledger link with each other.
+
+18
+00:01:42,440 --> 00:01:48,060
+Instead, the sending bank sends a payment message through a global correspondent bank.
+
+19
+00:01:48,060 --> 00:01:50,680
+Cash never crosses oceans in that cable.
+
+20
+00:01:50,680 --> 00:01:57,680
+Partner banks hold pre-positioned foreign-currency balances with one another in Nostro and Vostro accounts.
+
+21
+00:01:57,680 --> 00:02:10,240
+The correspondent debits the sending bank's Nostro balance and credits the receiving bank's balance, running anti-money-laundering checks and charging intermediary handling fees along the way.
+
+22
+00:02:10,820 --> 00:02:15,960
+Every international wire form carries three small letters: OUR, SHA, or BEN.
+
+23
+00:02:15,960 --> 00:02:23,670
+Choosing OUR means the sender covers every fee upfront so the recipient gets the exact foreign-currency principal.
+
+24
+00:02:23,670 --> 00:02:31,320
+Choosing SHA splits the bill so correspondent banks cut their handling fee straight out of the payment mid-route.
+
+25
+00:02:31,320 --> 00:02:35,450
+Choosing BEN deducts all charges from the transferred amount.
+
+26
+00:02:35,450 --> 00:02:46,820
+Businesses paying exact ten-thousand-dollar supplier invoices under SHA often see thirty dollars shaved off in transit, leaving an unpaid balance on the vendor's books.
+
+27
+00:02:47,400 --> 00:02:54,140
+Look at how an importer records that transaction under Vietnam's Circular ninety-nine of twenty twenty-five (unofficial summary).
+
+28
+00:02:54,140 --> 00:03:03,860
+On delivery day at twenty-five thousand dong per dollar, Merchandise inventory Account one five six and Trade payables Account three three one both record two hundred fifty million dong.
+
+29
+00:03:03,860 --> 00:03:18,020
+On December thirty-first settlement, buying dollars at twenty-five thousand seven hundred fifty pulls two hundred fifty-seven million five hundred thousand dong from Demand deposits Account one one two, plus one million dong in explicit wire fees to Account six four two.
+
+30
+00:03:18,020 --> 00:03:28,720
+Any payment pending overnight sits in Account one one three Cash in transit, and the seven million five hundred thousand dong exchange-rate loss posts straight to Financial expenses Account six three five.
+
+31
+00:03:29,300 --> 00:03:32,330
+Add both slices together after two business days.
+
+32
+00:03:32,330 --> 00:03:40,200
+On a ten-thousand-dollar wire worth two hundred fifty million dong at mid-market, the receipt highlights only one million dong.
+
+33
+00:03:40,200 --> 00:03:55,500
+Yet the exchange-rate spread silently pulls another seven million five hundred thousand dong, bringing total real cost to eight million five hundred thousand dong—three point four percent of the transfer, or eight point five times the printed fee.
+
+34
+00:03:55,500 --> 00:04:02,510
+On smaller two-hundred-dollar remittances, fixed per-ticket compliance costs push all-in percentages even higher.
+
+35
+00:04:03,090 --> 00:04:09,200
+Rail two uses fintech transfer providers built around prefunded local liquidity pools.
+
+36
+00:04:09,200 --> 00:04:17,800
+Instead of sending each ten-thousand-dollar ticket across correspondent banks, they hold bank balances in both countries.
+
+37
+00:04:17,800 --> 00:04:31,800
+Your brother deposits ten thousand dollars into their outbound pool, and their local Vietnamese pool pays two hundred forty-eight million seven hundred fifty thousand dong straight to your account.
+
+38
+00:04:31,800 --> 00:04:45,870
+Opposite flows net against each other internally, compressing developed-corridor costs on ten thousand dollars down to around zero point five percent, or one million two hundred fifty thousand dong.
+
+39
+00:04:46,450 --> 00:04:50,890
+Rail three is USD-pegged stablecoins on public blockchains.
+
+40
+00:04:50,890 --> 00:05:08,250
+On-chain transfer gas can look tiny, yet BIS analysis shows real-world fiat transfers still form a stablecoin sandwich: fiat on-ramp at the sender side, on-chain transfer in the middle, and fiat off-ramp into local cash at the end.
+
+41
+00:05:08,250 --> 00:05:23,430
+Those two conversion ramps, shallow market depth in non-dollar pairs that causes slippage on large tickets, and fragmented anti-money-laundering compliance erode much of the headline on-chain advantage.
+
+42
+00:05:24,010 --> 00:05:28,020
+Legal boundaries matter just as much as fees.
+
+43
+00:05:28,020 --> 00:05:41,400
+Under Vietnam's payment rules, crypto assets and stablecoins are not legal tender and are prohibited as a means of payment or cross-border remittance.
+
+44
+00:05:41,400 --> 00:05:58,700
+Vietnam's controlled digital-asset pilot covers investment trading settled strictly in Vietnamese dong through licensed operators, while bank remittances abroad require verified purpose records.
+
+45
+00:05:58,700 --> 00:06:05,040
+So legal transfers today rely on licensed banking and remittance rails.
+
+46
+00:06:05,620 --> 00:06:14,300
+Next time you send ten thousand dollars or even two hundred dollars overseas, skip judging the deal by the flat fee line alone.
+
+47
+00:06:14,300 --> 00:06:23,260
+Compare the exact local currency that lands in the receiving account against the mid-market benchmark at the moment you click send.
+
+48
+00:06:23,260 --> 00:06:25,930
+That gap is the true price of the rail.
+
+49
+00:06:25,930 --> 00:06:34,690
+Explore the full interactive five-house diagram, Circular ninety-nine ledger entries, and self-check quiz on Where Money Sleeps.
