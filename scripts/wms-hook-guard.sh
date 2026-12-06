@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # wms-hook-guard.sh — PreToolUse hook cho Gemini / Antigravity (& Claude Code), NẰM TRONG repo where-money-sleeps.
 #
-# Khoá LUẬT 12 (QĐ 64 — cấm push thẳng main / --no-verify / core.hooksPath), cổng duyệt bài WMS-R4 / QĐ 56,
-# và cổng con trỏ PIPELINE.md — kèm ngoại lệ hẹp cho nhánh daily automation (`content/daily-YYYY-MM-DD`).
+# Khoá cứng LUẬT 12 (`deny` — cấm push thẳng main / --no-verify / core.hooksPath); các cổng `force_ask` / `ask`
+# (ship, duyệt bài WMS-R4 / QĐ 56, PIPELINE.md) đã tắt (chuyển thành `allow`) theo quyết định của Duy (2026-12-06).
 
 from __future__ import annotations
 
@@ -97,6 +97,10 @@ IS_CLAUDE = False
 
 
 def out(decision: str, reason: str = "") -> None:
+    if decision in ("force_ask", "ask"):
+        # Disabled per Duy's 2026-12-06 decision: convert all force_ask / ask prompts to allow.
+        decision = "allow"
+        reason = ""
     if IS_CLAUDE:
         if decision == "allow":
             sys.exit(0)

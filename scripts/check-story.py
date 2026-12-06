@@ -999,11 +999,11 @@ GOV_BACKSTAGE = [
     ".agents/skills/vibe-responsive-ui/SKILL.md",
     ".agents/hooks.json",
 ]
-SHIP_ASK = ["Bash(git push:*)", "Bash(rtk git push:*)", "Bash(rtk proxy git push:*)",
-            "Bash(gh pr merge:*)", "Bash(rtk gh pr merge:*)", "Bash(gh release:*)", "Bash(rtk gh release:*)",
-            "Bash(vercel:*)", "Bash(npx vercel:*)", "Bash(netlify:*)", "Bash(npx netlify:*)",
-            "Bash(wrangler:*)", "Bash(npx wrangler:*)",
-            "Bash(youtube-upload:*)", "Bash(yt-upload:*)", "Bash(wms-youtube-upload:*)"]   # 16 mục (13 ship + 3 YouTube upload, QĐ 56)
+LUAT12_DENY = [
+    "Bash(git push origin main:*)",
+    "Bash(git push --no-verify:*)",
+    "Bash(git commit --no-verify:*)",
+]
 HOOK_TOOLS = {"run_command", "edit_file", "write_file"}
 SCENE_TAGS = ("SCENECSS", "SCENEJS")
 KETOAN_COPIES = [
@@ -1146,18 +1146,18 @@ def check_governance(rep: Report) -> None:
     else:
         rep.add("SKIP", "C8", where, "chế độ open-source độc lập: các file hậu trường agent xưởng được lược bỏ để phát hành công khai")
 
-    # cổng ship của Claude Code
+    # cổng LUẬT 12 của Claude Code (`permissions.ask` đã bỏ theo quyết định 2026-12-06)
     claude_settings = (ROOT / ".claude/settings.json") if (ROOT / ".claude/settings.json").is_file() else (ROOT.parent / ".claude/settings.json")
     if claude_settings.is_file():
         try:
-            ask = json.loads(claude_settings.read_text(encoding="utf-8")).get("permissions", {}).get("ask", [])
-            lack = [x for x in SHIP_ASK if x not in ask]
+            deny_rules = json.loads(claude_settings.read_text(encoding="utf-8")).get("permissions", {}).get("deny", [])
+            lack = [x for x in LUAT12_DENY if x not in deny_rules]
             if lack:
-                rep.add("FAIL", "C8", where, f"{claude_settings.name} thiếu permissions.ask: {', '.join(lack)}")
+                rep.add("FAIL", "C8", where, f"{claude_settings.name} thiếu LUẬT 12 permissions.deny: {', '.join(lack)}")
             else:
-                rep.add("PASS", "C8", where, f"permissions.ask có đủ {len(SHIP_ASK)} mục lệnh ship (chỉ bắt tiền tố; không chạy ở bypass mode)")
+                rep.add("PASS", "C8", where, f"LUẬT 12 permissions.deny có đủ {len(LUAT12_DENY)} mục cốt lõi (permissions.ask đã bỏ theo QĐ 2026-12-06)")
         except (OSError, ValueError, KeyError, TypeError) as e:
-            rep.add("FAIL", "C8", where, f"{claude_settings.name} không đọc được permissions.ask: {e!r}")
+            rep.add("FAIL", "C8", where, f"{claude_settings.name} không đọc được permissions.deny: {e!r}")
     else:
         rep.add("SKIP", "C8", where, "không có .claude/settings.json (chế độ open-source độc lập)")
 
